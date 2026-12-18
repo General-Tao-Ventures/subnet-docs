@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "InfiniteQuant",
   "github": [
-    "https://github.com/backend-developers-ltd/InfiniteHash"
+    "https://github.com/DeltaCompute24/InfiniteQuant-Subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/89/v3.jpg",
+  "image_url": "https://raw.githubusercontent.com/DeltaCompute24/InfiniteQuant-Subnet/master/docs/assets/iq_logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
   "categories": [
-    "Mining"
+    "Financial Trading"
   ],
-  "summary": "",
-  "websites": []
+  "summary": "Proof of Edge - Trading signals",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://infinitequant.app"
+    }
+  ]
 }

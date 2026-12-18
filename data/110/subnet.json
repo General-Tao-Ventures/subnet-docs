@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Green Compute",
   "github": [
     "https://github.com/Rich-Kids-of-TAO/rkt-subnet"
   ],
@@ -11,6 +11,11 @@
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Rich Kids of TAO is a Bittensor subnet that distributes rewards to miners based on their emissions across subnets chosen by community vote. Unlike previous \"Miner Appreciation\" subnets, this system allows existing miners to vote on which subnets should be weighted for reward distribution, making the process more adaptive to the ecosystem.",
-  "websites": []
+  "summary": "Enterprise Inference Hardware, 100% Green Energy",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.green-compute.com/"
+    }
+  ]
 }

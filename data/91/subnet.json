@@ -2,16 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "cascade",
+  "github": [
+    "https://github.com/TensorLink-AI/cascade"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://raw.githubusercontent.com/TensorLink-AI/cascade/main/docs/assets/cascade-logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "A new subnet launch on Bitstarter - coming soon!",
-  "websites": [],
+  "summary": "SOTA Time Series Foundation Models",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.cascade.industries/"
+    }
+  ],
   "categories": [
-    "Infrastructure"
+    "Model Development"
   ]
 }

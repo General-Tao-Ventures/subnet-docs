@@ -2,13 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Refinery",
+  "github": [
+    "https://github.com/Barbariandev/refinery"
+  ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/125/v1.webp",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Incentivizing the improvement of the algorithms behind a pretraining run",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://refinery125.com"
+    }
+  ]
 }

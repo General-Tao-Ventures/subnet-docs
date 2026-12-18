@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Unidroid",
+  "github": [
+    "https://github.com/Unidroid-AI/unidroid-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://raw.githubusercontent.com/Unidroid-AI/.github/main/profile/assets/favicon-512.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Real and synthetic robotics datasets, plus rewarded challenges for post-training robot brains. Physical AI.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://unidroid.ai"
+    }
+  ],
+  "categories": []
+}

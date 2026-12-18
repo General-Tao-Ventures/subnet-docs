@@ -2,14 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "CADmind",
+  "github": [
+    "https://github.com/cadmindai/cadmind-einstein"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://avatars.githubusercontent.com/u/342524000?s=60&v=4",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "Prompt to print. Create custom functional designs with natural language prompts. From parts and PC cases to drones and robotics. CADmind is where Bittensor intelligence meets the physical world.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://cadmind.ai"
+    }
+  ],
   "categories": []
 }

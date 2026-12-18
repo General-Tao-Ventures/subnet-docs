@@ -2,15 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "everyframe.studio",
   "github": [
-    "https://github.com/shiftlayer-llc/brainplay-subnet"
+    "https://github.com/everyframe-studios/everyframe-miner"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/117/v1.jpg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Brainplay is a subnet of Bittensor designed to benchmark AI models through competitive gameplay. Instead of relying solely on abstract mathematical scores, this approach allows people to visually understand a model\u2019s performance by watching it play interesting and engaging games.",
-  "websites": []
+  "summary": "Every frame gets craft",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://everyframe.studio/"
+    }
+  ]
 }

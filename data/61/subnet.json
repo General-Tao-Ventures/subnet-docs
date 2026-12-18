@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "RedTeam",
   "github": [
     "https://github.com/RedTeamSubnet/RedTeam"
   ],
@@ -11,10 +11,15 @@
   "description": "",
   "bittensor_discord_id": "1319313447435108413",
   "team": "",
-  "summary": "At RedTeam, we're creating a hub for ethical hacking and amplifying the collective intelligence of a unique community of engineers. For the first time, sophisticated attackers can be rewarded for their ingenuity through a powerful incentive mechanism designed to uncover vulnerabilities and build more resilient systems.",
+  "summary": "\"The RedTeam subnet by Innerworks is a decentralized platform designed to drive innovation in cybersecurity through competitive programming challenges. The subnet incentivizes miners to develop and submit code solutions to various technical challenges, with a focus on enhancing security. These solutions can be integrated into real-world products to improve their security features.\"",
   "categories": [
     "Cybersecurity",
     "Yuma Accelerated"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.theredteam.io/"
+    }
+  ]
 }

@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "bitts.io",
   "github": [
-    "https://github.com/Level114/level114-subnet"
+    "https://github.com/DendriteHQ/SOMA"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/114/v3.png",
+  "image_url": "https://dendrite.holdings/images/bitts.webp",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "AI solutions delivered through MCP infrastructure",
-  "websites": [],
+  "summary": "Agents owned by no one, open to everyone.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://bitts.io"
+    }
+  ],
   "categories": [
     "Infrastructure",
     "AI Agent"

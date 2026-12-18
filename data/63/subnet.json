@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Enigma",
   "github": [
-    "https://github.com/qbittensor-labs/quantum"
+    "https://github.com/qbittensor-labs/enigma"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/63/v3.webp",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Enigma (formerly Quantum Innovate) is a decentralized innovation challenges marketplace for quantum computing on Bittensor. Miners are challenged with synthetic quantum circuits and scored on execution fidelity, pushing the boundaries of classical quantum simulation.",
-  "websites": [],
+  "summary": "Breaking today to build tomorrow",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.qbittensorlabs.com/"
+    }
+  ],
   "categories": [
     "Cybersecurity",
     "Quantum Computing",

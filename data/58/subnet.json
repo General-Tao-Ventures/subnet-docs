@@ -2,20 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Attune",
   "github": [
-    "https://github.com/Handshake58/HS58"
+    "https://github.com/robotensor/attune-subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/58/v2.png",
+  "image_url": "https://www.robotensor.ai/logo/logo.png",
   "description": "",
   "bittensor_discord_id": "1304499133675081761",
   "team": "",
-  "summary": "Trustless micropayments for autonomous AI agent",
-  "categories": [
-    "AI Agent",
-    "Infrastructure",
-    "Yuma Accelerated"
-  ],
-  "websites": []
+  "summary": "The open frontier for adaptive robot intelligence",
+  "categories": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://attune.robotensor.ai"
+    }
+  ]
 }

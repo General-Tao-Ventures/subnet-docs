@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Hone",
   "github": [
-    "https://github.com/manifold-inc/hone"
+    "https://github.com/hone-subnet-org/hone-subnet"
   ],
   "hw_requirements": "",
   "image_url": "https://raw.githubusercontent.com/General-Tao-Ventures/subnet-docs/main/data/5/logo.svg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Hierarchical AI Pretraining",
-  "websites": [],
+  "summary": "Hone (SN5) is an RLVR subnet: reinforcement learning from verifiable rewards. Miners are paid to solve real software-engineering tasks- repository patches submitted as git diffs and terminal tasks submitted as scripts with full trajectories. Validators lease tasks from a problem server and grade every response deterministically in isolated Docker verifiers, so rewards reflect verified outcomes only. Each scored solution becomes high-quality, verifiable RL training data for post-training code and agent models. Docs: https://github.com/hone-subnet-org/hone-subnet · Dashboard: https://honedashboard.com",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://honedashboard.com"
+    }
+  ],
   "categories": [
     "Model Development"
   ]

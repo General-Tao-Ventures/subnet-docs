@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Vanta",
   "github": [
     "https://github.com/taoshidev/vanta-network"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/8/v3.png",
+  "image_url": "https://website-git-ken-vanta-taoshi.vercel.app/black-white.png",
   "description": "",
   "bittensor_discord_id": "1162384774170677318",
   "team": "",
   "categories": [
     "Financial Trading"
   ],
-  "summary": "Vanta Network incentivizes the contribution of profitable trading strategies across various financial markets. Contributors who provide the best trading signals receive the highest rewards, attracting skilled traders, data scientists, and machine learning teams to compete.",
-  "websites": []
+  "summary": "The first decentralized & trustless liquidity and execution engine for prop firms and traders",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.vantanetwork.io/"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Elenost",
   "github": [
     "https://github.com/fx-integral/metahash"
   ],
@@ -11,9 +11,14 @@
   "description": "",
   "bittensor_discord_id": "1351969903132938302",
   "team": "",
-  "summary": "Metahash (Subnet 73) is a decentralized over-the-counter (OTC) layer that allows dTAO holders swap $ALPHA directly for $META, eliminating slippage and price impact on their native subnets.",
+  "summary": "Elenost AI is a Bittensor subnet focused on evaluating visual artificial intelligence. Its positioning emphasizes the assessment of visual intelligence, potentially supporting the measurement and improvement of computer vision and multimodal AI capabilities.",
   "categories": [
-    "DeFi"
+    "Computer Vision"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://elenost.ai/"
+    }
+  ]
 }

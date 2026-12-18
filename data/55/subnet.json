@@ -2,19 +2,24 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "NIOME",
   "github": [
     "https://github.com/genomesio/subnet-niome"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/55/v2.webp",
+  "image_url": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*pgi-9hji1nosR-l7taHQeA.png",
   "description": "",
   "bittensor_discord_id": "1320766712508977192",
   "team": "",
-  "summary": "NIOME is a decentralized AI subnet that enables privacy-safe genomic intelligence by replacing real human genomes with high-fidelity synthetic genomic profiles.",
+  "summary": "NIOME is a decentralized AI subnet that enables privacy-safe genomic intelligence by replacing real human genomes with high-fidelity synthetic genomic profiles",
   "categories": [
     "Data Pipeline",
     "DeSci"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://niome.genomes.io"
+    }
+  ]
 }

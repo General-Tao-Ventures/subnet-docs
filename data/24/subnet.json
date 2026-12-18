@@ -2,20 +2,25 @@
   "$schema": "../../schema.json",
   "bittensor_id": "quasar",
   "letter": "",
-  "name": "",
+  "name": "ms.computer",
   "github": [
-    "https://github.com/SILX-LABS/QUASAR-SUBNET/"
+    "https://github.com/misscomputer/mscomputer-miner"
   ],
   "hw_requirements": "",
   "image_url": "https://raw.githubusercontent.com/General-Tao-Ventures/subnet-docs/main/data/24/logo.png",
   "description": "",
   "bittensor_discord_id": "1453112474692751532",
   "team": "",
-  "summary": "Quasar is a Bittensor subnet (Subnet 24) designed to overcome the long-context limitation in AI models by enabling efficient reasoning across millions of tokens in a single context window. Leveraging a novel continuous-time attention transformer architecture and optimized flash-linear attention kernels, Quasar achieves linear scaling, high retrieval accuracy, and significantly reduced inference costs. The project utilizes decentralized compute and a competitive mining environment, where independent miners optimize and verify model performance, with validators ensuring accuracy and rewarding top contributors with $TAO. Quasar's open-source models are available for deployment and collaboration, supporting advanced applications like narrative understanding, codebase analysis, and legal review",
+  "summary": "The internet’s computer, run by everyone.",
   "categories": [
     "Model Development",
     "Inference",
     "Compute"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://ms.computer"
+    }
+  ]
 }

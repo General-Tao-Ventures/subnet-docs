@@ -2,21 +2,25 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Chutes",
   "github": [
-    "https://github.com/rayonlabs/chutes-miner",
-    "https://github.com/rayonlabs/chutes"
+    "https://github.com/chutesai/chutes"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/64/v3.png",
+  "image_url": "https://storage.googleapis.com/chutes-random/logo-chutes.png",
   "description": "",
   "bittensor_discord_id": "1320739778534047785",
   "team": "",
-  "summary": "Chutes provides true serverless, permissionless, decentralized, affordable compute to the world. Run any available model at scale, or deploy your own in seconds.",
+  "summary": "Breakthrough Serverless Compute for AI, At Scale.",
   "categories": [
     "Compute",
     "Infrastructure",
     "Rayon Labs"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://chutes.ai"
+    }
+  ]
 }

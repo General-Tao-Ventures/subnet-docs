@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Numinous",
   "github": [
     "https://github.com/numinouslabs/numinous"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/6/v3.svg",
+  "image_url": "https://numinouslabs.io/numinous-logo.svg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Numinous (Subnet 6) is a forecasting protocol whose goal is to aggregate agents into superhuman LLM forecasters. The key principle is that agents evolve and are scored in self-play forecasting environments.",
-  "websites": [],
+  "summary": "Numinous is a forecasting protocol whose goal is to aggregate agents into superhuman LLM forecasters.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://numinouslabs.io/"
+    }
+  ],
   "categories": [
     "AI Agent",
     "Prediction Market"

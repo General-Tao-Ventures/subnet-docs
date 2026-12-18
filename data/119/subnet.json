@@ -2,14 +2,16 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "CapabilityForge Next",
+  "github": [
+    "https://github.com/capabilityforge-next/capabilityforge"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://raw.githubusercontent.com/capabilityforge-next/capabilityforge/refs/heads/main/images/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
+  "summary": "CapabilityForge Next rewards traceable training-data improvements that measurably enhance the accuracy, reasoning, clarity, age appropriateness, and safety of learning-oriented AI through reproducible evaluation.",
   "websites": [],
   "categories": [
     "Social",

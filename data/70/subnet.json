@@ -2,16 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Fugal",
+  "github": [
+    "https://github.com/fugal-ai/fugal-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/70/v2.png",
+  "image_url": "https://avatars.githubusercontent.com/u/320831755?s=200&v=4",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Enterprise dataset delivery",
-  "websites": [],
-  "categories": [
-    "Data Pipeline"
-  ]
+  "summary": "Open competition to train cost-aware LLM routers, with hardware-attested benchmarks.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.fugalai.com"
+    }
+  ],
+  "categories": []
 }

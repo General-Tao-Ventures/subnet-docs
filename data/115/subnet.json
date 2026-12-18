@@ -2,14 +2,16 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "MoirAI",
+  "github": [
+    "https://github.com/moirai115/MoirAI"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/115/v1.png",
+  "image_url": "https://raw.githubusercontent.com/moirai115/MoirAI/refs/heads/main/assets/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
+  "summary": "An evolving AIGC Harness for creators & agents.From idea to finished work.",
   "websites": [],
   "categories": [
     "Infrastructure",

@@ -2,13 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Herald",
+  "github": [
+    "https://github.com/HeraldMedia/herald"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://www.heraldmedia.ai/brand/logo-mark.svg",
   "description": "",
   "bittensor_discord_id": "1349118519198875778",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Incentivising Mainstream Media via PR Firms",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.heraldmedia.ai"
+    }
+  ],
+  "categories": []
 }

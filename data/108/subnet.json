@@ -2,19 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "ChipForge",
   "github": [
-    "https://github.com/talkheadai/talkhead-subnet"
+    "https://github.com/TatsuProject/ChipForge_SN108"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://raw.githubusercontent.com/TatsuProject/ChipForge_SN108/master/assets/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "TalkHead is a Bittensor subnet that incentivizes miners to generate high-quality, lip-synced talking-head video clips from text plus a reference image (and optional voice profile). Validators evaluate realism and identity preservation, then apply a latency bonus after quality scoring before setting on-chain weights.",
-  "websites": [],
-  "categories": [
-    "Computer Vision",
-    "Inference"
-  ]
+  "summary": "ChipForge decentralizes silicon design. Miners anywhere compete to build chips that accelerate AI, scored on real AI models.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.chipforge.io/"
+    }
+  ],
+  "categories": []
 }

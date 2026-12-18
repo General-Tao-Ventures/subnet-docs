@@ -2,13 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Actual",
+  "github": [
+    "https://github.com/actual-computer/actual-subnet-95"
+  ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/95/v1.jpg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Heterogeneous inference network by Actual Computer Inc.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://actual.inc"
+    }
+  ]
 }

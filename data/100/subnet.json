@@ -2,18 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Cortex",
   "github": [
-    "https://github.com/CortexLM/platform",
-    "https://github.com/PlatformNetwork"
+    "https://github.com/CortexLM/cortex"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/100/v2.png",
+  "image_url": "https://network.cortex.foundation/icon-192.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Platform is a Bittensor subnet built to advance collaborative AI research through multiple simultaneous challenges powered by sub-subnet technology. It enables miners to compete and cooperate across diverse challenges, ensuring confidentiality, transparent evaluation, and the continuous pursuit of the most efficient and innovative code.",
-  "websites": [],
+  "summary": "The open alternative to frontier AI | Efficient autonomous research",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://network.cortex.foundation"
+    }
+  ],
   "categories": [
     "Model Development",
     "Infrastructure"

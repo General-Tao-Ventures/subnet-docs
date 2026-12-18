@@ -2,19 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "mainframe",
   "letter": "",
-  "name": "",
+  "name": "UR",
   "github": [
-    "https://github.com/macrocosm-os/mainframe"
+    "https://github.com/urfoundation/sn"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/25/v2.png",
+  "image_url": "https://ur.xyz/onchain-identity.svg",
   "description": "",
   "bittensor_discord_id": "1234881153832321024",
   "team": "",
-  "summary": "Powering decentralized science on Bittensor",
-  "categories": [
-    "DeSci",
-    "Macrocosmos"
-  ],
-  "websites": []
+  "summary": "The Privacy Protocol",
+  "categories": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://ur.xyz/"
+    }
+  ]
 }

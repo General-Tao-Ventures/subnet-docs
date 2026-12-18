@@ -2,12 +2,12 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Swarm",
   "github": [
     "https://github.com/swarm-subnet/swarm"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/124/v3.png",
+  "image_url": "https://raw.githubusercontent.com/swarm-subnet/swarm/refs/heads/main/swarm/assets/Swarm.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
@@ -17,5 +17,10 @@
     "Reinforcement Learning"
   ],
   "summary": "Developing OS autopilot for drones",
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.swarm124.com"
+    }
+  ]
 }

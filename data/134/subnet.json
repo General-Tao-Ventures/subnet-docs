@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Chain Insights",
+  "github": [],
+  "hw_requirements": "",
+  "image_url": "https://chain-insights.ai/logo.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Investigation infrastructure for agents and analysts",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://chain-insights.ai"
+    }
+  ],
+  "categories": []
+}

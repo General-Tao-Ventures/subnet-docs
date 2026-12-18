@@ -2,12 +2,12 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Vidaio",
   "github": [
     "https://github.com/vidaio-subnet/vidaio-subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/85/v2.png",
+  "image_url": "https://raw.githubusercontent.com/vidAio-subnet/brand-assets/main/logos/320x320.png",
   "description": "",
   "bittensor_discord_id": "1342559689690583202",
   "categories": [
@@ -15,6 +15,11 @@
     "Inference"
   ],
   "team": "",
-  "summary": "Revolutionizing Video Upscaling with AI-Driven Decentralisation",
-  "websites": []
+  "summary": "Next-Generation Video Processing Powered By AI",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://vidaio.io/"
+    }
+  ]
 }

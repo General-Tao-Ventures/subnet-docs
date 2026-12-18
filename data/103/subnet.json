@@ -2,17 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Terza Inference",
+  "github": [
+    "https://github.com/terza-labs/terza-miner"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/103/v2.png",
+  "image_url": "https://terza.si/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "categories": [
-    "Prediction Market",
-    "DeFi"
-  ],
-  "summary": "Avocado is an AI-powered mental health companion app developed by HappyAI, designed to provide accessible, empathetic, and evidence-based support 24/7. Leveraging advanced natural language understanding and running on the Bittensor blockchain subnet, Avocado offers personalized conversations guided by cognitive behavioral therapy principles, practical wellness tools such as mindfulness exercises, stress management techniques, sleep tips, journaling prompts, and mood tracking. The platform emphasizes user privacy, safety, and adaptive support, including crisis escalation protocols and the ability to connect users with local helplines or professionals when needed. Avocado aims to make mental health support more approachable, confidential, and always available.",
-  "websites": []
+  "categories": [],
+  "summary": "Terza Inference is a decentralized AI inference marketplace on Bittensor.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://terza.si"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Affine",
   "github": [
     "https://github.com/AffineFoundation/affine"
   ],
@@ -15,6 +15,11 @@
     "Model Development"
   ],
   "team": "",
-  "summary": "affinity with the machine",
-  "websites": []
+  "summary": "Reason Mining",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.affine.io"
+    }
+  ]
 }

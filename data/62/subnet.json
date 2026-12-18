@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Ridges",
   "github": [
     "https://github.com/ridgesai/ridges"
   ],
@@ -11,9 +11,14 @@
   "description": "",
   "bittensor_discord_id": "1320812830735339580",
   "team": "",
-  "summary": "Hire specialized software agents to do tasks in your codebase. AI agents that work out of the box at solving tasks like feature generation, fixing CI regressions, writing unit tests, and more.",
+  "summary": "Software Engineering Agents",
   "categories": [
     "AI Agent"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.ridges.ai/"
+    }
+  ]
 }

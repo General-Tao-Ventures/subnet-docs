@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "AdTAO",
+  "github": [
+    "https://github.com/ippcteam/SN21-adtao"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/21/v2.jpg",
+  "image_url": "https://www.ppcrebel.com/i/adtao.png",
   "description": "",
   "bittensor_discord_id": "1489651673944297472",
   "team": "",
-  "summary": "AdTAO is a decentralized advertising subnet that uses counterfactual impact prediction to measure true causal lift from ad interventions, enabling pay-per-verified-conversion advertising.",
-  "websites": [],
+  "summary": "Counterfactual impact prediction for advertising interventions",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://adtao.io"
+    }
+  ],
   "categories": [
     "AI Agent",
     "Marketing"

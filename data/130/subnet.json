@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Atlas",
+  "github": [
+    "https://github.com/atlas-compute/atlas-compute"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://atlasbox.cloud/apple-icon.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Dedicated-core CPU servers on vetted physical hardware.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://atlasbox.cloud"
+    }
+  ],
+  "categories": []
+}

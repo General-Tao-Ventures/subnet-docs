@@ -2,16 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Elo",
+  "github": [
+    "https://github.com/elobrowser/subnet113"
+  ],
   "hw_requirements": "",
-  "image_url": "https://raw.githubusercontent.com/General-Tao-Ventures/subnet-docs/main/data/113/logo.png",
+  "image_url": "https://elobrowser.com/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "A reserve-backed stablecoin designed to support 1:1 redeemability for the US Dollar within the Bittensor ecosystem, powered by Bittensor SN113.",
-  "websites": [],
-  "categories": [
-    "DeFi"
-  ]
+  "summary": "The browser built for AI agents, made faster by a incentivized network racing on speed.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://elobrowser.com"
+    }
+  ],
+  "categories": []
 }

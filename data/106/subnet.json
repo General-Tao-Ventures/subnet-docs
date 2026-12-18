@@ -2,16 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Nodexo",
+  "github": [
+    "https://github.com/nodexo-ai/nodexo"
+  ],
   "categories": [
-    "DeFi"
+    "Compute"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/106/v1.jpg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Incentivized liquidity provisioning on Solana",
-  "websites": []
+  "summary": "tokenized ai compute",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://nodexo.ai"
+    }
+  ]
 }

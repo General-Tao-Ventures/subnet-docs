@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "AlphaRidge.ai",
+  "github": [
+    "https://github.com/Team-Rizzo/alpharidge-ai"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/45/v3.jpg",
+  "image_url": "https://alpharidge.ai/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "Real-time market intelligence across equities, FX, crypto, commodities and indices. AlphaRidge reads the conversations of 1,000+ news sources, X posts, Telegram feeds, scoring every post into structured signals: sentiment, impact, market outlook and more. See the why behind every move, screen any market, and get alerted the moment sentiment turns.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://alpharidge.ai"
+    }
+  ],
   "categories": [
     "AI Agent",
     "Financial Trading"

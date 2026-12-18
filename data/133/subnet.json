@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "signet",
+  "github": [
+    "https://github.com/Signtech-Lab/signet-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://signtech.ai/logo.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Signet combines advanced AI and linguistic research to deliver translation with nuance, context, and clarity.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://signtech.ai/"
+    }
+  ],
+  "categories": []
+}

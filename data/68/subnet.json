@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "NOVA",
   "github": [
-    "https://github.com/metanova-labs/nova"
+    "https://github.com/metanova-labs/nova/"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/68/v3.jpg",
+  "image_url": "https://raw.githubusercontent.com/metanova-labs/nova/refs/heads/main/assets/subnet-logo.png",
   "description": "",
   "bittensor_discord_id": "1345470582161936405",
   "team": "",
-  "summary": "NOVA is a decentralized, AI-powered drug discovery platform that crowdsources screening of billions of synthesizable molecules to identify promising therapeutic compounds, rewarding miners with TAO emissions based on binding affinity predictions.",
-  "websites": [],
+  "summary": "Accelerating drug discovery.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.metanova-labs.ai"
+    }
+  ],
   "categories": [
     "DeSci"
   ]

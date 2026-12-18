@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Aurelius",
   "github": [
-    "https://github.com/Aurelius-Protocol"
+    "https://github.com/Aurelius-Protocol/Aurelius-Protocol"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/37/v4.png",
+  "image_url": "https://raw.githubusercontent.com/Aurelius-Protocol/aurelius-whitepaper/main/aurelius_logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Aurelius transforms alignment into an adversarial, incentive-driven process. Rather than trusting centralized judgment, it rewards independent discovery and reproducible scoring. The result is a continuously evolving dataset of alignment failures \u2014 built in public, governed by logic, and available to all.",
-  "websites": [],
+  "summary": "Decentralized Alignment of Artificial Intelligence",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://aureliusaligned.ai"
+    }
+  ],
   "categories": [
     "Model Development"
   ]

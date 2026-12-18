@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Investing",
   "github": [
     "https://github.com/mobiusfund/investing"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/88/v3.png",
+  "image_url": "https://Investing88.ai/logo.png",
   "description": "",
   "bittensor_discord_id": "1358854051634221328",
   "team": "",
-  "summary": "Envisioned as the world's first DeFAI powered AUM, leveraging a decentralized network of both human and artificial intelligence, Investing is the Bittensor subnet with the mission to provide investment services for both retail and institutional investors.",
-  "websites": [],
+  "summary": "Decentralized AUM",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://Investing88.ai"
+    }
+  ],
   "categories": [
     "Financial Trading"
   ]

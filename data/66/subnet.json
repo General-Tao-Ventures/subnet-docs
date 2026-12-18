@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "conjectures",
   "github": [
-    "https://github.com/unarbos/tau"
+    "https://github.com/conjectures-io/conjectures-validator"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/66/v4.png",
+  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
   "description": "",
   "bittensor_discord_id": "1486739181093785600",
   "team": "",
-  "summary": "Tau is a Bittensor subnet for distilling and benchmarking software engineering agents. Miners submit AI coding agents that are evaluated on real software engineering tasks through a staged workflow of task generation, solving, comparison, and LLM-judged ranking.",
-  "websites": [],
+  "summary": "Incentivizing breakthroughs on decades-old open mathematical conjectures",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://conjectures.io"
+    }
+  ],
   "categories": [
-    "AI Agent"
+    "DeSci"
   ]
 }

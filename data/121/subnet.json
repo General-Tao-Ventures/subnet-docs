@@ -2,10 +2,12 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "sundae_bar",
+  "github": [
+    "https://github.com/sundae-bar/bittensor-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/121/v2.png",
+  "image_url": "https://www.sundaebar.ai/apple-icon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
@@ -13,6 +15,11 @@
     "AI Agent",
     "Model Development"
   ],
-  "summary": "",
-  "websites": []
+  "summary": "An enterprise AI platform that turns real business needs into ready-to-use AI solutions.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.sundaebar.ai/"
+    }
+  ]
 }

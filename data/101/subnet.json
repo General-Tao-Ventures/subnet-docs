@@ -2,13 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Tag101",
+  "github": [
+    "https://github.com/tag101-ai/tag101"
+  ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Tag101 is a Bittensor subnet for decentralized social post tagging",
+  "websites": [
+    {
+      "label": "website",
+      "url": "http://tag101.ai"
+    }
+  ]
 }

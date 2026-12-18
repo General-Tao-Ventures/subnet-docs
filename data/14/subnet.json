@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Cacheon",
   "github": [
-    "https://github.com/latent-to/taohash"
+    "https://github.com/latent-to/cacheon"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/14/v4.png",
+  "image_url": "https://cacheon.ai/icon-192.png",
   "description": "",
   "bittensor_discord_id": "1310625466411122789",
   "team": "",
-  "summary": "The first and leading subnet for decentralizing PoW (proof-of-work) mining hashrate, rental and exchange. Validators receive hashrate in exchange for weights, and miners speculate on hashrate, hashprice, and Alpha emissions.",
+  "summary": "A competition where miners submit optimized kernels to compete on end-to-end inference speed against target models.",
   "categories": [
-    "Mining"
+    "Inference"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://cacheon.ai"
+    }
+  ]
 }

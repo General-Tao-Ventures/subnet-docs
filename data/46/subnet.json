@@ -2,19 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Instant",
   "github": [
-    "https://github.com/resi-labs-ai/resi",
-    "https://github.com/resi-labs-ai/resi-labs-api",
-    "https://github.com/resi-labs-ai/prospector"
+    "https://github.com/Subnet46/sn46-validator"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/46/v3.png",
+  "image_url": "https://instant-network-logo.sebyverse.chatgpt.site/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Building the world's largest open real estate database through decentralized intelligence",
-  "websites": [],
+  "summary": "Lighning Fast Uncensored Inference",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://instantnetwork.ai"
+    }
+  ],
   "categories": [
     "Model Development"
   ]
