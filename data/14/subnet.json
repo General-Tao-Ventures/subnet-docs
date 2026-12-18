@@ -13,7 +13,7 @@
   "team": "",
   "summary": "A competition where miners submit optimized kernels to compete on end-to-end inference speed against target models.",
   "categories": [
-    "Mining"
+    "Inference"
   ],
   "websites": [
     {

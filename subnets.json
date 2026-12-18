@@ -258,8 +258,7 @@
         "bittensor_discord_id": "1217952256306057298",
         "team": "",
         "categories": [
-            "DeFi",
-            "Yuma Accelerated"
+            "Inference"
         ],
         "summary": "The Intelligence Layer for AI Inference",
         "websites": [
@@ -362,7 +361,7 @@
         "team": "",
         "summary": "A competition where miners submit optimized kernels to compete on end-to-end inference speed against target models.",
         "categories": [
-            "Mining"
+            "Inference"
         ],
         "websites": [
             {
@@ -510,7 +509,7 @@
             }
         ],
         "categories": [
-            "DeFi"
+            "Computer Vision"
         ],
         "subnet_id": 20
     },
@@ -633,10 +632,7 @@
         "bittensor_discord_id": "1234881153832321024",
         "team": "",
         "summary": "The Privacy Protocol",
-        "categories": [
-            "DeSci",
-            "Macrocosmos"
-        ],
+        "categories": [],
         "websites": [
             {
                 "label": "website",
@@ -681,9 +677,7 @@
         "description": "",
         "bittensor_discord_id": "1174835090539433994",
         "team": "",
-        "categories": [
-            "Compute"
-        ],
+        "categories": [],
         "summary": "The decentralised communication layer. Kaspa sequences, Bittensor serves.",
         "websites": [
             {
@@ -848,8 +842,6 @@
         "team": "",
         "summary": "System one decision models for inference",
         "categories": [
-            "DeepFake Detection",
-            "Computer Vision",
             "Inference"
         ],
         "websites": [
@@ -946,7 +938,7 @@
         "team": "",
         "summary": "Competitive training of chronologically consistent Large Language Models",
         "categories": [
-            "Prediction Market"
+            "Model Development"
         ],
         "websites": [
             {
@@ -971,7 +963,7 @@
         "team": "",
         "summary": "Kokoah brings intelligence to your Hyperliquid trading. Trade through Kokoah and earn extra rewards from the Kokoah subnet on Bittensor.",
         "categories": [
-            "Compute"
+            "Financial Trading"
         ],
         "websites": [
             {
@@ -1312,7 +1304,7 @@
         "team": "",
         "summary": "Verified inference for frontier open models.",
         "categories": [
-            "Financial Trading"
+            "Inference"
         ],
         "websites": [
             {
@@ -1640,7 +1632,7 @@
             }
         ],
         "categories": [
-            "AI Agent"
+            "DeSci"
         ],
         "subnet_id": 66
     },
@@ -1780,11 +1772,7 @@
         "bittensor_discord_id": "1349122541754515538",
         "team": "",
         "summary": "Collaborative development subnet",
-        "categories": [
-            "Computer Vision",
-            "Inference",
-            "Yuma Accelerated"
-        ],
+        "categories": [],
         "websites": [
             {
                 "label": "website",
@@ -1808,7 +1796,7 @@
         "team": "",
         "summary": "Elenost AI is a Bittensor subnet focused on evaluating visual artificial intelligence. Its positioning emphasizes the assessment of visual intelligence, potentially supporting the measurement and improvement of computer vision and multimodal AI capabilities.",
         "categories": [
-            "DeFi"
+            "Computer Vision"
         ],
         "websites": [
             {
@@ -1987,7 +1975,8 @@
             }
         ],
         "categories": [
-            "Mining"
+            "Robotics",
+            "Data Pipeline"
         ],
         "subnet_id": 80
     },
@@ -2153,7 +2142,6 @@
             }
         ],
         "categories": [
-            "Computer Vision",
             "AI Agent"
         ],
         "subnet_id": 87
@@ -2197,7 +2185,7 @@
         "bittensor_discord_id": "",
         "team": "",
         "categories": [
-            "Mining"
+            "Financial Trading"
         ],
         "summary": "Proof of Edge - Trading signals",
         "websites": [
@@ -2252,7 +2240,7 @@
             }
         ],
         "categories": [
-            "Infrastructure"
+            "Model Development"
         ],
         "subnet_id": 91
     },
@@ -2426,8 +2414,7 @@
             }
         ],
         "categories": [
-            "DeFi",
-            "Financial Trading"
+            "AI Agent"
         ],
         "subnet_id": 98
     },
@@ -2603,7 +2590,7 @@
             "https://github.com/nodexo-ai/nodexo"
         ],
         "categories": [
-            "DeFi"
+            "Compute"
         ],
         "hw_requirements": "",
         "image_url": "https://backprop.finance/assets/subnet-logos/106/v1.jpg",
@@ -2747,8 +2734,7 @@
             }
         ],
         "categories": [
-            "DeFi",
-            "Financial Trading"
+            "Robotics"
         ],
         "subnet_id": 112
     },
@@ -3085,8 +3071,7 @@
             }
         ],
         "categories": [
-            "Fraud Protection",
-            "Cybersecurity"
+            "Computer Vision"
         ],
         "subnet_id": 126
     },
@@ -3111,8 +3096,7 @@
             }
         ],
         "categories": [
-            "Financial Trading",
-            "DeFi"
+            "Model Development"
         ],
         "subnet_id": 127
     },
