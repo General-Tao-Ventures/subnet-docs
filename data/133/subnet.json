@@ -12,6 +12,11 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "Signet combines advanced AI and linguistic research to deliver translation with nuance, context, and clarity.",
-  "websites": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://signtech.ai/"
+    }
+  ],
   "categories": []
 }

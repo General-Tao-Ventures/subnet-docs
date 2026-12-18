@@ -12,6 +12,11 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "A Bittensor subnet for training and evaluating draft heads for speculative decoding.",
-  "websites": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://prexonai.com"
+    }
+  ],
   "categories": []
 }

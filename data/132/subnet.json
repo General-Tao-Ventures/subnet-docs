@@ -12,6 +12,15 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "Uncensored language models for kitani.ai",
-  "websites": [],
+  "websites": [
+    {
+      "label": "twitter",
+      "url": "https://x.com/kitaniai"
+    },
+    {
+      "label": "website",
+      "url": "https://kitani.ai/"
+    }
+  ],
   "categories": []
 }

@@ -2563,12 +2563,17 @@
             "https://github.com/microtensor-io/microtensor-subnet"
         ],
         "hw_requirements": "",
-        "image_url": "https://www.microtensor.cloud/logo",
+        "image_url": "https://www.microtensor.cloud/apple-touch-icon.png",
         "description": "",
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Task-specific small models that match frontier quality at a fraction of the cost, with proof. Miners fine-tune specialists; validators test them on hidden, rotating tasks and re-run their calls, so every published score is a verified measurement, not a claim.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://www.microtensor.cloud/"
+            }
+        ],
         "categories": [],
         "subnet_id": 129
     },
@@ -2586,7 +2591,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Dedicated-core CPU servers on vetted physical hardware.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://atlasbox.cloud"
+            }
+        ],
         "categories": [],
         "subnet_id": 130
     },
@@ -2604,7 +2614,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Real and synthetic robotics datasets, plus rewarded challenges for post-training robot brains. Physical AI.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://unidroid.ai"
+            }
+        ],
         "categories": [],
         "subnet_id": 131
     },
@@ -2622,7 +2637,16 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Uncensored language models for kitani.ai",
-        "websites": [],
+        "websites": [
+            {
+                "label": "twitter",
+                "url": "https://x.com/kitaniai"
+            },
+            {
+                "label": "website",
+                "url": "https://kitani.ai/"
+            }
+        ],
         "categories": [],
         "subnet_id": 132
     },
@@ -2640,7 +2664,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Signet combines advanced AI and linguistic research to deliver translation with nuance, context, and clarity.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://signtech.ai/"
+            }
+        ],
         "categories": [],
         "subnet_id": 133
     },
@@ -2651,12 +2680,17 @@
         "name": "Chain Insights",
         "github": [],
         "hw_requirements": "",
-        "image_url": "https://chain-insight.ai/logo.png",
+        "image_url": "https://chain-insights.ai/logo.png",
         "description": "",
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Investigation infrastructure for agents and analysts",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://chain-insights.ai"
+            }
+        ],
         "categories": [],
         "subnet_id": 134
     },
@@ -2674,7 +2708,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "The physical layer of Bittensor",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://layer1compute.com"
+            }
+        ],
         "categories": [],
         "subnet_id": 135
     },
@@ -2690,7 +2729,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "Decentralized AI compute and models for Livedreams, an 18+ AI studio: NSFW image and video generation, AI companions and real-time avatars. Miners build and serve the models; real product demand.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://livedreams.ai"
+            }
+        ],
         "categories": [],
         "subnet_id": 136
     },
@@ -2708,7 +2752,12 @@
         "bittensor_discord_id": "",
         "team": "",
         "summary": "A Bittensor subnet for training and evaluating draft heads for speculative decoding.",
-        "websites": [],
+        "websites": [
+            {
+                "label": "website",
+                "url": "https://prexonai.com"
+            }
+        ],
         "categories": [],
         "subnet_id": 137
     },

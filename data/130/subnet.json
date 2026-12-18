@@ -12,6 +12,11 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "Dedicated-core CPU servers on vetted physical hardware.",
-  "websites": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://atlasbox.cloud"
+    }
+  ],
   "categories": []
 }

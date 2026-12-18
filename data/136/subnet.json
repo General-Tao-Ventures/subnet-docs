@@ -10,6 +10,11 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "Decentralized AI compute and models for Livedreams, an 18+ AI studio: NSFW image and video generation, AI companions and real-time avatars. Miners build and serve the models; real product demand.",
-  "websites": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://livedreams.ai"
+    }
+  ],
   "categories": []
 }

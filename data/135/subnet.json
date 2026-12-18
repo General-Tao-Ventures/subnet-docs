@@ -12,6 +12,11 @@
   "bittensor_discord_id": "",
   "team": "",
   "summary": "The physical layer of Bittensor",
-  "websites": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://layer1compute.com"
+    }
+  ],
   "categories": []
 }
