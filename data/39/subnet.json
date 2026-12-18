@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Kokoah",
   "github": [
-    "https://github.com/tplr-ai/basilica"
+    "https://github.com/kokoahdotcom/kokoah-subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/39/v4.png",
+  "image_url": "https://kokoah.com/icons/apple-touch-icon.png",
   "description": "",
   "bittensor_discord_id": "1387865673690251445",
   "team": "",
-  "summary": "Basilica is a decentralized GPU compute marketplace built on the Bittensor network. It creates a trustless environment where GPU providers (miners) can offer compute resources, and validators ensure quality and reliability through cryptographic verification.",
+  "summary": "Kokoah brings intelligence to your Hyperliquid trading. Trade through Kokoah and earn extra rewards from the Kokoah subnet on Bittensor.",
   "categories": [
     "Compute"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://kokoah.com/"
+    }
+  ]
 }

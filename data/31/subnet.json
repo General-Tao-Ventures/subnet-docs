@@ -2,14 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "rec4ll",
+  "github": [
+    "https://github.com/rec4ll-main"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/31/v3.png",
+  "image_url": "https://avatars.githubusercontent.com/u/341811885?s=96&v=4",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Halftime is a decentralized multimodal intelligence project focused on context-aware analysis for media and advertising. Planned go-live Q2 2026.",
-  "websites": [],
+  "summary": "Recall is a decentralized RAG and memory API on Bittensor. Miners serve embeddings, reranking, vector search and LLM generation. The Recall API checks their work with continuous verified probes and real customer traffic, and validators set weights from those scores. Developers get encrypted vector databases, search and a free memory MCP for AI coding apps through one simple API.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://rec4ll.com/"
+    }
+  ],
   "categories": []
 }

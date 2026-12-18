@@ -2,19 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "CookingTAO",
   "github": [
-    "https://github.com/bitrecs/bitrecs-subnet"
+    "https://github.com/CookingTao"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/122/v2.png",
+  "image_url": "https://raw.githubusercontent.com/CookingTao/assets/refs/heads/main/logo-circle.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Bitrecs is a novel recommendation engine built on the Bittensor network. This implementation provides a framework for serving realtime e-commerce recommendations using LLMs. Miners are encouraged to experiment with their own implementations to improve latency and quality. We aim to provide relevant and timely recommendations for any ecommerce site.",
-  "websites": [],
-  "categories": [
-    "Marketing",
-    "Model Development"
-  ]
+  "summary": "Democratizing Bittensor Mining.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://cookingtao.com/"
+    }
+  ],
+  "categories": []
 }

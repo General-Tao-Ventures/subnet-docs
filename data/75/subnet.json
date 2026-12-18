@@ -2,22 +2,25 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Hippius",
   "github": [
-    "https://github.com/thenervelab/thebrain",
-    "https://github.com/thenervelab/hippius-validator",
-    "https://github.com/thenervelab/hippius-storage-miner"
+    "https://github.com/thenervelab/thebrain"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/75/v3.png",
+  "image_url": "https://hippius.com/brand/hippius-logo.png",
   "description": "",
   "bittensor_discord_id": "1349124437752152075",
   "team": "",
-  "summary": "Hippius is a decentralized cloud storage platform powered by a custom Substrate blockchain, IPFS, and S3-compatible storage.",
+  "summary": "Blockchain-backed cloud: storage, VMs, and apps with unmatched transparency, trust, and power.",
   "categories": [
     "Storage",
     "Compute",
     "Infrastructure"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://hippius.com/"
+    }
+  ]
 }

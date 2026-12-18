@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Liquidity",
   "github": [
     "https://github.com/creativebuilds/sn77"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/77/v2.svg",
+  "image_url": "https://sn77.xyz/assets/Logo.svg",
   "description": "",
   "bittensor_discord_id": "1351180132295118848",
   "team": "",
-  "summary": "A complete on-chain liquidity mining system for the Bittensor ecosystem.",
+  "summary": "Supply liquidity on external chains via uniswap, incentivize any project",
   "categories": [
     "DeFi"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://sn77.xyz"
+    }
+  ]
 }

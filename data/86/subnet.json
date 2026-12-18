@@ -2,13 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "RacksDock",
+  "github": [
+    "https://github.com/Racksdock"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://racksdock.com/icon-512.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Decentralized AI cloud: dedicated NVIDIA B300 GPU servers from independent providers, verified by the network.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://racksdock.com"
+    }
+  ],
+  "categories": []
 }

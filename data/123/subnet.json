@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "MANTIS",
   "github": [
     "https://github.com/Barbariandev/MANTIS"
   ],
@@ -16,6 +16,11 @@
     "Inference"
   ],
   "team": "",
-  "summary": "The Ultimate Signal Machine",
-  "websites": []
+  "summary": "Incentivizing cooperative prediction",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://mantis123.com"
+    }
+  ]
 }

@@ -2,18 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Pocket",
   "github": [
-    "https://github.com/threetau/kinitro"
+    "https://github.com/pocketerlily/pocket-tao"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/26/v5.png",
+  "image_url": "https://usepocket.fun/icon-512.png",
   "description": "",
   "bittensor_discord_id": "1321148494253264998",
   "team": "",
-  "summary": "Advancing Embodied Intelligence With Directed Incentives",
-  "categories": [
-    "Data Pipeline"
-  ],
-  "websites": []
+  "summary": "Personal RSI AI agents with their own cloud computer.",
+  "categories": [],
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://usepocket.fun"
+    }
+  ]
 }

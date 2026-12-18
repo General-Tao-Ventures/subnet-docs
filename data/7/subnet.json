@@ -2,19 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Tensorader",
   "github": [
-    "https://github.com/entrius/allways"
+    "https://github.com/Tensorader/subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/7/v2.png",
+  "image_url": "https://raw.githubusercontent.com/Tensorader/subnet/main/Tensorader/assets/logo.png",
   "description": "",
   "bittensor_discord_id": "1437494877578330174",
   "team": "",
-  "summary": "Allways is a Universal Transaction Layer enabling trustless, peer-to-peer native asset swaps across independent blockchains on Bittensor, currently live with BTC-TAO swaps.",
-  "websites": [],
-  "categories": [
-    "DeFi",
-    "Infrastructure"
-  ]
+  "summary": "Decentralized AI Trading Intelligence",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://tensorader.com"
+    }
+  ],
+  "categories": []
 }

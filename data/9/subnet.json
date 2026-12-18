@@ -2,20 +2,25 @@
   "$schema": "../../schema.json",
   "bittensor_id": "pre_training_llms",
   "letter": "",
-  "name": "",
+  "name": "iota",
   "github": [
-    "https://github.com/macrocosm-os/IOTA"
+    "https://github.com/macrocosm-os/iota"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/9/v2.png",
+  "image_url": "https://www.macrocosmos.ai/images/mc_logo_black.png",
   "description": "",
   "bittensor_discord_id": "1162768567821930597",
   "team": "",
-  "summary": "Incentivized Orchestrated Training Architecture (IOTA) is a framework for pretraining large language models across a network of heterogeneous, unreliable, permissionless and token incentivized machines. IOTA employs a data- and pipeline-parallel architecture to accelerate training and reduce hardware requirements for participants.",
+  "summary": "Bringing liquid training to the world",
   "categories": [
     "Distributed Training",
     "Model Development",
     "Macrocosmos"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://iota.macrocosmos.ai/"
+    }
+  ]
 }

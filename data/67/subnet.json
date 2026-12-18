@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Harnyx",
   "github": [
     "https://github.com/harnyx/harnyx"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://harnyx.ai/favicon.png",
   "description": "",
   "bittensor_discord_id": "1457737666316472351",
   "team": "",
-  "summary": "Harnyx provides deep research as a commodity via a competitive swarm of miners on Bittensor. Miners submit Python research agents that produce comprehensive, citation-backed analytical content at a fraction of the cost of centralized alternatives.",
-  "websites": [],
+  "summary": "Deep research as a commodity. Faster, cheaper, traceable research — produced by a competitive swarm of miners on Bittensor SN67.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://harnyx.ai/"
+    }
+  ],
   "categories": [
     "AI Agent"
   ]

@@ -2,13 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "ConnitoAI",
+  "github": [
+    "https://github.com/Connito-AI/Connito"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://connito.ai/images/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Contributors train specialized expert modules that are aggregated into powerful AI systems, without massive centralized compute.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://connito.ai/"
+    }
+  ]
 }

@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Gittensor",
   "github": [
-    "https://github.com/entrius/gittensor"
+    "https://github.com/entrius/gittensor/tree/main"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/74/v2.png",
+  "image_url": "https://gittensor.s3.us-east-2.amazonaws.com/gt-logo-white.png",
   "description": "",
   "bittensor_discord_id": "1349123574820245534",
   "team": "",
-  "summary": "Gittensor aims to accelerate the development of open source software (OSS) and enable OSS developers to be rewarded for meaningful work.",
-  "websites": [],
+  "summary": "autonomous software development",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://gittensor.io"
+    }
+  ],
   "categories": [
     "AI Agent"
   ]

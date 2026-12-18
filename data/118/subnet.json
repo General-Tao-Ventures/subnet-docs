@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "HeyDitto",
   "github": [
-    "https://github.com/mobiusfund/etf"
+    "https://github.com/orgs/ditto-assistant/repositories"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/88/v1.webp",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Incentivizing long-term conviction",
-  "websites": [],
+  "summary": "One agent that runs everything.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://heyditto.ai"
+    }
+  ],
   "categories": [
     "AI Agent"
   ]

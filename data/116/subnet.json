@@ -2,18 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Carbon",
   "github": [
-    "https://github.com/xpenlab/taolend"
+    "https://github.com/carbonphysicsai/Carbon"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/116/v1.png",
+  "image_url": "https://raw.githubusercontent.com/carbonphysicsai/Carbon/refs/heads/main/brand/assets/Carbon-Light-Logo.svg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "TaoLend is a decentralized lending protocol within the Bittensor ($TAO) ecosystem. It enables users to lend TAO with confidence while borrowers can secure loans using subnet ALPHA as collateral. By unlocking TAO liquidity and keeping ALPHA staked within subnets, TaoLend enhances both capital efficiency and network security.",
-  "websites": [],
-  "categories": [
-    "DeFi"
-  ]
+  "summary": "Transforming engineering simulations through machine learning",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://carbonphysics.ai"
+    }
+  ],
+  "categories": []
 }

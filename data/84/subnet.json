@@ -2,20 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Soren",
   "github": [
-    "https://github.com/TatsuProject/ChipForge_SN84",
-    "https://github.com/TatsuProject/chipforge_eda_server"
+    "https://github.com/sorenlabsio/soren"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/84/v1.png",
+  "image_url": "https://sorenlabs.io/sites/soren/images/apple-touch-icon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "ChipForge (SN84) introduces the first digital design subnet for decentralized hardware innovation. This subnet enables miners to compete in designing real silicon. Processor development is organized into on-chain challenges \u2014 spanning AI accelerators, cryptographic modules, mini-GPUs, and other critical components. Participants download specifications, leverage AI tools, and submit complete Verilog/SystemVerilog implementations. The highest-quality designs earn rewards while contributing to fully manufacturable chips.",
-  "websites": [],
-  "categories": [
-    "Infrastructure",
-    "Compute"
-  ]
+  "summary": "Soren is an audio AI platform to train and serve models that speak naturally, create music, and understand sound.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://sorenlabs.io"
+    }
+  ],
+  "categories": []
 }

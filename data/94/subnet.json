@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Cathedral",
+  "github": [
+    "https://github.com/cathedralai/cathedral-sandbox"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/94/v3.png",
+  "image_url": "https://cathedral.computer/assets/favicon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "CPU sandboxes powering reinforcement learning on Bittensor.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://cathedral.computer/"
+    }
+  ],
   "categories": [
     "Model Development"
   ]

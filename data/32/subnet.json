@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "its_ai",
   "letter": "",
-  "name": "",
+  "name": "ItsAI",
   "github": [
     "https://github.com/It-s-AI/llm-detection"
   ],
@@ -15,6 +15,11 @@
     "DeepFake Detection",
     "Model Development"
   ],
-  "summary": "It's AI incentivizes the development of systems that can identify LLM-generated content.",
-  "websites": []
+  "summary": "ItsAI is a bittensor subnet focused on high-quality AI detection for texts. Recognised as the most accurate AI detector by MGTD benchmark.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://its-ai.org/en"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Yanez",
   "github": [
     "https://github.com/yanez-compliance/MIID-subnet"
   ],
@@ -15,6 +15,11 @@
     "Yuma Accelerated"
   ],
   "team": "",
-  "summary": "MIID (Multimodal Inorganic Identity Dataset) is a next-generation identity testing and identity data generation subnet designed to enhance fraud detection, KYC systems, and name-matching algorithms.",
-  "websites": []
+  "summary": "Yanez SN54 generates synthetic identities for challenging Yanez humanhood, presence, and uniqueness detection models.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.yanez.ai"
+    }
+  ]
 }

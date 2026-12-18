@@ -2,12 +2,9 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Dojo",
   "github": [
-    "https://github.com/tensorplex-labs/dojo",
-    "https://github.com/tensorplex-labs/dojo-synthetic-api",
-    "https://github.com/tensorplex-labs/dojo-ui",
-    "https://github.com/tensorplex-labs/dojo-worker-api"
+    "https://github.com/tensorplex-labs/dojo"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/52/v1.jpg",

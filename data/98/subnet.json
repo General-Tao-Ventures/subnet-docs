@@ -2,17 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "NeverPlayAlone",
   "github": [
-    "https://github.com/orgs/SN98-ForeverMoney/repositories"
+    "https://github.com/neverplayalone/neverplayalone_subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/98/v2.png",
+  "image_url": "https://raw.githubusercontent.com/neverplayalone/neverplayalone_subnet/main/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "The REDACTED for @CreatorBid and beyond.",
-  "websites": [],
+  "summary": "Living AI Companions that create memories alongside you",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://neverplayalone.ai"
+    }
+  ],
   "categories": [
     "DeFi",
     "Financial Trading"

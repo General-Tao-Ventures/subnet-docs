@@ -2,19 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Axonry",
   "github": [
-    "https://github.com/subnet99/neza"
+    "https://github.com/AxOrganization/axonry"
   ],
   "hw_requirements": "",
-  "image_url": "https://raw.githubusercontent.com/General-Tao-Ventures/subnet-docs/main/data/99/logo.png",
+  "image_url": "https://basepic.com/rgU992Bi/image.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Focused on faster, higher-quality video generation, driving innovation, empowering creators, and enabling commercial impact.",
-  "websites": [],
-  "categories": [
-    "Computer Vision",
-    "Inference"
-  ]
+  "summary": "New Paradigm of decentralized training",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://axonry.ai/"
+    }
+  ],
+  "categories": []
 }

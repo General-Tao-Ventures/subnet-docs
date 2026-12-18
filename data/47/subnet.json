@@ -2,18 +2,19 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [
-    "https://github.com/reboot-org/reboot-subnet"
-  ],
+  "name": "Optia",
+  "github": [],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/47/v2.jpeg",
+  "image_url": "https://tryoptia.com/optia-tile-512.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Reboot Subnet \u2013 Robotics AI Network is a specialized Bittensor subnet for decentralized, AI-powered robotics services. It enables developers to build, deploy, and validate intelligent robotic systems on a blockchain-backed, incentive-driven network \u2014 combining distributed AI computation with secure consensus.",
-  "websites": [],
-  "categories": [
-    "Model Development"
-  ]
+  "summary": "",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://tryoptia.com"
+    }
+  ],
+  "categories": []
 }

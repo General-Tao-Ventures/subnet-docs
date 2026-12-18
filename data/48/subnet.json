@@ -2,9 +2,9 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Quantum Compute",
   "github": [
-    "https://github.com/qbittensor-labs/quantum"
+    "https://github.com/qbittensor-labs/quantum-compute"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/48/v2.jpeg",
@@ -15,6 +15,11 @@
     "Quantum Computing",
     "Compute"
   ],
-  "summary": "Quantum Compute (SN48) is a Bittensor subnet focused on democratizing access to quantum computing, creating an open marketplace for executing real quantum circuits on physical Quantum Processing Units (QPUs), and on quantum simulators scaled up to run on large HPC clusters.",
-  "websites": []
+  "summary": "Quantum Computing",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.qbittensorlabs.com/"
+    }
+  ]
 }

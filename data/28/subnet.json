@@ -2,13 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "SayGM",
+  "github": [
+    "https://github.com/taostat/gm-miner"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://saygm.com/apple-touch-icon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "Drop-in access to Claude, GPT, and Gemini.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://saygm.com/"
+    }
+  ]
 }

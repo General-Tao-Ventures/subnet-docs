@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Synth",
   "github": [
     "https://github.com/mode-network/synth-subnet"
   ],
@@ -15,6 +15,11 @@
     "DeFi",
     "Financial Trading"
   ],
-  "summary": "Synth creates the world's most powerful Synthetic price data for DeFi, enabling a paradigm shift in how agents model and optimise for the future.",
-  "websites": []
+  "summary": "Predictive intelligence for financial markets and beyond",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://synthdata.co"
+    }
+  ]
 }

@@ -2,13 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "KubeTEE",
+  "github": [
+    "https://github.com/KubeTEE-AI/kubetee-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://kubetee.ai/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": []
+  "summary": "KubeTEE AI Factory: Confidential Computing TEE Multi-Cluster K8s",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://kubetee.ai"
+    }
+  ],
+  "categories": []
 }

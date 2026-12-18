@@ -2,16 +2,16 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Claims",
   "github": [
-    "https://github.com/oneoneone-io/subnet-111"
+    "https://github.com/DeSciClaims/Claims"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/111/v1.jpeg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "A decentralized AI ecosystem built on the Bittensor network that specializes in collecting, validating, and serving high-quality user-generated content from platforms across the web.",
+  "summary": "Turning scientific literature into a structured claim-evidence graph",
   "websites": [],
   "categories": [
     "Data Pipeline",

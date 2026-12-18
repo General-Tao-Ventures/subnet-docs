@@ -2,15 +2,20 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Reliquary",
   "github": [
-    "https://github.com/tplr-ai/grail"
+    "https://github.com/reliquadotai/reliquary"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/81/v3.png",
+  "image_url": "https://www.reliqua.ai/reliquary-logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "grail focuses on post-training language models with verifiable inference capabilities. It leverages the GRAIL protocol (Guaranteed Rollout Authenticity via Inference Ledger) to ensure cryptographically verifiable model outputs during reinforcement learning rollouts.",
-  "websites": []
+  "summary": "The RL layer of Bittensor",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.reliqua.ai/"
+    }
+  ]
 }

@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "gamma",
   "letter": "",
-  "name": "",
+  "name": "Teutonic",
   "github": [
-    "https://github.com/tplr-ai/templar"
+    "https://github.com/unarbos/teutonic"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/3/v3.png",
+  "image_url": "https://teutonic.ai/favicon.png",
   "description": "",
   "bittensor_discord_id": "1222226314824777853",
   "team": "",
-  "summary": "Incentivized Wide-Internet Training.",
+  "summary": "Coordinated Learning",
   "categories": [
     "Distributed Training"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.teutonic.ai/"
+    }
+  ]
 }

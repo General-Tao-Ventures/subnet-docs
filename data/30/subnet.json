@@ -2,14 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Endure Network",
+  "github": [
+    "https://github.com/Endure-Network/endure-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://docs.endure.network/img/favicon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "The risk intelligence network",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://endure.network/"
+    }
+  ],
   "categories": []
 }

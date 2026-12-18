@@ -2,21 +2,26 @@
   "$schema": "../../schema.json",
   "bittensor_id": "score_vision",
   "letter": "",
-  "name": "",
+  "name": "Score",
   "github": [
-    "https://github.com/score-technologies/score-vision/"
+    "https://github.com/score-technologies/turbovision"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/44/v3.png",
+  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
   "description": "",
   "bittensor_discord_id": "1271486854830755981",
   "team": "",
-  "summary": "Score Vision is a decentralised computer vision framework built on Bittensor that drastically reduces the cost and time required for complex video analysis.",
+  "summary": "Making every camera intelligent",
   "categories": [
     "Computer Vision",
     "Sports Prediction",
     "Model Development",
     "Yuma Accelerated"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.wearescore.com/"
+    }
+  ]
 }

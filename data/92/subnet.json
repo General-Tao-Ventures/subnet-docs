@@ -2,18 +2,21 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "REAX",
   "github": [
-    "https://github.com/tensorclaw/tensorclaw"
+    "https://github.com/reaxlabs/reax-subnet"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://reax.co/assets/reax-logo-512.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "TensorClaw is a decentralized LLM inference subnet that aggregates high-quality LLM API nodes globally and exposes them through a unified, load-balanced, OpenAI-compatible API with anti-cheat verification.",
-  "websites": [],
-  "categories": [
-    "Inference"
-  ]
+  "summary": "Verified decision-model inference on Bittensor.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://reax.co/"
+    }
+  ],
+  "categories": []
 }

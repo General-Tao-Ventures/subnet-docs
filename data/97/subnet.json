@@ -2,19 +2,24 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "Ingot",
   "github": [
-    "https://github.com/unitone-labs/FlameWire"
+    "https://github.com/DendriteLabs/ingot"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/97/v2.png",
+  "image_url": "https://theingot.ai/brand/ingot-logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "FlameWire powers Ethereum, Bittensor, SUI, and more through a decentralized RPC/API infrastructure with global coverage, preserving crypto's core values decentralization, availability, and censorship resistance.",
+  "summary": "Open models, cast small.",
   "categories": [
     "Model Development",
     "Inference"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://theingot.ai"
+    }
+  ]
 }

@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "True Performance Network",
   "github": [
-    "https://github.com/taofu-labs/tpn-subnet"
+    "https://github.com/taofu-labs/true-performance-network"
   ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/65/v3.jpg",
+  "image_url": "https://taofu-labs.github.io/truepn-branding/assets/img/logo-mark.png",
   "description": "",
   "bittensor_discord_id": "1342275465267642408",
   "team": "",
-  "summary": "TPN is a decentralized subnet designed to empower secure, private, and geographically diverse internet access through a global network of VPN providers. By coordinating miners and validators, TPN ensures reliable, censorship-resistant connectivity while rewarding contributors for their participation.",
+  "summary": "Distributed AI model compression & optimization engine",
   "categories": [
     "Infrastructure"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.trueperformancenetwork.com/"
+    }
+  ]
 }

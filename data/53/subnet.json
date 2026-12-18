@@ -2,18 +2,23 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
+  "name": "engy",
   "github": [
-    "https://github.com/EfficientFrontier-SignalPlus/EfficientFrontier"
+    "https://github.com/hanlinai/engy"
   ],
   "hw_requirements": "",
   "image_url": "https://backprop.finance/assets/subnet-logos/53/v1.jpg",
   "description": "",
   "bittensor_discord_id": "1302975822554202142",
   "team": "",
-  "summary": "Efficient Frontier is a project initiated by SignalPlus and Bittensor, designed to identify the optimal risk-weighted trading strategies through the integration of decentralized machine learning networks and live trading data. This project will leverage Bittensor's innovative blockchain-powered AI learning protocol to advance our journey in discovering optimal crypto trading strategies. Furthermore, through the use of SignalPlus' market-leading platform, every day users will now be equipped with a professional trading toolkit that is available right on their desktop, enabling true democratised access and empowering the open-access initiative.",
+  "summary": "Verified inference for frontier open models.",
   "categories": [
     "Financial Trading"
   ],
-  "websites": []
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://engy.ai"
+    }
+  ]
 }

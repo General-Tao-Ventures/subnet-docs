@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Attelier",
+  "github": [
+    "https://github.com/attelierai/attelierai_subnet/"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/126/v1.jpg",
+  "image_url": "https://attelier.ai/images/bittensor_logo.jpg",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "Decentralized Generative Video Platform",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://attelier.ai"
+    }
+  ],
   "categories": [
     "Fraud Protection",
     "Cybersecurity"

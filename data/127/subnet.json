@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Zils",
+  "github": [
+    "https://github.com/ooo-hq/zils"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/127/v1.png",
+  "image_url": "https://raw.githubusercontent.com/ooo-hq/zils-brand/main/logo/zils-icon.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "Small, fast decision models that replace expensive LLM calls. Miners compete to train the best open model.",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://zils.ai"
+    }
+  ],
   "categories": [
     "Financial Trading",
     "DeFi"

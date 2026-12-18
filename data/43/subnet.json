@@ -2,7 +2,7 @@
   "$schema": "../../schema.json",
   "bittensor_id": "graphite",
   "letter": "",
-  "name": "",
+  "name": "Graphite",
   "github": [
     "https://github.com/GraphiteAI/Graphite-Subnet"
   ],

@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Nepher Robotics",
+  "github": [
+    "https://github.com/nepher-ai/nepher-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
+  "image_url": "https://avatars.githubusercontent.com/u/243286101?s=200&v=4",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
-  "websites": [],
+  "summary": "Pioneering Simulation-First Robotics Development",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.nepher.ai/"
+    }
+  ],
   "categories": [
     "Robotics",
     "Reinforcement Learning"

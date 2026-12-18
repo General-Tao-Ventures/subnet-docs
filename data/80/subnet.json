@@ -2,15 +2,22 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "OpenRoboto",
+  "github": [
+    "https://github.com/openroboto-ai/openroboto-subnet"
+  ],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/80/v2.svg",
+  "image_url": "https://www.openroboto.ai/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Dogelayer aims to return mining rewards to those who create real value",
-  "websites": [],
+  "summary": "An open competition on Bittensor for continuously improving robotics models and collecting egocentric data",
+  "websites": [
+    {
+      "label": "website",
+      "url": "https://www.openroboto.ai/"
+    }
+  ],
   "categories": [
     "Mining"
   ]

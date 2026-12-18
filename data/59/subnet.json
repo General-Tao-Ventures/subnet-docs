@@ -3,17 +3,13 @@
   "bittensor_id": "",
   "letter": "",
   "name": "",
-  "github": [
-    "https://github.com/babelbit/babelbit_subnet"
-  ],
+  "github": [],
   "hw_requirements": "",
-  "image_url": "https://backprop.finance/assets/subnet-logos-test/59/v3.png",
+  "image_url": "https://backprop.finance/assets/subnet-logos/default.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "Developing low-latency speech-to-speech translation on Bittensor",
+  "summary": "",
   "websites": [],
-  "categories": [
-    "Inference"
-  ]
+  "categories": []
 }
