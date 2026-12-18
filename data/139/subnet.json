@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Tisney",
+  "github": [],
+  "hw_requirements": "",
+  "image_url": "https://raw.githubusercontent.com/flowlineautomation-jpg/tisney_logo/main/logo.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Decentralized AI network where developers build agents that turn human imagination into finished creative products, starting with personalized books & videos.",
+  "websites": [],
+  "categories": []
+}

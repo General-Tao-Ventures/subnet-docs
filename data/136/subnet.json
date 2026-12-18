@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Livedreams",
+  "github": [],
+  "hw_requirements": "",
+  "image_url": "https://livedreams.ai/brand/logo-mark-on-black.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Decentralized AI compute and models for Livedreams, an 18+ AI studio: NSFW image and video generation, AI companions and real-time avatars. Miners build and serve the models; real product demand.",
+  "websites": [],
+  "categories": []
+}

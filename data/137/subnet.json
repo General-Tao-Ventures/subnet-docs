@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Prexon AI",
+  "github": [
+    "https://github.com/prexon-ai/prexon-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://prexonai.com/prexon.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "A Bittensor subnet for training and evaluating draft heads for speculative decoding.",
+  "websites": [],
+  "categories": []
+}

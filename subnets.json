@@ -2553,5 +2553,211 @@
             "Infrastructure"
         ],
         "subnet_id": 128
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Microtensor",
+        "github": [
+            "https://github.com/microtensor-io/microtensor-subnet"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://www.microtensor.cloud/logo",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Task-specific small models that match frontier quality at a fraction of the cost, with proof. Miners fine-tune specialists; validators test them on hidden, rotating tasks and re-run their calls, so every published score is a verified measurement, not a claim.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 129
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Atlas",
+        "github": [
+            "https://github.com/atlas-compute/atlas-compute"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://atlasbox.cloud/apple-icon.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Dedicated-core CPU servers on vetted physical hardware.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 130
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Unidroid",
+        "github": [
+            "https://github.com/Unidroid-AI/unidroid-subnet"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://raw.githubusercontent.com/Unidroid-AI/.github/main/profile/assets/favicon-512.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Real and synthetic robotics datasets, plus rewarded challenges for post-training robot brains. Physical AI.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 131
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "kitani",
+        "github": [
+            "https://github.com/kitani-inc/kitani-subnet"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://kitani.ai/logo.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Uncensored language models for kitani.ai",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 132
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "signet",
+        "github": [
+            "https://github.com/Signtech-Lab/signet-subnet"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://signtech.ai/logo.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Signet combines advanced AI and linguistic research to deliver translation with nuance, context, and clarity.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 133
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Chain Insights",
+        "github": [],
+        "hw_requirements": "",
+        "image_url": "https://chain-insight.ai/logo.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Investigation infrastructure for agents and analysts",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 134
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Layer 1",
+        "github": [
+            "https://github.com/layer1compute/layer1"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://layer1compute.com/brand/layer1-icon-512.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "The physical layer of Bittensor",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 135
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Livedreams",
+        "github": [],
+        "hw_requirements": "",
+        "image_url": "https://livedreams.ai/brand/logo-mark-on-black.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Decentralized AI compute and models for Livedreams, an 18+ AI studio: NSFW image and video generation, AI companions and real-time avatars. Miners build and serve the models; real product demand.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 136
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Prexon AI",
+        "github": [
+            "https://github.com/prexon-ai/prexon-subnet"
+        ],
+        "hw_requirements": "",
+        "image_url": "https://prexonai.com/prexon.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "A Bittensor subnet for training and evaluating draft heads for speculative decoding.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 137
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "",
+        "github": [],
+        "hw_requirements": "",
+        "image_url": "",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 138
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "Tisney",
+        "github": [],
+        "hw_requirements": "",
+        "image_url": "https://raw.githubusercontent.com/flowlineautomation-jpg/tisney_logo/main/logo.png",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "Decentralized AI network where developers build agents that turn human imagination into finished creative products, starting with personalized books & videos.",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 139
+    },
+    {
+        "$schema": "../../schema.json",
+        "bittensor_id": "",
+        "letter": "",
+        "name": "",
+        "github": [],
+        "hw_requirements": "",
+        "image_url": "",
+        "description": "",
+        "bittensor_discord_id": "",
+        "team": "",
+        "summary": "",
+        "websites": [],
+        "categories": [],
+        "subnet_id": 140
     }
 ]

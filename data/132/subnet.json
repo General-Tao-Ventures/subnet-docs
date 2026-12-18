@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "kitani",
+  "github": [
+    "https://github.com/kitani-inc/kitani-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://kitani.ai/logo.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Uncensored language models for kitani.ai",
+  "websites": [],
+  "categories": []
+}

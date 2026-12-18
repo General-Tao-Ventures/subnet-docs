@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Layer 1",
+  "github": [
+    "https://github.com/layer1compute/layer1"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://layer1compute.com/brand/layer1-icon-512.png",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "The physical layer of Bittensor",
+  "websites": [],
+  "categories": []
+}

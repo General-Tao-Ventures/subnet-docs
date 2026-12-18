@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "Microtensor",
+  "github": [
+    "https://github.com/microtensor-io/microtensor-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://www.microtensor.cloud/logo",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Task-specific small models that match frontier quality at a fraction of the cost, with proof. Miners fine-tune specialists; validators test them on hidden, rotating tasks and re-run their calls, so every published score is a verified measurement, not a claim.",
+  "websites": [],
+  "categories": []
+}
