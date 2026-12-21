@@ -13,14 +13,43 @@ Usage:
 import datetime
 import glob
 import json
+import math
 import sys
 
 from jsonschema import Draft7Validator
 
 
-def profile_errors(validator, path):
+def _reject_constant(name):
+    raise ValueError(f"{name} is not valid JSON")
+
+
+def _finite_float(text):
+    value = float(text)
+    if not math.isfinite(value):
+        raise ValueError(f"{text} overflows to infinity")
+    return value
+
+
+def _finite_int(text):
+    value = int(text)
+    if abs(value) > sys.float_info.max:  # JS JSON.parse would read it as Infinity
+        raise ValueError(f"{text[:20]}... is too large")
+    return value
+
+
+def load_strict(path):
+    """json.load, but NaN, Infinity and overflowing numbers are errors: Python
+    would accept them and generate_subnets.py would write them out as tokens
+    that strict JSON parsers reject."""
     with open(path) as f:
-        subnet = json.load(f)
+        return json.load(f, parse_constant=_reject_constant, parse_float=_finite_float, parse_int=_finite_int)
+
+
+def profile_errors(validator, path):
+    try:
+        subnet = load_strict(path)
+    except ValueError as e:
+        return [f"not strict JSON: {e}"]
     if "profile" not in subnet:
         return []
     profile = subnet["profile"]

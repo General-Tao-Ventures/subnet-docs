@@ -40,6 +40,6 @@ output_file = "./subnets.json"
 
 # Write the aggregated data to the output file
 with open(output_file, "w") as outfile:
-    json.dump(subnets, outfile, indent=4)
+    json.dump(subnets, outfile, indent=4, allow_nan=False)
 
 print(f"Aggregated subnets data has been written to {output_file}")
