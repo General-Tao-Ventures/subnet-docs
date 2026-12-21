@@ -2,13 +2,22 @@ name: Generate Subnets
 
 on:
   push:
+    branches: [main]
     paths:
       - "data/**"
       - "categories.json"
+      - "schema.json"
+      - "generate_subnets.py"
+      - "validate_profiles.py"
+      - "tests/**"
   pull_request:
     paths:
       - "data/**"
       - "categories.json"
+      - "schema.json"
+      - "generate_subnets.py"
+      - "validate_profiles.py"
+      - "tests/**"
 
 permissions:
   contents: write
@@ -19,12 +28,23 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+
+      - name: Install jsonschema
+        run: pip install "jsonschema>=4,<5"
+
+      - name: Check profile blocks
+        run: |
+          python ./validate_profiles.py
+          python ./validate_profiles.py tests/fixtures/profile-valid.json
+          if python ./validate_profiles.py tests/fixtures/profile-invalid.json; then
+            echo "the invalid fixture passed validation"; exit 1
+          fi
 
       - name: Generate subnets.json
         run: python ./generate_subnets.py
