@@ -1,0 +1,88 @@
+{
+  "name": "Example",
+  "profile": {
+    "label": "AI inference",
+    "roles": [
+      {
+        "name": "R0",
+        "description": "d"
+      },
+      {
+        "name": "R1",
+        "description": "d"
+      },
+      {
+        "name": "R2",
+        "description": "d"
+      },
+      {
+        "name": "R3",
+        "description": "d"
+      },
+      {
+        "name": "R4",
+        "description": "d"
+      },
+      {
+        "name": "R5",
+        "description": "d"
+      },
+      {
+        "name": "R6",
+        "description": "d"
+      },
+      {
+        "name": "R7",
+        "description": "d"
+      },
+      {
+        "name": "R8",
+        "description": "d"
+      },
+      {
+        "name": "R9",
+        "description": "d"
+      },
+      {
+        "name": "R10",
+        "description": "d"
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Application inference",
+        "description": "Run model requests for apps."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Pay as you go",
+          "amount": 1,
+          "billingUnit": "1000 requests",
+          "features": [
+            "API access"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://example.com/pricing"
+      },
+      "costExplanation": "Service pricing only. Registration burn is separate."
+    },
+    "faq": [
+      {
+        "question": "Who runs the network?",
+        "answer": "Miners serve requests and validators score them."
+      }
+    ],
+    "sources": [
+      "https://example.com",
+      "https://github.com/example/example-subnet"
+    ],
+    "updatedAt": "2026-12-21"
+  }
+}

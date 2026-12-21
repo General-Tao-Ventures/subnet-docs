@@ -108,7 +108,11 @@ The Backprop subnet profile page can show what your subnet does, who takes part,
 - Every section is optional. Leave out a section you have no information for: the page shows it as unavailable rather than guessing.
 - Write from your own website, docs or team. List those pages in `sources` so reviewers can check them.
 - `pricing` is the price of your product or service, not the alpha token price and not the registration burn.
+- Pricing must agree with itself: `not_offered` has no plans, `free` plans cost 0 (or no amount), and a plan with an `amount` above 0 needs a `currency`.
+- All text is shown as plain text: HTML and Markdown are not rendered.
+- `updatedAt` is a real date, at most one day ahead of today (UTC).
 - Limits: 10 roles, 10 use cases, 10 plans, 20 FAQ entries; URLs must be `https://`. `schema.json` has the full rules, and CI rejects a profile that breaks them (`python validate_profiles.py`, needs `pip install jsonschema`).
+- Do not edit `subnets.json` by hand: it is generated from `data/` when your PR is merged, and CI refuses a PR whose `subnets.json` differs from the generator's output.
 
 ## Contribution Process
 
