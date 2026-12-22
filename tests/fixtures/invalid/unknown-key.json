@@ -1,0 +1,53 @@
+{
+  "name": "Example",
+  "profile": {
+    "label": "AI inference",
+    "roles": [
+      {
+        "name": "Miner",
+        "description": "Serves inference requests."
+      },
+      {
+        "name": "Validator",
+        "description": "Scores response quality and availability."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Application inference",
+        "description": "Run model requests for apps."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Pay as you go",
+          "amount": 1,
+          "billingUnit": "1000 requests",
+          "features": [
+            "API access"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://example.com/pricing"
+      },
+      "costExplanation": "Service pricing only. Registration burn is separate."
+    },
+    "faq": [
+      {
+        "question": "Who runs the network?",
+        "answer": "Miners serve requests and validators score them."
+      }
+    ],
+    "sources": [
+      "https://example.com",
+      "https://github.com/example/example-subnet"
+    ],
+    "updatedAt": "2026-12-21",
+    "extra": true
+  }
+}

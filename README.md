@@ -74,6 +74,47 @@ Simply upload the image satisyfing the conditions above to the S3 bucket at the 
 `assets/subnet-logos/{netuid}/v{id}.{format}`
 -->
 
+### 4. Profile Page Content (Optional)
+
+The Backprop subnet profile page can show what your subnet does, who takes part, what it costs to use and common questions. Add them to `subnet.json` under `profile`:
+
+```jsonc
+"profile": {
+  "label": "AI inference",
+  "roles": [
+    { "name": "Miner", "description": "Serves inference requests." },
+    { "name": "Validator", "description": "Scores response quality and availability." }
+  ],
+  "useCases": [
+    { "title": "Application inference", "description": "Run model requests for apps." }
+  ],
+  "pricing": {
+    "model": "usage_based", // free, usage_based, subscription, contact_sales or not_offered
+    "currency": "USD",
+    "plans": [
+      { "name": "Pay as you go", "amount": 1, "billingUnit": "1000 requests", "features": ["API access"] }
+    ],
+    "cta": { "label": "View pricing", "url": "https://example.com/pricing" },
+    "costExplanation": "Service pricing only. Registration burn is separate."
+  },
+  "faq": [
+    { "question": "Who runs the network?", "answer": "Miners serve requests and validators score them." }
+  ],
+  "sources": ["https://example.com", "https://github.com/your-org/your-repo"], // required: where the content comes from
+  "updatedAt": "2026-12-21" // required: date of this content, YYYY-MM-DD
+}
+```
+
+- Every section is optional. Leave out a section you have no information for: the page shows it as unavailable rather than guessing.
+- `label` is the short category on the profile hero, e.g. "AI inference". Leave it out if your first entry in `categories` already says it: the page then shows that category.
+- Write from your own website, docs or team. List those pages in `sources` so reviewers can check them.
+- `pricing` is the price of your product or service, not the alpha token price and not the registration burn.
+- Pricing must agree with itself: `not_offered` has no plans, `free` plans cost 0 (or no amount), and a plan with an `amount` above 0 needs a `currency`.
+- All text is shown as plain text: HTML and Markdown are not rendered.
+- `updatedAt` is a real date, at most one day ahead of today (UTC).
+- Limits: 10 roles, 10 use cases, 10 plans, 20 FAQ entries; URLs must be `https://`. `schema.json` has the full rules, and CI rejects a profile that breaks them (`python validate_profiles.py`, needs `pip install jsonschema`).
+- Do not edit `subnets.json` by hand: it is generated from `data/` when your PR is merged, and CI refuses a PR whose `subnets.json` differs from the generator's output.
+
 ## Contribution Process
 
 1. Fork this repository
@@ -88,7 +129,8 @@ The `generate_subnets.py` script processes all subnet folders and generates cons
 
 - It scans all directories in the `data/` folder
 - Processes each subnet's `subnet.json` file and incorporates the `description.html` content when available
-- Validates the JSON against the schema to ensure all required fields are present
+- Checks that every category is listed in `categories.json`
+- `validate_profiles.py` checks each `profile` block against `schema.json` (on every PR and push)
 - Generates standardized output files with consistent formatting for downstream use (e.g. Subnet Info page on Backprop Finance)
 
 > [!NOTE]

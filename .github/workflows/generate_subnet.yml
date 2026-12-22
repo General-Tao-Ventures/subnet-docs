@@ -2,13 +2,24 @@ name: Generate Subnets
 
 on:
   push:
+    branches: [main]
     paths:
       - "data/**"
       - "categories.json"
+      - "schema.json"
+      - "generate_subnets.py"
+      - "validate_profiles.py"
+      - "tests/**"
+      - "subnets.json"
   pull_request:
     paths:
       - "data/**"
       - "categories.json"
+      - "schema.json"
+      - "generate_subnets.py"
+      - "validate_profiles.py"
+      - "tests/**"
+      - "subnets.json"
 
 permissions:
   contents: write
@@ -19,15 +30,44 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
           python-version: "3.x"
 
+      - name: Install jsonschema
+        run: pip install "jsonschema>=4,<5"
+
+      # Blocks a PR; on main it only reports, so one bad profile cannot stop
+      # subnets.json from regenerating for every other subnet (the indexer
+      # drops whatever does not fit).
+      - name: Check profile blocks
+        continue-on-error: ${{ github.event_name == 'push' }}
+        run: |
+          python ./validate_profiles.py
+          python ./validate_profiles.py tests/fixtures/profile-valid.json
+          python ./validate_profiles.py --expect-invalid tests/fixtures/invalid/*.json
+
       - name: Generate subnets.json
         run: python ./generate_subnets.py
+
+      # subnets.json is what the indexer reads. A PR may commit it only as the
+      # generator writes it, so nothing reaches it without passing data/ and
+      # the checks above.
+      - name: Refuse hand edits of subnets.json
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qx subnets.json \
+             && ! git diff --quiet -- subnets.json; then
+            echo "subnets.json differs from what generate_subnets.py writes."
+            echo "Drop subnets.json from this PR and edit data/<netuid>/subnet.json only:"
+            echo "subnets.json is regenerated on merge."
+            exit 1
+          fi
 
       - name: Commit and push changes
         if: github.event_name == 'push'
