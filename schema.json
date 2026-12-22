@@ -107,7 +107,7 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 60,
-          "description": "Short category shown on the profile hero, e.g. \"AI inference\"",
+          "description": "Short category shown on the profile hero, e.g. \"AI inference\". Leave it out if the first entry in categories already says it: the page then shows that category.",
           "pattern": "[^\\s\\u200b-\\u200d\\u2060\\ufeff]"
         },
         "roles": {

@@ -106,6 +106,7 @@ The Backprop subnet profile page can show what your subnet does, who takes part,
 ```
 
 - Every section is optional. Leave out a section you have no information for: the page shows it as unavailable rather than guessing.
+- `label` is the short category on the profile hero, e.g. "AI inference". Leave it out if your first entry in `categories` already says it: the page then shows that category.
 - Write from your own website, docs or team. List those pages in `sources` so reviewers can check them.
 - `pricing` is the price of your product or service, not the alpha token price and not the registration burn.
 - Pricing must agree with itself: `not_offered` has no plans, `free` plans cost 0 (or no amount), and a plan with an `amount` above 0 needs a `currency`.
