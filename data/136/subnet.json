@@ -18,7 +18,7 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Livedreams (SN136) runs an open competition for the best real-time AI companion video model. Miners build models that turn a voice into a live, full-body video call in vertical phone format, with lips that follow the voice. Validators test every submitted model with secret scripted calls and pay the best one, and LiveDreams hosts the winning model for its users.",
+    "about": "Livedreams (SN136) runs an open competition for the best real-time AI companion video model. Miners build models that turn a voice into a live, full-body video call in vertical phone format, with lips that follow the voice. Validators test every submitted model with secret scripted calls and pay the best one. The winning model is meant to be hosted by LiveDreams for its users; the first competition window closes at the end of December 2026.",
     "roles": [
       {
         "name": "Miners",
@@ -32,7 +32,7 @@
     "useCases": [
       {
         "title": "Real-time AI companion video calls",
-        "description": "Live, voice-driven video calls with an AI companion, served by LiveDreams on top of the winning model."
+        "description": "Live, voice-driven video calls with an AI companion, which LiveDreams plans to serve on top of the winning model."
       }
     ],
     "sources": [

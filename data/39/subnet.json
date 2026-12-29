@@ -50,7 +50,7 @@
         "label": "Open Kokoah",
         "url": "https://kokoah.com/"
       },
-      "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% per order, on top of Hyperliquid's own fees. Joining the subnet as a miner costs a one-time fee in TAO set by the network."
+      "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% per order, on top of Hyperliquid's own fees."
     },
     "sources": [
       "https://kokoah.com/",
