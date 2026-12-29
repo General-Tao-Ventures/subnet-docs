@@ -81,6 +81,7 @@ The Backprop subnet profile page can show what your subnet does, who takes part,
 ```jsonc
 "profile": {
   "label": "AI inference",
+  "about": "Example runs a decentralized inference network. Miners serve model requests and validators score their quality and speed.",
   "roles": [
     { "name": "Miner", "description": "Serves inference requests." },
     { "name": "Validator", "description": "Scores response quality and availability." }
@@ -107,6 +108,7 @@ The Backprop subnet profile page can show what your subnet does, who takes part,
 
 - Every section is optional. Leave out a section you have no information for: the page shows it as unavailable rather than guessing.
 - `label` is the short category on the profile hero, e.g. "AI inference". Leave it out if your first entry in `categories` already says it: the page then shows that category.
+- `about` is the plain-text intro of the profile page's About section: what the subnet does, who uses it and how it works, in 2-4 sentences (at most 1200 characters). The profile page uses it instead of `description.html`.
 - Write from your own website, docs or team. List those pages in `sources` so reviewers can check them.
 - `pricing` is the price of your product or service, not the alpha token price and not the registration burn.
 - Pricing must agree with itself: `not_offered` has no plans, `free` plans cost 0 (or no amount), and a plan with an `amount` above 0 needs a `currency`.
