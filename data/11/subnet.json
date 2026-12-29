@@ -50,7 +50,7 @@
         "label": "Create a sandbox",
         "url": "https://trajrl.com/pricing"
       },
-      "costExplanation": "Prepaid balance, billed by the second while a sandbox runs, at a fixed hourly price for its size. Sandboxes are removed with their disks when the balance reaches zero. Current billing details are on the pricing page."
+      "costExplanation": "Prepaid balance, billed by the second while a sandbox runs, at a fixed hourly price for its size. The docs say a stopped sandbox still costs its disk, while the pricing page lists disk as not charged; check the pricing page for current terms. Sandboxes are removed with their disks when the balance reaches zero."
     },
     "sources": [
       "https://trajrl.com/docs",

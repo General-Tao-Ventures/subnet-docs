@@ -21,7 +21,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Solve the graph problems they receive within a time limit, using the provided baseline solvers or their own. Rewards depend on solution quality relative to the best answer in the group and to a greedy benchmark."
+        "description": "Solve the graph problems they receive within a time limit, using the provided baseline solvers or their own. Scoring compares each solution with the best answer in the group and a greedy benchmark, but the latest published validator code sends all weight to the owner's burn uid, so miners currently earn no rewards."
       },
       {
         "name": "Validators",

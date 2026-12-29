@@ -609,7 +609,7 @@
                     "label": "Create a sandbox",
                     "url": "https://trajrl.com/pricing"
                 },
-                "costExplanation": "Prepaid balance, billed by the second while a sandbox runs, at a fixed hourly price for its size. Sandboxes are removed with their disks when the balance reaches zero. Current billing details are on the pricing page."
+                "costExplanation": "Prepaid balance, billed by the second while a sandbox runs, at a fixed hourly price for its size. The docs say a stopped sandbox still costs its disk, while the pricing page lists disk as not charged; check the pricing page for current terms. Sandboxes are removed with their disks when the balance reaches zero."
             },
             "sources": [
                 "https://trajrl.com/docs",
@@ -2436,11 +2436,12 @@
                     "label": "Open Kokoah",
                     "url": "https://kokoah.com/"
                 },
-                "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% per order, on top of Hyperliquid's own fees."
+                "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% on perpetual orders and spot sells, on top of Hyperliquid's own fees. Spot buys carry no Kokoah fee."
             },
             "sources": [
                 "https://kokoah.com/",
-                "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md"
+                "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md",
+                "https://kokoah.com/llms.txt"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -2668,7 +2669,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Solve the graph problems they receive within a time limit, using the provided baseline solvers or their own. Rewards depend on solution quality relative to the best answer in the group and to a greedy benchmark."
+                    "description": "Solve the graph problems they receive within a time limit, using the provided baseline solvers or their own. Scoring compares each solution with the best answer in the group and a greedy benchmark, but the latest published validator code sends all weight to the owner's burn uid, so miners currently earn no rewards."
                 },
                 {
                     "name": "Validators",
@@ -2995,7 +2996,7 @@
                     "label": "See plans",
                     "url": "https://tryoptia.com/#pricing"
                 },
-                "costExplanation": "A free AI visibility scan needs no card. Paid plans are billed monthly and can be cancelled at any time; Monitor, Grow and Scale can also be billed yearly at ten times the monthly price. Agency pricing is agreed on a call."
+                "costExplanation": "A free AI visibility scan needs no card. Monitor, Grow and Scale are billed monthly and can be cancelled at any time, or billed yearly at ten times the monthly price. Agency pricing is agreed on a call, and Done-for-you starts with a call where its terms are set."
             }
         },
         "subnet_id": 47

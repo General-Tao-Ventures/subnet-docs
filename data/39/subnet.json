@@ -50,11 +50,12 @@
         "label": "Open Kokoah",
         "url": "https://kokoah.com/"
       },
-      "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% per order, on top of Hyperliquid's own fees."
+      "costExplanation": "Kokoah charges a Hyperliquid builder fee of 0.045% on perpetual orders and spot sells, on top of Hyperliquid's own fees. Spot buys carry no Kokoah fee."
     },
     "sources": [
       "https://kokoah.com/",
-      "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md"
+      "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md",
+      "https://kokoah.com/llms.txt"
     ],
     "updatedAt": "2026-12-29"
   }
