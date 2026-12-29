@@ -2901,6 +2901,34 @@
             }
         ],
         "categories": [],
+        "profile": {
+            "about": "Optia (SN47) is a Bittensor subnet that produces AI search visibility data. Miners collect what AI assistants and search engines show for real buyer questions, and validators score that data. Optia turns it into reports that show businesses how often ChatGPT, Claude, Perplexity and Google recommend them, and what to fix.",
+            "roles": [
+                {
+                    "name": "Miners",
+                    "description": "Run jobs such as collecting AI assistant answers with their citations, search engine results, keyword, backlink, Maps and brand-signal data, and rewriting AI-written marketing drafts. Miners may use any data source."
+                },
+                {
+                    "name": "Validators",
+                    "description": "Score miner output by consensus between miners, their own spot checks and by fetching the evidence behind each answer, then set weights on chain."
+                }
+            ],
+            "useCases": [
+                {
+                    "title": "AI visibility reports",
+                    "description": "Track how often AI assistants recommend a business, and why, through the AI Visibility Index."
+                },
+                {
+                    "title": "Search and SEO data",
+                    "description": "Live search results, AI Overviews, keyword, backlink and local listing data for a market or country."
+                }
+            ],
+            "sources": [
+                "https://github.com/optia-ai/optia-subnet",
+                "https://tryoptia.com/"
+            ],
+            "updatedAt": "2026-12-29"
+        },
         "subnet_id": 47
     },
     {
