@@ -20,5 +20,67 @@
   ],
   "categories": [
     "Infrastructure"
-  ]
+  ],
+  "profile": {
+    "about": "BEAM is a decentralized data transfer network. A user says where data needs to go, operators compete to move it, and delivery is measured and paid according to performance. A central coordinator, BeamCore, assigns chunks and records delivery without carrying the data itself.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Orchestrators run pools of workers and compete for transfer chunks on measured delivery performance. Workers move chunks from source storage to destination using short-lived, chunk-scoped access."
+      },
+      {
+        "name": "Validators",
+        "description": "Read delivery results from the coordinator, verify delivery and set the weights that share rewards among operators."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Cross-cloud data sync",
+        "description": "Move data between providers such as AWS S3, Cloudflare R2, Google Cloud and Hugging Face."
+      },
+      {
+        "title": "AI dataset movement",
+        "description": "Distribute datasets for training and inference across compute clusters."
+      },
+      {
+        "title": "Agent and event-driven transfers",
+        "description": "Machine-to-machine transfers triggered by events or AI agents, with SDKs, a CLI and MCP support."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Transfer",
+          "amount": 0.01,
+          "billingUnit": "GB",
+          "features": [
+            "Plus a $0.10 base fee per transfer"
+          ]
+        },
+        {
+          "name": "Room transfer",
+          "amount": 0.02,
+          "billingUnit": "GB",
+          "features": [
+            "Plus a $0.20 base fee per transfer"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Billing docs",
+        "url": "https://docs.b1m.ai/docs/billing"
+      },
+      "costExplanation": "Usage is charged in credits worth $0.001 each, bought by card, TAO or the subnet token. Other services such as distributed compute runs have their own credit rates."
+    },
+    "sources": [
+      "https://docs.b1m.ai",
+      "https://b1m.ai",
+      "https://docs.b1m.ai/docs/architecture.md",
+      "https://docs.b1m.ai/docs/billing.md",
+      "https://raw.githubusercontent.com/Beam-Network/beam/main/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

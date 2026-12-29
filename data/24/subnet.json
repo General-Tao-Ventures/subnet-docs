@@ -22,5 +22,34 @@
       "label": "website",
       "url": "https://ms.computer"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Ms. Computer is a distributed cloud that runs on machines supplied by miners. It hosts static websites and containerized apps, and rents isolated sandboxes by the hour for running code, builds and AI agents. An OpenAI-compatible inference network pooling different kinds of GPUs is listed as coming soon.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners run the published miner agent, which executes customer workloads in an isolated sandbox runtime on their own host. They serve directly from a public IP, must keep the agent unmodified and up to date, and go through a qualification period of about four hours before they can earn."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators continuously check that registered miners run the published agent with the resources they advertise and that they serve work correctly."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Website and app hosting",
+        "description": "Deploy static sites, APIs and server-rendered apps from a project folder; each app runs on two independent machines."
+      },
+      {
+        "title": "Sandboxed code execution",
+        "description": "Rent isolated environments for testing, builds, untrusted code or AI agents."
+      }
+    ],
+    "sources": [
+      "https://ms.computer/",
+      "https://ms.computer/start",
+      "https://github.com/misscomputer/mscomputer-miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

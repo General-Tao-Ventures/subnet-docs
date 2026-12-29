@@ -21,5 +21,88 @@
   "categories": [
     "AI Agent",
     "Marketing"
-  ]
+  ],
+  "profile": {
+    "about": "SN21 predicts the outcomes of changes made to Google Ads campaigns. Miners submit containerized models that forecast campaign changes over 7, 14 and 28 days, and are scored against the real results once they settle. The subnet is linked to AdTAO, a product from Omnisystems LLC for AI-managed Google Ads.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train a model, package it as a container image and commit its digest on chain. The subnet runs it daily on a fresh set of real account changes; it outputs P10, P50 and P90 ranges and is scored as outcomes settle, into a rolling standing."
+      },
+      {
+        "name": "Validators",
+        "description": "Score settled predictions, turn each miner's standing into weights using the published curve and set them on chain. Scores can be reproduced from public receipts."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Forecast the effect of an ad change",
+        "description": "Estimate how a budget, bidding strategy, target or pause change is likely to move campaign results."
+      },
+      {
+        "title": "Google Ads optimization",
+        "description": "AdTAO provides diagnostics, predictions, alerts and monitoring for Google Ads accounts, accessible to AI tools through MCP."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "GBP",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "750 credits a month on the home account",
+            "1,500 welcome credits for the first 30 days"
+          ]
+        },
+        {
+          "name": "Always-On",
+          "amount": 39,
+          "billingUnit": "month",
+          "features": [
+            "3,000 credits a month",
+            "Real-time alerts, portfolio view and full history"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 200,
+          "billingUnit": "month",
+          "features": [
+            "25,000 credits a month"
+          ]
+        },
+        {
+          "name": "Agency",
+          "amount": 750,
+          "billingUnit": "month",
+          "features": [
+            "115,000 credits a month",
+            "White-label diagnostic and prospect audits"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "amount": 2000,
+          "billingUnit": "month",
+          "features": [
+            "From this amount; 400,000 or more credits a month"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://adtao.io/pricing"
+      },
+      "costExplanation": "Tools draw on credits from one rate card, where 1 credit is 1p. Reading and analysing your own account is free."
+    },
+    "sources": [
+      "https://adtao.io/",
+      "https://adtao.io/pricing",
+      "https://github.com/ippcteam/SN21-adtao"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

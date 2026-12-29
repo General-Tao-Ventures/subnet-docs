@@ -20,5 +20,31 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Instant is an inference network on Bittensor subnet 46 with an OpenAI-compatible API. Customer requests go to the subnet's router, which passes each one to a miner who serves it using an API key from a supported model provider. That key is sealed inside an attested secure enclave so that nobody, including the miner, can read it.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Deploy the subnet's proxy in a confidential virtual machine with their own funded provider API keys sealed inside. They are paid for each token served, at a reference rate per model plus a speed bonus."
+      },
+      {
+        "name": "Validators",
+        "description": "Turn each epoch's settled work into a weight row, have it checked by an independent audit and set the weights on chain. No GPU is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Calling open models through one API",
+        "description": "Send requests to an OpenAI-compatible endpoint serving DeepSeek, GLM, Kimi and Qwen models."
+      }
+    ],
+    "sources": [
+      "https://instantnetwork.ai/",
+      "https://instantnetwork.ai/docs",
+      "https://instantnetwork.ai/llms-full.txt",
+      "https://github.com/Subnet46/sn46-validator"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

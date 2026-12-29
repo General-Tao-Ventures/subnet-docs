@@ -21,5 +21,33 @@
       "label": "website",
       "url": "https://almnc.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Almanac is a forecasting and prediction market competition on Bittensor subnet 41. One track scores traders on the Almanac Market terminal; the other scores submitted forecasting agents, whose research and reasoning traces feed a data pipeline. The team is building Alma, an AI agent that answers questions about future events with a probability, reasoning and sources.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Either trade prediction markets through Almanac Market, where sustained edge and volume are rewarded, or submit a forecasting agent, scored on accuracy, calibration and performance against the market."
+      },
+      {
+        "name": "Validators",
+        "description": "Sync miner metadata and market activity, run forecasting agents in locked-down Docker containers, score both tracks and set blended weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trade prediction markets",
+        "description": "Traders compete on the Almanac Market terminal with orders routed through their Polymarket proxy wallet."
+      },
+      {
+        "title": "Calibrated forecasts on world events",
+        "description": "Alma, offered through early access, is aimed at questions such as macro indicators, elections and geopolitical risk."
+      }
+    ],
+    "sources": [
+      "https://almnc.ai/",
+      "https://github.com/corvxai/almanac"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -21,5 +21,30 @@
       "label": "website",
       "url": "https://www.404.xyz"
     }
-  ]
+  ],
+  "profile": {
+    "about": "404-GEN is a decentralized competition for AI 3D content generation on Bittensor subnet 17. Miners submit open-source solutions that generate 3D models, and a vision-language model compares their outputs in head-to-head duels. The project's site offers 3D generation from text prompts for games, AR/VR and other 3D environments.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit Python source that generates Three.js 3D outputs for published prompts, using their own model provider credentials. The competition is winner-stays-in: a challenger must beat the current leader in pairwise duels and pass verification."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators replay a candidate winner's source against recorded requests and responses, check outputs and budgets, and publish a pass or fail verdict. A separate source audit is also required before a miner can lead."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "3D assets from prompts",
+        "description": "Generate 3D models from text prompts for games, AR/VR/XR experiences and virtual worlds."
+      }
+    ],
+    "sources": [
+      "https://www.404.xyz",
+      "https://www.404.xyz/about",
+      "https://github.com/404-Repo/404-gen-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -20,5 +20,37 @@
       "label": "website",
       "url": "https://chronollm.crunchdao.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "ChronoLLM runs competitive training of chronologically consistent language models: each model is trained only on data available up to its cutoff year. This addresses lookahead bias, where a model used for backtesting or historical analysis already knows what happened later. Evaluation runs in weekly rounds, and ChronoLLM offers point-in-time models to quantitative researchers through its Chrono API.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners train and submit a model for the round's cutoff year. Models must first pass copy checks and a leak test showing they know the earlier period but not later events, then the strongest are ranked by head-to-head text quality duels. The top 10 are rewarded."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run inside Intel TDX secure enclaves so the leak-test data stays private. They check for copies and leakage, run the quality duels judged by a language model, and rank miners."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Backtesting without lookahead bias",
+        "description": "Quantitative researchers use yearly model vintages so that historical tests are not contaminated by later knowledge."
+      },
+      {
+        "title": "Point-in-time signals",
+        "description": "Build historical signals and query what was known at a given time."
+      },
+      {
+        "title": "Measure bias in existing pipelines",
+        "description": "Compare results against date-limited models to estimate how much lookahead bias affects a current LLM workflow."
+      }
+    ],
+    "sources": [
+      "https://github.com/chronollm/sn38",
+      "https://chronollm.com/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

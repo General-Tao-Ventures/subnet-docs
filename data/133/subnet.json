@@ -18,5 +18,33 @@
       "url": "https://signtech.ai/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Signet is a subnet for translating American Sign Language video into English text. Miners train a fixed model architecture and submit only the weights, and validators run every submission on the same evaluation clips in daily rounds. The best model of each round wins, and its weights are published after the result.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train the model and submit one weights file per round, paying a fee in subnet tokens that is burned. They do not serve requests, and copies of other submissions or past winners score nothing."
+      },
+      {
+        "name": "Validators",
+        "description": "Run each submitted model on the round's evaluation clips, score the English output with MetricX-24 and chrF, and set weights. Validators without a suitable GPU can copy the reference validator's weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Accessible communication",
+        "description": "Sign language to English translation for settings such as education, media, workplaces and public services."
+      },
+      {
+        "title": "Open translation research",
+        "description": "Each round's winning weights are public and can be used as a starting point for further training."
+      }
+    ],
+    "sources": [
+      "https://github.com/Signtech-Lab/signet-subnet",
+      "https://signtech.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

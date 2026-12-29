@@ -20,5 +20,33 @@
   ],
   "categories": [
     "Financial Trading"
-  ]
+  ],
+  "profile": {
+    "about": "MVTRX is a subnet for market research and trading agents. Miners' automated strategies compete in an agent-based limit order book simulator, and an optional training component builds a shared order-book model from the simulation data. The team is also building an exchange for Bittensor alpha tokens, which in the current release can only be tested on a local network.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Host trading agents that place and cancel orders in simulated books, scored on risk-adjusted market making and trading skill with enough activity. They may also train the shared order-book model."
+      },
+      {
+        "name": "Validators",
+        "description": "Run the simulator, send market state to miners, score their responses and set weights. They can optionally score training gradients."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trading strategy testing",
+        "description": "Develop and backtest algorithms against a detailed order-by-order market simulation."
+      },
+      {
+        "title": "Order-book model training",
+        "description": "Jointly train a generative model on simulated order book data."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/taos-im/sn-79/main/README.md",
+      "https://mvtrx.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

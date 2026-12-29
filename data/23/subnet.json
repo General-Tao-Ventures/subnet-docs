@@ -21,5 +21,55 @@
   "categories": [
     "Cybersecurity",
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Trishool sells AI inference aimed at security work, serving an abliterated GLM model (one with refusals removed) through an OpenAI-compatible API. The models run inside confidential computing hardware, and customers can verify the hardware, code and model that serve them. Miners supply the GPU servers that host these models. The project has said it also plans to train its own cyber security models.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run GPU servers with Intel TDX and NVIDIA confidential computing that host Trishool's published release. They are paid for keeping these machines online and meeting uptime, speed and reliability targets, not for the volume of traffic."
+      },
+      {
+        "name": "Validators",
+        "description": "Re-run the public pay calculation each epoch and set weights on chain from the result."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Confidential security analysis",
+        "description": "Send source code, logs or incident data to a model without the machine operator being able to read it when the Trishool proxy is used."
+      },
+      {
+        "title": "Verifiable private inference",
+        "description": "Check a signed hardware report to confirm which code and model weights are serving requests."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "GLM 5.4 Abliterated",
+          "features": [
+            "$0.98 per 1M input tokens",
+            "$0.18 per 1M cached input tokens",
+            "$3.08 per 1M output tokens"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Sign up",
+        "url": "https://trishool.ai/pricing"
+      },
+      "costExplanation": "Billed per token with no plans or minimums. The model can be tried in a playground, and adding a card gives $5 of API credit."
+    },
+    "sources": [
+      "https://trishool.ai/",
+      "https://trishool.ai/docs/providers",
+      "https://github.com/TrishoolAI/trishool-miner",
+      "https://trishool.ai/blog/phase-4",
+      "https://trishool.ai/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

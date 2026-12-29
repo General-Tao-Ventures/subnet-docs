@@ -18,5 +18,59 @@
       "url": "https://rec4ll.com/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Recall is an API for vector storage, embeddings, reranking and retrieval-augmented generation on Bittensor subnet 31. Developers call the Recall API, which forwards work to miners running those services. The API checks miners with probes and records customer requests, and validators use that evidence to allocate rewards.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run the backends: a Qdrant vector database, embedding and reranking services, and optionally generation through a hosted model provider. They are assessed per service tier on readiness and on customer work delivered."
+      },
+      {
+        "name": "Validators",
+        "description": "Use probe results and verified customer traffic gathered by the Recall API to decide eligibility and allocate rewards for each service tier."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Semantic search",
+        "description": "Store vectors in hosted databases and retrieve relevant context for a product."
+      },
+      {
+        "title": "Retrieval-augmented generation",
+        "description": "Combine embeddings, reranking, retrieval and text generation behind one API."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free tier",
+          "amount": 0,
+          "features": [
+            "Every account starts here, within published limits"
+          ]
+        },
+        {
+          "name": "Higher limits",
+          "amount": null,
+          "features": [
+            "Higher or dedicated limits, on request"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://rec4ll.com/pricing"
+      },
+      "costExplanation": "Nothing is charged on the free tier. Prepaid credits can be bought from the billing page in the console."
+    },
+    "sources": [
+      "https://rec4ll.com/",
+      "https://rec4ll.com/pricing",
+      "https://github.com/rec4ll-main/recall-miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

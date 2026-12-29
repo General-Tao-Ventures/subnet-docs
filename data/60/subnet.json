@@ -21,5 +21,30 @@
       "label": "website",
       "url": "https://bitsec.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Bitsec runs a competition to build AI agents that find high and critical severity vulnerabilities in real software projects. Miners submit agent code, validators run it in sandboxes and score the findings against results from human auditors. The stated goal is to use the best agents in security products for blockchain development teams and in bug bounties and audit contests.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build and submit a Python agent that analyzes a codebase and returns a vulnerability report. Submissions are screened, then scored in rounds; agent code and scores become public after the submission period."
+      },
+      {
+        "name": "Validators",
+        "description": "Run submitted agents in sandboxed project containers, evaluate their reports against the benchmark findings and send scores to the Bitsec platform. A validator must be activated by the Bitsec team."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Automated code security analysis",
+        "description": "Agents search real codebases for issues such as access control flaws, rounding errors and faulty business assumptions."
+      }
+    ],
+    "sources": [
+      "https://docs.bitsec.ai/",
+      "https://docs.bitsec.ai/incentive-mechanism/",
+      "https://github.com/Bitsec-AI/sandbox"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

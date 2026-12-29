@@ -21,5 +21,25 @@
       "label": "website",
       "url": "https://danilabs.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "DaniLabs is building an AI inference service on Bittensor, with stated priorities of not retaining prompts or responses, fast responses and competitive cost. The inference service is still in development. Miners run models, and validators score them from signed performance reports that are checked against finalized chain data.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run the separate DaniLabs miner kit to serve assigned text and video models. Their share depends on measured availability and delivered work, with performance measures such as decode speed, time to first token, completion reliability and latency."
+      },
+      {
+        "name": "Validators",
+        "description": "Run a lightweight CPU worker that verifies the signed performance reports, checks miner registrations against finalized chain state, scores miners and submits weights."
+      }
+    ],
+    "sources": [
+      "https://github.com/DaniLabsAI/subnet",
+      "https://github.com/DaniLabsAI/.github",
+      "https://github.com/DaniLabsAI/subnet/blob/main/docs/validator-reports.md",
+      "https://danilabs.ai/docs/validators/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

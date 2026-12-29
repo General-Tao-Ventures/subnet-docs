@@ -20,5 +20,34 @@
       "label": "website",
       "url": "https://www.pareton.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. The seated leader earns the subnet emission while it holds the top position; the rest is burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Check each patch for integrity and allowed changes, build it in a reproducible container, and benchmark the current leader and up to five challengers on the same sampled prompts on one GPU pod."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Lower GPU cost for a production workload",
+        "description": "A team describes its model, GPUs and latency limit, and candidate changes are kept only if they reduce GPU time without breaking that limit."
+      },
+      {
+        "title": "Reviewable serving improvements",
+        "description": "Gains arrive as code and configuration diffs that the team can inspect before using them."
+      }
+    ],
+    "sources": [
+      "https://www.pareton.ai/",
+      "https://www.pareton.ai/docs",
+      "https://github.com/Pareton-ai/pareton"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

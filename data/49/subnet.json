@@ -21,5 +21,34 @@
   "categories": [
     "Robotics",
     "Reinforcement Learning"
-  ]
+  ],
+  "profile": {
+    "about": "Nepher Robotics runs robotics tournaments in simulation. Miners train control policies and submit them, and validators evaluate them in isolated sandboxes against standardized NVIDIA Isaac Lab environments. The wider Nepher platform focuses on simulation, training and sim-to-real transfer for engineers, researchers and companies.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train policies locally and submit an agent signed with their hotkey to a tournament. After an admin review, up to three top submissions are approved and share the reward."
+      },
+      {
+        "name": "Validators",
+        "description": "Download eligible agents, run them in sandboxed Isaac Lab environments, submit scores that are averaged by stake, and set weights. Unresolved weight is burned."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Robotics policy competitions",
+        "description": "Compare robot control policies on standardized simulated benchmarks."
+      },
+      {
+        "title": "Sim-to-real development",
+        "description": "Use simulation environments and validated policies as a path toward running on real hardware."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/README.md",
+      "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/docs/incentive_mechanism.md",
+      "https://docs.nepher.ai/whitepaper"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

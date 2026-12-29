@@ -21,5 +21,33 @@
   "categories": [
     "Robotics",
     "Data Pipeline"
-  ]
+  ],
+  "profile": {
+    "about": "OpenRoboto is a subnet for improving vision-language-action models that control robots, and for collecting first-person video data of human work. Model submissions are evaluated in simulation and on real robot arms. The project also offers robotics data collection, teleoperation and deployment services to robotics companies and research labs.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train a robot control model, upload the full checkpoint to Hugging Face, pay the evaluation burn and announce the model commit on chain. Separate tracks cover simulation and real robot tasks, and part of the emission goes to egocentric data collection."
+      },
+      {
+        "name": "Validators",
+        "description": "Set weights on chain from evaluation results. The evaluation rules, seed derivation and tooling are public, while held-out task data and the scoring service are run by the subnet owner."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Robot policy benchmarking",
+        "description": "Models are tested on shared tasks, with real robot trials published on video."
+      },
+      {
+        "title": "Robotics training data",
+        "description": "Companies and labs can commission first-person, multi-camera, gripper, glove or teleoperation recordings."
+      }
+    ],
+    "sources": [
+      "https://www.openroboto.ai/",
+      "https://github.com/openroboto-ai/openroboto-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

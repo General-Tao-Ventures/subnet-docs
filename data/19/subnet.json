@@ -20,5 +20,104 @@
   ],
   "categories": [
     "Infrastructure"
-  ]
+  ],
+  "profile": {
+    "about": "Blockmachine provides RPC and archive node access for Bittensor, Ethereum and other EVM chains, served by independent miners. Developers and applications point standard JSON-RPC requests at its endpoints, which are routed to available nodes in Europe or US East. Performance data is published on public dashboards, and there are free, subscription and pay-as-you-go tiers.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run full and archive RPC nodes. A score based on success rate, reliability, latency and, for archive nodes, throughput sets how much traffic a node is likely to get. Rewards are shared among top nodes by compute units served. Incorrect responses can lead to suspension."
+      },
+      {
+        "name": "Validators",
+        "description": "Set miner weights on chain, based on the compute units each miner served."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Application RPC access",
+        "description": "Send standard JSON-RPC requests from wallets, dapps and backend services to supported chains."
+      },
+      {
+        "title": "Archive and trace queries",
+        "description": "Query historical chain state on paid plans."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "10K request units per month",
+            "100 requests per minute",
+            "No archive or trace API"
+          ]
+        },
+        {
+          "name": "Standard",
+          "amount": 9,
+          "billingUnit": "month",
+          "features": [
+            "5M request units per month",
+            "1,000 requests per minute",
+            "Archive and trace API"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 25,
+          "billingUnit": "month",
+          "features": [
+            "20M request units per month",
+            "12,000 requests per minute",
+            "Archive and trace API"
+          ]
+        },
+        {
+          "name": "Business",
+          "amount": 125,
+          "billingUnit": "month",
+          "features": [
+            "100M request units per month",
+            "30,000 requests per minute"
+          ]
+        },
+        {
+          "name": "Business Plus",
+          "amount": 499,
+          "billingUnit": "month",
+          "features": [
+            "500M request units per month",
+            "100,000 requests per minute"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "amount": 999,
+          "billingUnit": "month",
+          "features": [
+            "1B request units per month",
+            "250,000 requests per minute"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://blockmachine.io/pricing"
+      },
+      "costExplanation": "Each accepted request costs 1 request unit regardless of method. Overage and pay-as-you-go rates depend on plan or lifetime spend. A keyless tier allows 60 requests per minute per IP."
+    },
+    "sources": [
+      "https://blockmachine.io/",
+      "https://blockmachine.io/pricing",
+      "https://blockmachine.io/miners",
+      "https://blockmachine.io/incentive-mechanism",
+      "https://raw.githubusercontent.com/taostat/blockmachine/main/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

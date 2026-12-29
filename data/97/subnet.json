@@ -21,5 +21,30 @@
       "label": "website",
       "url": "https://theingot.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Ingot is a subnet for making large open models smaller. Miners quantize a fixed teacher model, and the validator crowns the copy whose outputs stay closest to the original within a memory limit. Winning models are published on Hugging Face for anyone to use.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit a single quantized GGUF file for an open competition, within its memory limit. It is scored by KL divergence from the teacher, lower being better, and must beat the current king by a set margin to take its place."
+      },
+      {
+        "name": "Validators",
+        "description": "The validator checks submissions, rejects duplicates, evaluates each model against the teacher on samples from several task domains and crowns new kings."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Smaller open models to run",
+        "description": "Download the winning quantized models from Hugging Face to run large models with less memory."
+      }
+    ],
+    "sources": [
+      "https://theingot.ai",
+      "https://theingot.ai/llms.txt",
+      "https://github.com/DendriteLabs/ingot"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

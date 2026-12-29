@@ -18,5 +18,38 @@
       "url": "https://layer1compute.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Layer 1 is a subnet for physical GPU infrastructure. It pays participants who own and operate GPU servers, either under long-term contracts or as open node providers, and supplies that capacity to Bittensor or resells it on demand. Payment obligations are recorded in a public ledger.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Own or operate GPU servers. Anyone with an 8-GPU NVIDIA B300, B200 or H200 node can apply to add it and is paid per GPU-hour after validation; larger deployments are paid under contract."
+      },
+      {
+        "name": "Validators",
+        "description": "Layer 1's validator sets weights to repay what each hotkey is owed. Other validators set no weights and earn dividends in proportion to stake."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Long-term offtake for GPU owners",
+        "description": "Owners rent server capacity to the subnet on multi-year contracts backed by on-chain collateral."
+      },
+      {
+        "title": "GPU capacity for Bittensor",
+        "description": "Subnets and marketplaces can draw on capacity supplied through Layer 1."
+      },
+      {
+        "title": "Hardware sourcing and operations",
+        "description": "Participants can get help buying servers and running them, or earn by operating servers for others."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/layer1compute/layer1/main/README.md",
+      "https://layer1compute.com",
+      "https://layer1compute.com/llms.txt"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

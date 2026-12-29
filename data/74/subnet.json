@@ -20,5 +20,28 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "Gittensor is a subnet that rewards open source software contributions. Miners earn TAO for pull requests that are merged into a whitelisted set of repositories. Validators confirm account ownership and score each contribution.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners are contributors who register a fine-grained GitHub access token with validators and open pull requests to recognized repositories. Only merged work earns; no miner server is required."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators verify the miner's GitHub account and merged pull requests, score them on code quality, repository share and programming language, and distribute rewards within each repository's emission share."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Rewarding open source work",
+        "description": "Direct incentives to developers whose pull requests are merged into listed open source projects."
+      }
+    ],
+    "sources": [
+      "https://github.com/entrius/gittensor"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

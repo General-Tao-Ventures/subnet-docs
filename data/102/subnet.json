@@ -17,5 +17,29 @@
       "label": "website",
       "url": "https://connito.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Connito is a network for decentralized training of large language models with a mixture-of-experts design. Contributors train small specialised expert modules alongside a frozen base model, and accepted work is folded into a shared model, so no single participant moves or trains the whole model. Task areas shown include math, finance, law and agents.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train small residual experts next to the frozen base model (Qwen3.6-35B-A3B) and submit the results."
+      },
+      {
+        "name": "Validators",
+        "description": "Score each miner's expert against the pretrained base, publish the best of each round as the next round's starting point and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Specialised expert model training",
+        "description": "Clients define training tasks, including data sources and settings, for an expert model. A customer training platform is still on the roadmap."
+      }
+    ],
+    "sources": [
+      "https://connito.ai/",
+      "https://github.com/Connito-AI/Connito"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

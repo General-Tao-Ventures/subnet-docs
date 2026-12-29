@@ -18,5 +18,75 @@
       "url": "https://cadmind.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "CADmind turns a written description of a device or part into a 3D-printable design, with STL and STEP files, a parts list and assembly instructions. Its subnet, called einstein, gives real client design jobs to miners whose AI agents build each one as an engineering project with requirements and tests. A validator checks the result before it is delivered to the client.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run their own AI agent, using CADmind's hosted engineering tools, to design the client's device with requirements, sources, parts and tests. Scores come mainly from delivered jobs and the client's reaction, such as downloading or rating them."
+      },
+      {
+        "name": "Validators",
+        "description": "Assign each job to one miner, check the submitted design, deliver passing results, and set weights from job scores over the last 7 days. At present a single CADmind-operated validator does this and publishes hourly reports."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Custom parts without CAD skills",
+        "description": "Makers describe an enclosure, accessory or device and receive printable files."
+      },
+      {
+        "title": "Design access for developers and agents",
+        "description": "Request designs through the API or MCP on paid plans."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "400 credits total, no expiry"
+          ]
+        },
+        {
+          "name": "Hobbyist",
+          "amount": 20,
+          "billingUnit": "month",
+          "features": [
+            "500 credits a month",
+            "API and MCP access"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 49,
+          "billingUnit": "month",
+          "features": [
+            "1,300 credits a month",
+            "API and MCP access"
+          ]
+        },
+        {
+          "name": "Max",
+          "amount": 99,
+          "billingUnit": "month",
+          "features": [
+            "3,000 credits a month",
+            "API and MCP access"
+          ]
+        }
+      ],
+      "costExplanation": "Prices before tax. A typical single-part design uses about 41 credits and a multi-part device about 45."
+    },
+    "sources": [
+      "https://cadmind.ai/",
+      "https://github.com/cadmindai/cadmind-einstein"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

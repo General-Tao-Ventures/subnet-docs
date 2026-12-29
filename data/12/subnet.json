@@ -20,5 +20,33 @@
       "label": "website",
       "url": "https://horde-ecosystem.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Horde runs two products on subnet 12 that share one alpha token. ComputeHorde provides CPU and GPU compute that validators of other Bittensor subnets can use for their validation jobs through a Python SDK. FactoryHorde is a second mechanism for AI software factories that turn a written brief into software; it is in private testing and its public start was planned for December 2026.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "In ComputeHorde, miners supply CPU and GPU executors that run jobs sent by validators, and can post collateral to be eligible for external jobs. In FactoryHorde, miners build software factories that compete on briefs."
+      },
+      {
+        "name": "Validators",
+        "description": "In ComputeHorde, validators send compute jobs to miners, cross-check a small share of the results and score the work. In FactoryHorde, validators test factories on increasingly complex briefs and the best factory wins."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Offload subnet validation compute",
+        "description": "Other subnets send heavy, deterministic validation jobs to ComputeHorde miners while keeping weight setting in their own validator."
+      },
+      {
+        "title": "Software from a written brief",
+        "description": "FactoryHorde aims to build, extend and maintain software from a brief. It is still in private testing."
+      }
+    ],
+    "sources": [
+      "https://horde-ecosystem.com/",
+      "https://github.com/backend-developers-ltd/ComputeHorde"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

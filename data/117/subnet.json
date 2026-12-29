@@ -17,5 +17,78 @@
       "label": "website",
       "url": "https://everyframe.studio/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "EveryFrame is an AI video studio that offers several video and image models, such as Seedance, Veo and Kling, on one credit balance, with tools for editing existing footage. It is built on Bittensor subnet 117, where independent miners serve generation requests through third-party model providers.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners run an approved worker in an attested cloud enclave using their own provider API keys, with no GPU needed. They choose which models to offer and at what discount, and are rewarded for verified delivered work."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run a reviewed validator release, weigh reviewed jobs and set on-chain weights each epoch."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Video generation from text",
+        "description": "Create clips with several video models side by side, with each price shown before rendering."
+      },
+      {
+        "title": "Editing existing footage",
+        "description": "Director tools can change backgrounds, replace a person, reframe to vertical, lip-sync, add sound and upscale."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Pay as you go",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "Top-ups from $5 for 2,500 credits",
+            "Top-up credits do not expire"
+          ]
+        },
+        {
+          "name": "Creator",
+          "amount": 19.99,
+          "billingUnit": "month",
+          "features": [
+            "11,000 credits"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 99.99,
+          "billingUnit": "month",
+          "features": [
+            "60,000 credits"
+          ]
+        },
+        {
+          "name": "Studio",
+          "amount": 399.99,
+          "billingUnit": "month",
+          "features": [
+            "267,000 credits"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View plans",
+        "url": "https://app.everyframe.studio/plan"
+      },
+      "costExplanation": "Generation is paid in credits, with the price of each model shown before rendering. Yearly plans are 10% cheaper."
+    },
+    "sources": [
+      "https://everyframe.studio/",
+      "https://subnet.everyframe.studio",
+      "https://github.com/everyframe-studios/everyframe-miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

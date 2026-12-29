@@ -18,5 +18,34 @@
       "url": "https://www.chipforge.io/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "ChipForge is a subnet for open chip design competitions, run by Tatsu. Each competition, called a quest, sets a design target with fixed limits, such as a small AI accelerator that must run a set of real models. Miners submit complete hardware designs, and validators evaluate them with open-source chip design tools.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit Verilog or SystemVerilog designs for the active quest. A design that beats the current score to beat becomes a record and, after a probation period, is paid from subnet emissions for a fixed window."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators download submissions, run synthesis, simulation and layout analysis through the ChipForge EDA server, score them and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Competitive chip design",
+        "description": "Hardware designers compete on defined targets such as AI accelerators, cryptographic modules and other processor components."
+      },
+      {
+        "title": "Processor IP for edge devices",
+        "description": "ChipForge presents neural processing unit and RISC-V microcontroller designs for uses such as smart cameras, industrial sensing and IoT gateways."
+      }
+    ],
+    "sources": [
+      "https://github.com/TatsuProject/ChipForge_SN108",
+      "https://docs.chipforge.io/",
+      "https://www.chipforge.io/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

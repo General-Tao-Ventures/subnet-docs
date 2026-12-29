@@ -18,5 +18,33 @@
       "label": "website",
       "url": "https://ur.xyz/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "UR is a decentralized privacy network. Network operators run privacy servers and sell the traffic, and independent providers carry that traffic for them. Validators measure provider performance, and those measurements determine emissions. Consumer products such as a VPN are offered under URnetwork.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Providers run nodes that carry encrypted traffic for operators. Most are paid through an operator's pool, which is scored on usage and measured liveness and latency. Large fleets can hold their own UID and are scored on the breadth of distinct routable IP ranges serving clients."
+      },
+      {
+        "name": "Validators",
+        "description": "Stake the subnet token, run a routing verification protocol to measure the network, and submit weights using commit-reveal."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Private internet access",
+        "description": "Encrypted traffic routing that underpins VPN and other privacy products from URnetwork."
+      },
+      {
+        "title": "Running a privacy network business",
+        "description": "Operators run privacy servers on the network and sell the traffic they serve."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/urfoundation/sn/main/README.md",
+      "https://ur.xyz/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

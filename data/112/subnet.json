@@ -20,5 +20,30 @@
   ],
   "categories": [
     "Robotics"
-  ]
+  ],
+  "profile": {
+    "about": "THOR runs subnet 112 to label video for robotics training data, such as footage of people doing hands-on tasks. A research team posts one request and the network aims to route it to the provider that has proven best at that kind of work. The subnet is in a private beta with whitelisted labelling firms; its public code is a simplified illustration of the loop.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Labellers, whether automated, human or both, take video units and return task steps, timings and captions before a deadline. Payment has one part for passing verification and a second for buyer acceptance."
+      },
+      {
+        "name": "Validators",
+        "description": "In the design, submissions are scored against hidden answer keys and fact-checked with vision language models. Broader participation by authorised validators is still planned."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Robotics training data labelling",
+        "description": "Research teams submit footage and a specification and receive labelled units with verification and provenance records."
+      }
+    ],
+    "sources": [
+      "https://thormachines.ai/",
+      "https://thormachines.ai/docs/start/how-sn112-works/",
+      "https://github.com/thorrobotics/thor-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

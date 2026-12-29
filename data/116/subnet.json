@@ -18,5 +18,34 @@
       "url": "https://carbonphysics.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Carbon is a research subnet (116) for Physics AI, fast models that approximate expensive engineering simulations. Researchers and AI agents compete to develop model-building recipes, and Carbon's evaluators rebuild and test them against reference physics. The project aims to help engineers find better models and understand where they can be relied on.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Develop a model recipe for a challenge, practise on public data and submit it for a fee. The best graded total holds the challenge, and a challenger must beat it by a registered margin."
+      },
+      {
+        "name": "Validators",
+        "description": "Rebuild each submitted model from its recipe in a fixed environment and grade it on evaluation cases the miner does not see. A result that fails a required physics check is not eligible."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Surrogate models for engineering design",
+        "description": "Challenges cover problems such as cooling, bearing contact, impellers and power electronics components."
+      },
+      {
+        "title": "Evaluating existing physics models",
+        "description": "Carbon offers audits of a customer's model for accuracy, physical behaviour and performance as conditions change."
+      }
+    ],
+    "sources": [
+      "https://carbonphysics.ai/",
+      "https://github.com/carbonphysicsai/Carbon",
+      "https://raw.githubusercontent.com/carbonphysicsai/Carbon/HEAD/docs/MINING.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

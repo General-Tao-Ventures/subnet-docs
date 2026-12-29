@@ -18,5 +18,33 @@
       "url": "https://tensorader.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Tensorader is a subnet for simulated algorithmic trading. Miners run their own strategies and send signed position orders to a shared simulation API, which prices them against the live Hyperliquid BTC perpetual market and tracks each miner's equity. Traders can receive signals from top-performing miners, with entry, take-profit, stop-loss and leverage, and connect them to MetaTrader 5.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners trade virtual funds by sending signed orders over HTTPS or WebSocket. Only the BTCUSDC pair is supported, with leverage from 1 to 10 and a required stop-loss. They are scored on live performance."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators fetch miner performance rows from the Tensorader API, score them locally with the published formula and set on-chain weights for the top 21 eligible miners."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trading signals",
+        "description": "Receive BTC/USDC signals from top-ranked miners, including entry price, take-profit, stop-loss and leverage, and apply them through MetaTrader 5."
+      },
+      {
+        "title": "Strategy testing with virtual funds",
+        "description": "Developers run algorithmic strategies against live market prices without trading real money."
+      }
+    ],
+    "sources": [
+      "https://tensorader.com",
+      "https://github.com/Tensorader/subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -21,5 +21,43 @@
       "label": "website",
       "url": "https://trajrl.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "TrajRL offers sealed CPU sandboxes: persistent Linux virtual machines that run as Intel TDX confidential guests. Each disk is encrypted with a key held only by the user, whose own command line tool verifies the machine before unlocking it. Subnet 11 pays miners for the verified confidential sandbox capacity they provide.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Provide confidential (Intel TDX) machine capacity for sandboxes. Miner emission is split in proportion to verified unit-hours, with penalties and carried debt deducted."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify the signed allocation statement produced for each tempo, re-derive every number in it, check it against locally pinned limits and submit the weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Private remote computers",
+        "description": "Developers create a Linux sandbox they reach over SSH, whose disk and memory the platform cannot read."
+      },
+      {
+        "title": "Drive sandboxes from code",
+        "description": "Sandboxes can be managed through the trajrl command line tool, a Python SDK, or an HTTP API and MCP with scoped tokens."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "cta": {
+        "label": "Create a sandbox",
+        "url": "https://trajrl.com/pricing"
+      },
+      "costExplanation": "Prepaid balance, billed by the second. A running sandbox costs the hourly price of its size, disk included; a stopped one costs its disk. Sandboxes are removed with their disks when the balance reaches zero."
+    },
+    "sources": [
+      "https://trajrl.com/docs",
+      "https://trajrl.com/pricing",
+      "https://github.com/hanlinai/trajrl",
+      "https://github.com/trajectoryRL/trajectoryRL"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

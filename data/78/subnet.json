@@ -18,5 +18,33 @@
       "label": "website",
       "url": "https://sentinelsubnet.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Sentinel is a confidential compute network that lets AI agents use credentials without seeing them. Miners run Model Context Protocol servers inside Intel TDX enclaves that access read-only PostgreSQL databases and HTTPS APIs, and each answer carries a hardware-signed attestation anyone can check. The project is seeking pilot customers; paid queries and miner collateral are not yet built.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners boot a signed, reproducible image on an Intel TDX machine and serve agent requests from inside it. Changed code fails attestation. The project states that miner emissions are currently burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators continuously re-attest every miner, checking the hardware signature and which image booted, and set weights. No special hardware is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Agent access to production data",
+        "description": "An AI agent can query a database or call an API while the password or key is released only to an approved enclave."
+      },
+      {
+        "title": "Private AI chat",
+        "description": "Sentinel Chat runs on the same sealed hardware and returns a hardware-signed receipt with each reply."
+      }
+    ],
+    "sources": [
+      "https://github.com/Ayoshiss/sentinel-subnet",
+      "https://sentinelsubnet.com/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

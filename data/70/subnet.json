@@ -18,5 +18,44 @@
       "url": "https://www.fugalai.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Fugal is a competition to train cost-aware LLM routers, which read a question and pick the model that should answer it. Routers are compared on accuracy against cost, using benchmark runs inside hardware-attested confidential machines. The winning router serves the Fugal inference API, which gives developers many models through one key in OpenAI and Anthropic compatible formats.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train a small router model and commit its hash on chain. Miners also act as referees, calling the chosen models and grading the answers inside Intel TDX enclaves. One router holds the winning seat and is paid while it beats the best single model."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify the attested proofs, compare routers on the same questions and set weights for the winner. They never call a model themselves."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "One API for many models",
+        "description": "Call models through one key, choosing a model yourself or letting the router pick one."
+      },
+      {
+        "title": "Public routing records",
+        "description": "Results show which model answered which question correctly and at what cost."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "See pricing",
+        "url": "https://fugalai.com/pricing"
+      },
+      "costExplanation": "Pay per token at the supplier's price plus a 5% fee, capped at the model maker's official price. Operator-served answers have no fee. Prepaid credit, minimum card top-up $5, no subscription."
+    },
+    "sources": [
+      "https://fugalai.com/",
+      "https://fugalai.com/pricing",
+      "https://fugalai.com/network",
+      "https://github.com/fugal-ai/fugal-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

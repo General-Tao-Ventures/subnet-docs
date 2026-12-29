@@ -18,5 +18,79 @@
       "url": "https://atlasbox.cloud"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Atlas Compute is a subnet for CPU virtual machines, sold to users as Atlasbox. Customers get a KVM virtual machine with dedicated cores, NVMe disk, root access over SSH and nested virtualization. Miners provide physical servers, and validators repeatedly measure what those servers actually deliver.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Approved companies that own their physical servers and run them in their own data centre install the node software and host customer machines. Rented or cloud servers are not accepted. Every qualified miner gets the same share of weight."
+      },
+      {
+        "name": "Validators",
+        "description": "Start a short probe instance on each approved node, measure CPU, memory, disk and isolation, destroy it, check the results and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Build and CI servers",
+        "description": "Run builds, tests and CI runners on cores that are not shared with other servers."
+      },
+      {
+        "title": "Agents and background services",
+        "description": "Host AI agents, automation, workers and data pipelines."
+      },
+      {
+        "title": "Nested virtualization",
+        "description": "Use /dev/kvm inside the server for virtualization labs."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Atlasbox S",
+          "amount": 25,
+          "billingUnit": "month",
+          "features": [
+            "2 dedicated vCPUs",
+            "4 GB memory",
+            "20 GB NVMe disk"
+          ]
+        },
+        {
+          "name": "Atlasbox M",
+          "amount": 48,
+          "billingUnit": "month",
+          "features": [
+            "4 dedicated vCPUs",
+            "8 GB memory",
+            "40 GB NVMe disk"
+          ]
+        },
+        {
+          "name": "Atlasbox L",
+          "amount": 92,
+          "billingUnit": "month",
+          "features": [
+            "8 dedicated vCPUs",
+            "16 GB memory",
+            "50 GB NVMe disk"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View plans",
+        "url": "https://atlasbox.cloud/plans"
+      }
+    },
+    "sources": [
+      "https://atlasbox.cloud/",
+      "https://atlasbox.cloud/plans",
+      "https://atlasbox.cloud/providers",
+      "https://github.com/atlas-compute/atlas-compute"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

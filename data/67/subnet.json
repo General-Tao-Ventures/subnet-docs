@@ -20,5 +20,54 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "Harnyx is a deep research API on Bittensor subnet 67, aimed at developers and AI agents. One request returns a written report with citations, the exact source passages and an execution log of searches, page fetches and model steps. Miners compete to build better research agents, and validators score them on research tasks.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit Python research agents that validators run in sandboxes, or register an HTTPS endpoint for pairwise rating. They are scored on answer correctness and, for deep tasks, on judged comparison with a reference answer."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators take assigned task attempts, run miner scripts under a tool budget, score the responses and submit results, and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Cited research for AI agents",
+        "description": "Connect agents such as Claude Code, Codex or Cursor over MCP and get research reports with citations."
+      },
+      {
+        "title": "Research inside applications",
+        "description": "Call the REST API or SDKs, optionally with a JSON output schema, to add source-backed research to a product."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Research task",
+          "amount": 0.1,
+          "billingUnit": "completed task",
+          "features": [
+            "Failed tasks are not charged",
+            "Up to $15 in starter credits, subject to eligibility"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Open console",
+        "url": "https://console.harnyx.ai"
+      },
+      "costExplanation": "A flat $0.10 per completed research task. Credits can be bought through Stripe or with USDC on Base via x402."
+    },
+    "sources": [
+      "https://harnyx.ai/",
+      "https://harnyx.ai/llms.txt",
+      "https://github.com/harnyx/harnyx"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -22,5 +22,34 @@
       "label": "website",
       "url": "https://www.sn56.io"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Gradients runs weekly tournaments on Bittensor subnet 56 in which miners' training code fine-tunes and compresses language models on the same tasks and hardware. The top places are paid from miner emission and the winning code is published openly. An image tournament is currently paused.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Enter a tournament with a GitHub repository pinned to a commit and pay an entry fee. No GPU is needed because the validator runs the code. A challenger takes the crown by beating the defending champion on at least five of seven tasks."
+      },
+      {
+        "name": "Validators",
+        "description": "Build each miner's code, run it on the validator's GPUs, evaluate and rank the resulting models and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Open training recipes",
+        "description": "Use the published winning code as a reference for fine-tuning language models."
+      },
+      {
+        "title": "Model compression",
+        "description": "Weekly tournaments look for code that compresses a given language model with low loss."
+      }
+    ],
+    "sources": [
+      "https://github.com/gradients-ai/G.O.D",
+      "https://raw.githubusercontent.com/gradients-ai/G.O.D/HEAD/docs/miner.md",
+      "https://www.sn56.io/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

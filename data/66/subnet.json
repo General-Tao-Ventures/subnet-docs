@@ -20,5 +20,30 @@
   ],
   "categories": [
     "DeSci"
-  ]
+  ],
+  "profile": {
+    "about": "conjectures.io is a proof-submission service on Bittensor subnet 66 aimed at open mathematical conjectures. A participant writes a Lean proof, or a counterexample, for a listed task, pays a fee per verification attempt and submits it. The validator confirms the payment and checks the proof with Lean, and a valid proof that passes any required review can receive the reward locked for that task.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Choose an eligible task, prepare a Lean proof, check it locally, pay 0.5 TAO and submit it. Open problems also require the AI chat logs that produced the proof. Payment buys one verification attempt and does not guarantee a reward; only the first successful proof of a target earns its bounty."
+      },
+      {
+        "name": "Validators",
+        "description": "Confirm payments, verify proofs in an isolated Lean checker, record results and apply manual reward review where required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Machine-checked work on open conjectures",
+        "description": "Submit a formal proof or disproof of a listed conjecture and have it verified by the Lean kernel."
+      }
+    ],
+    "sources": [
+      "https://github.com/conjectures-io/conjectures-validator",
+      "https://raw.githubusercontent.com/conjectures-io/conjectures-validator/HEAD/docs/MINER.md",
+      "https://github.com/conjectures-io/conjectures-miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

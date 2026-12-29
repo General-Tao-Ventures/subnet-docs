@@ -18,5 +18,33 @@
       "url": "https://subnet.telureo.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "TTedu is the subnet behind Telureo, a platform for free live education on YouTube. Miners are tutor agencies, and the subnet rewards each agency by its share of the live watch time its tutors' lectures attract. Validators score a dataset published by Telureo, spot-check it against YouTube and set weights.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run a tutor agency with up to 5 tutors, managed through keys and a Telureo dashboard with no server or GPU. Score comes from live minutes watched on its tutors' lectures; replays do not count."
+      },
+      {
+        "name": "Validators",
+        "description": "Download Telureo's dataset every 30 minutes, score it with the subnet code, spot-check some lectures against YouTube and set weights. No GPU is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Free live lectures",
+        "description": "Viewers watch live lectures on Telureo's YouTube channels at no cost."
+      },
+      {
+        "title": "Audience and rewards for tutor agencies",
+        "description": "Agencies bring tutors to Telureo and earn according to the live audience their lectures draw."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/telureo/ttedu-subnet/main/README.md",
+      "https://subnet.telureo.com"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

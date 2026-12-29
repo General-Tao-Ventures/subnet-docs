@@ -20,5 +20,34 @@
       "label": "website",
       "url": "https://infinitequant.app"
     }
-  ]
+  ],
+  "profile": {
+    "about": "InfiniteQuant is a subnet for proving trading edge. Miners commit encrypted directional trade calls or run trading-agent books, and validators grade them against real market data. The related Infinite Quant app lets users describe a trade idea to an agent that builds and backtests it, and offers trading challenges for funded accounts.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Commit time-locked long or short calls with fixed take-profit and stop-loss bands, or compete with agent books. Call rewards require a statistically proven hit rate and favor recent wins. Habitual copying is penalized."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify revealed calls against the on-chain hash, grade them on market data and set weights. Unearned shares are burned."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trading signal competition",
+        "description": "Build a verifiable track record of trade calls across crypto, forex, metals, equities and indices."
+      },
+      {
+        "title": "Agent-built trading algorithms",
+        "description": "Describe a trade idea in plain words and have it built, backtested and entered into the competition."
+      }
+    ],
+    "sources": [
+      "https://infinitequant.app/",
+      "https://infinitequant.app/signals-program",
+      "https://raw.githubusercontent.com/DeltaCompute24/InfiniteQuant-Subnet/master/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

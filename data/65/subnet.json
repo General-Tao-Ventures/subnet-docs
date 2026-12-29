@@ -20,5 +20,42 @@
       "label": "website",
       "url": "https://www.trueperformancenetwork.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "True Performance Network (TPN) optimizes AI models to run well on limited hardware. Miners compete to produce quantized versions of a base model that stay accurate while using less GPU memory, or score higher under a memory limit. Customers can run competitions for their own model targets or request benchmark verification.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build and benchmark quantized GGUF models and submit them with the benchmark run IDs. Each competition is king of the hill: a model that passes the gates and beats the current best by the required margin takes the whole emission share."
+      },
+      {
+        "name": "Validators",
+        "description": "A leader validator checks that benchmark runs tested the submitted model, applies the competition gates, compares it with the current best and records the winner."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Lower inference cost",
+        "description": "Run a smaller model that performs close to the original on cheaper GPUs."
+      },
+      {
+        "title": "Fit a specific GPU or edge device",
+        "description": "Target a memory ceiling for consumer, embedded or on-device deployment."
+      },
+      {
+        "title": "Benchmark verification",
+        "description": "Independently check the benchmark performance of a model without running a competition."
+      }
+    ],
+    "pricing": {
+      "model": "contact_sales",
+      "costExplanation": "Pay per competition with your own bid in TAO or fiat, paying only for a result that meets the specification. There is no subscription."
+    },
+    "sources": [
+      "https://raw.githubusercontent.com/taofu-labs/true-performance-network/main/README.md",
+      "https://github.com/taofu-labs/true-performance-network/blob/main/docs/Overview.md",
+      "https://www.trueperformancenetwork.com/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

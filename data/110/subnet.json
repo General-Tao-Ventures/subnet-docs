@@ -17,5 +17,68 @@
       "label": "website",
       "url": "https://www.green-compute.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Green Compute is a GPU compute and inference marketplace that aims to use clean energy such as biogas, solar, hydro and wind. Customers rent RTX 4090 and RTX 5090 containers, call open models through an OpenAI compatible API or deploy private models. Miners supply the GPUs, starting with UK farms running on biogas.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Apply as a provider, connect GPU machines and state the GPU models and counts on chain. Weight depends on the list price of verified GPUs; failed inference probes reduce it for on-demand machines."
+      },
+      {
+        "name": "Validators",
+        "description": "The owner validator checks each miner's stated GPUs against connected machines and contracts, sends inference probes, sets weights and publishes signed reports that an independent auditor can recompute."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "GPU rental",
+        "description": "Rent containers with SSH access for training, fine-tuning or research, billed by the started minute."
+      },
+      {
+        "title": "Model inference API",
+        "description": "Use shared open models billed per token."
+      },
+      {
+        "title": "Private model hosting",
+        "description": "Run your own model on a rented GPU, which pauses after 30 minutes without requests."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "RTX 4090",
+          "amount": 0.5,
+          "billingUnit": "GPU-hour",
+          "features": [
+            "24 GB VRAM",
+            "Billed per started minute"
+          ]
+        },
+        {
+          "name": "RTX 5090",
+          "amount": 0.85,
+          "billingUnit": "GPU-hour",
+          "features": [
+            "32 GB VRAM",
+            "Needs a CUDA 12.8 or newer image"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://www.green-compute.com/docs/pricing.md"
+      },
+      "costExplanation": "GPU rentals and private models are billed per started minute while running. Shared models are billed per token, with a $0.01 minimum per request."
+    },
+    "sources": [
+      "https://www.green-compute.com/",
+      "https://www.green-compute.com/docs/pricing.md",
+      "https://www.green-compute.com/docs/subnet.md",
+      "https://www.green-compute.com/about"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

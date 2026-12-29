@@ -20,5 +20,36 @@
       "label": "website",
       "url": "https://cacheon.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Cacheon is a competition to make AI model inference faster, built around the SGLang serving engine. Miners submit optimizations to specific parts of a validator-owned engine, and only improvements measured end to end on a registered agent workload, within quality limits, are rewarded. The project also offers hosted open-model inference and optimization of a team's own serving stack. The software is described as pre-release.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit inspectable optimizations for a published target, such as a module of the served model or the scheduler's prefix cache. A submission earns only if it passes a full qualification run and beats the best earlier rewarded result by the required margin. Uploading code alone earns nothing."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators control the model, workload, reference behavior and measurement environment. They run submissions in isolated workers without network access, keep the evidence, and project rewards for verified improvements into on-chain weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Hosted open-model inference",
+        "description": "Use open models through an API operated by Cacheon, without running a GPU fleet."
+      },
+      {
+        "title": "Optimizing an existing serving stack",
+        "description": "Teams that already serve models can have their GPU execution and prefix-cache reuse tuned."
+      }
+    ],
+    "sources": [
+      "https://cacheon.ai/",
+      "https://github.com/latent-to/cacheon",
+      "https://github.com/latent-to/cacheon/blob/HEAD/docs/miner-guide/incentives.md",
+      "https://github.com/latent-to/cacheon/blob/HEAD/docs/get-started/concepts.md",
+      "https://github.com/latent-to/cacheon/blob/HEAD/docs/validator-guide/overview.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -20,5 +20,33 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Hone is a subnet for solving software engineering tasks that can be checked automatically. Validators lease repository and terminal tasks from a problem server, send them to miners, and grade the returned work in isolated Docker sandboxes. Scores are pooled across validators, and each validator sets its own weights.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Receive a coding task and return either a Git diff or a Bash script with its execution trajectory. Responses are signed and committed before the verifier is released. A miner's score is the mean of its graded results."
+      },
+      {
+        "name": "Validators",
+        "description": "Lease tasks, collect and commit miner responses, grade each one in a sandbox without network access, share signed results through a ledger, and submit weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Repository bug fixing and patching",
+        "description": "Miners build coding agents that return patches for software repository tasks."
+      },
+      {
+        "title": "Terminal task solving",
+        "description": "Miners build agents that complete command-line tasks, which are verified automatically."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/hone-subnet-org/hone-subnet/main/README.md",
+      "https://honedashboard.com"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

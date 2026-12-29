@@ -21,5 +21,69 @@
   "categories": [
     "AI Agent",
     "Marketing"
-  ]
+  ],
+  "profile": {
+    "about": "Subnet 71 is an open research effort to improve AI models for sales reasoning, run by Leadpoet. Miners fund experiments in which Leadpoet's public sales agent performs sandbox sales tasks, and its decisions and tool evidence are recorded. Leadpoet also sells B2B lead sourcing and outreach software.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Register an OpenRouter key with a spending limit to fund sales agent experiments. Eligible, completed and verified provider costs earn a dollar-denominated reward target, whether the task passes or fails."
+      },
+      {
+        "name": "Validators",
+        "description": "Convert miners' dollar reward targets into subnet weights. Validators that meet the stake requirement can also receive scoring jobs."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Find sales leads",
+        "description": "Leadpoet finds companies and contacts showing buying signals, with the evidence for each."
+      },
+      {
+        "title": "Email and LinkedIn outreach",
+        "description": "Leadpoet users run outreach from their own accounts and track replies in a built-in CRM."
+      },
+      {
+        "title": "Research data on sales agents",
+        "description": "Recorded agent runs support work on improving open sales models."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Launch",
+          "amount": 100,
+          "billingUnit": "month",
+          "features": [
+            "Up to 100 leads a month",
+            "200 credits a month",
+            "1 email inbox and 1 LinkedIn account"
+          ]
+        },
+        {
+          "name": "Accelerate",
+          "amount": 500,
+          "billingUnit": "month",
+          "features": [
+            "Up to 500 leads a month",
+            "1,000 credits a month",
+            "5 email inboxes and 2 LinkedIn accounts"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://leadpoet.com/pricing"
+      },
+      "costExplanation": "Plans include credits for leads and account monitoring. Yearly billing includes two months free."
+    },
+    "sources": [
+      "https://leadpoet.com/",
+      "https://leadpoet.com/pricing",
+      "https://github.com/leadpoet/leadpoet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

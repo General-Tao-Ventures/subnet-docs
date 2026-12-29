@@ -21,5 +21,79 @@
       "label": "website",
       "url": "https://vidaio.io/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Vidaio is a subnet for AI video processing, centred on upscaling and compression. Miners run video models that validators score for quality, and users reach the service through the Vidaio platform, a browser studio, an API or an MCP connector.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Process upscaling and compression tasks from validators and users with open or proprietary models, and can enter scheduled compression competitions. Compression is judged on size reduction while meeting a quality threshold, upscaling on perceptual quality."
+      },
+      {
+        "name": "Validators",
+        "description": "Send synthetic and real requests to miners, score the outputs with video quality metrics such as VMAF and PIE-APP, run competitions and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Video compression",
+        "description": "Reduce file sizes for storage and delivery while keeping visual quality."
+      },
+      {
+        "title": "Video upscaling and enhancement",
+        "description": "Raise resolution and improve footage for studios, broadcasters and archives."
+      },
+      {
+        "title": "Transcription and translation",
+        "description": "Create timed subtitles and translate them on the Vidaio platform."
+      },
+      {
+        "title": "Large-scale footage pipelines",
+        "description": "Process, tag and search video captured at scale, for example by city camera operators."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "200 credits",
+          "amount": 5,
+          "billingUnit": "pack",
+          "features": [
+            "Credits are spent per minute of video"
+          ]
+        },
+        {
+          "name": "450 credits",
+          "amount": 10,
+          "billingUnit": "pack",
+          "features": [
+            "Credits are spent per minute of video"
+          ]
+        },
+        {
+          "name": "1,000 credits",
+          "amount": 20,
+          "billingUnit": "pack",
+          "features": [
+            "Credits are spent per minute of video"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://platform.vidaio.io/pricing"
+      },
+      "costExplanation": "Each operation has a credit rate per minute of video, for example 3.33 credits for standard compression and 10 for standard 2x upscaling. Failed or cancelled tasks are refunded."
+    },
+    "sources": [
+      "https://raw.githubusercontent.com/vidaio-subnet/vidaio-subnet/main/README.md",
+      "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/incentive_mechanism.md",
+      "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/competitions.md",
+      "https://vidaio.io/",
+      "https://platform.vidaio.io/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

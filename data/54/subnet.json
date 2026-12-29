@@ -21,5 +21,32 @@
       "label": "website",
       "url": "https://www.yanez.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Yanez is an identity testing subnet. Miners generate variations of face images and voice clips that try to get past deepfake and passive liveness detection, which helps find weaknesses in identity verification systems. The resulting data is aimed at KYC, biometric and fraud detection teams and AI researchers.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners receive base images and requirements from validators and return identity-preserving synthetic variations, including a screen replay, plus voice clips. They are rewarded on whether the output gets past the detectors, its grade and their validated reputation."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators issue the challenges, run automated checks and identity preservation validation, review results, and set miner weights based on quality and reputation."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Testing identity verification systems",
+        "description": "Probe deepfake and liveness detection used in KYC and biometric screening with adversarial samples."
+      },
+      {
+        "title": "Training data for detection models",
+        "description": "Use identity-preserving face variations to improve fraud and deepfake detection models."
+      }
+    ],
+    "sources": [
+      "https://github.com/yanez-compliance/MIID-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

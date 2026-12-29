@@ -18,5 +18,29 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "SN87 by Provenonce is a subnet for Proof of Assurance: independently checking what the evidence from an autonomous AI agent's work actually supports. Independent miner methods examine permitted evidence and return an Assurance Differential, and validators test those methods. The project states it is live on Bittensor testnet (subnet 582) and not yet on mainnet.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners examine the permitted evidence of a run and return a signed Assurance Differential before the deadline. Outside miners can currently apply to a testnet shadow cohort that is scored and published without weight."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators choose hidden challenges, check response integrity, score against declared truth and submit weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Assurance of agent work",
+        "description": "Organizations can have an agent's run reviewed for what the evidence does and does not establish, then decide whether to accept, investigate or replay it. Currently tested on testnet only."
+      }
+    ],
+    "sources": [
+      "https://provenonce.ai/sn87/faq/",
+      "https://provenonce.ai/sn87/whitepaper"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -22,5 +22,85 @@
       "label": "website",
       "url": "https://hippius.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Hippius is a decentralized cloud for storage and compute, with its own blockchain tracking who holds data and who is paid. Developers and AI agents use Hippius Cloud for S3-compatible storage, a hub for models and containers, confidential VMs and sandboxes, DNS and CDN. Hippius Drive offers end-to-end encrypted personal file storage.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Provide storage or compute resources to the network. Storage miners are assessed on signals such as availability and successful file pinning, and unreliable or misbehaving nodes can be penalized."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify network operations, collect performance data, monitor storage and compute usage, and manage replication and task assignment."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "S3-compatible object storage",
+        "description": "Store application data, AI models and container images with no egress fees."
+      },
+      {
+        "title": "Confidential compute",
+        "description": "Run AI agents and workloads in AMD SEV-SNP sandboxes and virtual machines."
+      },
+      {
+        "title": "Encrypted personal cloud",
+        "description": "Back up and sync files and photos across desktop, mobile and web with Hippius Drive."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Hippius Pro",
+          "amount": 10,
+          "billingUnit": "month",
+          "features": [
+            "100 GiB object storage",
+            "100 GiB Drive",
+            "Hub, DNS, CDN and compute allowance"
+          ]
+        },
+        {
+          "name": "Object Storage pay as you go",
+          "amount": 6,
+          "billingUnit": "TB-month",
+          "features": [
+            "Billed hourly",
+            "No egress fees"
+          ]
+        },
+        {
+          "name": "Drive Starter",
+          "amount": 4,
+          "billingUnit": "month",
+          "features": [
+            "500 GB encrypted storage"
+          ]
+        },
+        {
+          "name": "Hub Builder",
+          "amount": 5,
+          "billingUnit": "month",
+          "features": [
+            "75 GiB private and 200 GiB public"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://hippius.com/pricing"
+      },
+      "costExplanation": "Storage, compute and network services are billed from one balance. Drive and Hub have free tiers and monthly plans; VMs are billed per second."
+    },
+    "sources": [
+      "https://raw.githubusercontent.com/thenervelab/thebrain/main/README.md",
+      "https://github.com/thenervelab/thebrain/blob/main/incentives.md",
+      "https://hippius.com/",
+      "https://hippius.com/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

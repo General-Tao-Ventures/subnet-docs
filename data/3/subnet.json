@@ -20,5 +20,30 @@
       "label": "website",
       "url": "https://www.teutonic.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Teutonic is a subnet for collaboratively training a large language model. Miners train on a shared base checkpoint and submit model updates, and validators measure how much each update lowers loss on held-out data, then merge useful updates into the next checkpoint. The exact training protocol changes between runs, and the project publishes the current rules on its website.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Download the current base checkpoint, train on their own hardware, upload an update in the required format and commit its hash on chain before the round closes. Credit depends on how much the update improves the shared model."
+      },
+      {
+        "name": "Validators",
+        "description": "Evaluate submitted updates on held-out data that is not known before submissions close, attribute each miner's contribution, merge accepted updates into a new checkpoint, publish audit data and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Open collaborative model training",
+        "description": "Independent participants with their own GPUs contribute to training one shared language model, with checkpoints and scoring records published."
+      }
+    ],
+    "sources": [
+      "https://teutonic.ai/llms.txt",
+      "https://github.com/unarbos/teutonic",
+      "https://www.teutonic.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

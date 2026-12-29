@@ -20,5 +20,29 @@
   ],
   "categories": [
     "DeSci"
-  ]
+  ],
+  "profile": {
+    "about": "Minos is a subnet for genomic variant calling and benchmarking. The platform regularly creates a challenge genome containing hidden synthetic mutations, and miners compete to find them accurately by tuning established variant-calling tools. Validators rerun each submitted configuration and score it with industry tools such as hap.py.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners search for the best settings for variant callers such as GATK, DeepVariant and BCFtools and submit their configuration, not the output. Accuracy against the hidden mutations determines rewards. Custom algorithms are planned for a later stage."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators download miner configurations, run them themselves, score the resulting variant calls against truth data with hap.py and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Benchmarking variant calling",
+        "description": "Test and compare variant-calling configurations on challenge genomes with known answers, including a practice mode that needs no wallet."
+      }
+    ],
+    "sources": [
+      "https://theminos.ai",
+      "https://github.com/minos-protocol/minos_subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

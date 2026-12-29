@@ -22,5 +22,42 @@
       "url": "https://kitani.ai/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Kitani serves open language models, including uncensored ones, through one OpenAI-compatible API, aimed at security work such as red teaming, detection engineering and trust and safety. Subnet 132 adds decentralised GPU supply behind that API: customers keep the same keys and billing. A gateway verifies the models miners serve and publishes signed scoring results.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Serve supported models on their GPUs and connect outbound to the Kitani gateway. Open-tier miners can read the prompts they process; private-tier miners must pass confidential-computing attestation. A miner that fails model checks stops receiving traffic."
+      },
+      {
+        "name": "Validators",
+        "description": "Fetch the gateway's signed epoch results, check the signature and freshness, map hotkeys to UIDs and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Security research with open models",
+        "description": "Call uncensored models for red team and detection work using an OpenAI-compatible client."
+      },
+      {
+        "title": "Controlled inference for teams",
+        "description": "Set monthly project budgets, require zero data retention and see which provider served each request."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "Get an API key",
+        "url": "https://kitani.ai/signup"
+      },
+      "costExplanation": "Prepaid credit billed per million tokens, with no subscription or minimum; rates differ by model. Some models have a free tier, and reserved capacity is by agreement."
+    },
+    "sources": [
+      "https://kitani.ai/",
+      "https://github.com/kitani-inc/kitani-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

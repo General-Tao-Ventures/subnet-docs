@@ -21,5 +21,33 @@
       "label": "website",
       "url": "https://www.qbittensorlabs.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Quantum Compute, built by qBitTensor Labs, gives users access to real quantum computers through Bittensor. Users submit circuits through the Open Quantum platform, built by Quantum Rings, and miners execute them on quantum hardware from trusted providers. Each result carries a cryptographic proof of compute signed by the provider.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners run user circuits through trusted quantum providers and pay for that metered compute. They need at least 5,000 alpha staked on a registered hotkey, work is dispatched in proportion to stake, and they earn only by running real quantum jobs."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators verify the provider-signed proof of compute to confirm each job ran on authorized quantum hardware, and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Run circuits on real quantum processors",
+        "description": "Learners, researchers and developers reach quantum hardware through one API with Qiskit and PennyLane support."
+      },
+      {
+        "title": "Develop quantum algorithms",
+        "description": "Test and improve algorithms on physical quantum machines, with some free usage and paid options such as priority and more shots."
+      }
+    ],
+    "sources": [
+      "https://github.com/qbittensor-labs/quantum-compute",
+      "https://www.qbittensorlabs.com/quantum"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

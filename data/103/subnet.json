@@ -18,5 +18,45 @@
       "label": "website",
       "url": "https://terza.si"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Terza Inference is a marketplace for AI model APIs. Buyers use one API key for text, image, video, audio and embedding models, and a gateway routes each request to an eligible miner, usually the cheapest healthy offer. Usage is checked against what was actually delivered before billing, and failed requests are not charged. The service describes itself as being in early access.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Offer models through their own upstream service and quote their own prices. Offers must pass accuracy, availability and traffic quality checks; among those that pass, a lower price earns a larger share of that model's rewards."
+      },
+      {
+        "name": "Validators",
+        "description": "Probe miners' offers through the gateway with paid requests that look like customer traffic, check accuracy and availability, and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "One API for many models",
+        "description": "Use existing OpenAI or Anthropic style clients to reach models from several independent suppliers."
+      },
+      {
+        "title": "Media generation",
+        "description": "Run image, video, speech and music tasks asynchronously, billed on measured output."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "See live prices",
+        "url": "https://terza.si/pricing/"
+      },
+      "costExplanation": "Pay per use at the quote of the miner that serves the request; text prices are per 1M tokens. Quotes are set by miners and change over time. Failed requests are free."
+    },
+    "sources": [
+      "https://terza.si/",
+      "https://terza.si/docs/",
+      "https://terza.si/docs/scoring/",
+      "https://terza.si/pricing/",
+      "https://github.com/terza-labs/terza-miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

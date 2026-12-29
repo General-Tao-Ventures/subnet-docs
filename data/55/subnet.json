@@ -21,5 +21,39 @@
       "label": "website",
       "url": "https://niome.genomes.io"
     }
-  ]
+  ],
+  "profile": {
+    "about": "NIOME is a genomics subnet whose current task is improving rare-disease variant calling. Miners submit fine-tuned DeepVariant model weights, which the subnet owner runs on simulated patient genomes and scores, so that real patient genomes are not needed. Validators copy the owner's signed weight vector onto the chain.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train a DeepVariant model, pay a round fee in TAO and commit the model. Models must pass gates on short-read and long-read tracks and score at least as well as stock DeepVariant; the leading model holds the weight until a challenger beats it by a margin."
+      },
+      {
+        "name": "Validators",
+        "description": "Copy the owner's signed weight vector and set it on chain. Model evaluation is done by the subnet owner."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Rare-disease variant calling",
+        "description": "Better detection of variants in hard genome regions, with a current focus on inherited blood disorders."
+      },
+      {
+        "title": "Synthetic genomic cohorts",
+        "description": "The NIOME team offers synthetic genomic data for research such as drug response and population genetics, scoped per project."
+      }
+    ],
+    "pricing": {
+      "model": "contact_sales",
+      "costExplanation": "Synthetic genomic cohorts are scoped per project around population, phenotype, format and integration needs."
+    },
+    "sources": [
+      "https://raw.githubusercontent.com/genomesio/subnet-niome/main/README.md",
+      "https://github.com/genomesio/subnet-niome/blob/main/docs/task_rd_variant_calling.md",
+      "https://github.com/genomesio/subnet-niome/blob/main/docs/miner.md",
+      "https://niome.genomes.io"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

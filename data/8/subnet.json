@@ -20,5 +20,33 @@
       "label": "website",
       "url": "https://www.vantanetwork.io/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Vanta Network, built by Taoshi, is a proprietary-trading network that runs simulated funded trading accounts. Traders send long, short and flat orders across crypto, forex, equities, commodities and indices, and validators evaluate every account under open-source rules. Rewards are paid on chain according to each account's performance; trading and capital are simulated and rewards are not guaranteed.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners are traders who submit orders through the Vanta API, CLI or terminal. They are rewarded on realized performance adjusted by penalties, and are eliminated for plagiarism, breaching drawdown limits or long inactivity."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators price each order against live market data, apply fees and slippage, track positions and drawdown, eliminate accounts that break risk limits and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trade a simulated funded account",
+        "description": "Traders pass a one-step challenge to reach a funded simulated account and can be promoted to larger account sizes."
+      },
+      {
+        "title": "Run a prop firm or trading platform",
+        "description": "Entities onboard many trader accounts under their own brand through the entity API, with the network handling evaluation, risk and reward distribution."
+      }
+    ],
+    "sources": [
+      "https://github.com/taoshidev/vanta-network",
+      "https://www.vantanetwork.io/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

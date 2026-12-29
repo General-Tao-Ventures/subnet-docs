@@ -18,5 +18,34 @@
       "url": "https://endure.network/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Endure is a risk intelligence subnet. Miners submit testable risk assessments, validators check them against what actually happens and score them, and consumers read the resulting signed risk feeds. The active product is Alpha Risk, which predicts drawdown, volatility, average price and liquidity depth for Bittensor subnet tokens and summarises them as A to E risk tiers. The project describes its economics as experimental.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Commit a hash of a risk assessment bundle, then reveal that bundle during the reveal window. Weight follows a decaying accuracy record across resolved rounds, and identical forecasts share a single payout."
+      },
+      {
+        "name": "Validators",
+        "description": "Freeze the list of assets for each round, resolve the observable outcomes, score the revealed predictions, keep the score history and set weights on chain. They also serve the signed read API."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Subnet token risk feeds",
+        "description": "Read per-subnet risk tiers and predictions through a signed API."
+      },
+      {
+        "title": "Risk parameters for lending",
+        "description": "Forge, described by the project as the first product built on the network, is a Bittensor money market that uses this risk intelligence."
+      }
+    ],
+    "sources": [
+      "https://endure.network/",
+      "https://github.com/Endure-Network/endure-subnet",
+      "https://docs.endure.network/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

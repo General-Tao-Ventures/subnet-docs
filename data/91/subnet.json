@@ -20,5 +20,38 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Cascade is a Bittensor subnet for building time-series forecasting models. Miners compete to improve a shared forecaster, and entries are judged on real series they could not have trained on. The team also offers tools for testing, serving and verifying forecasts.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Compete in one of the live competitions: designing model architectures, fine-tuning recipes for market forecasting, or training open model weights. Winning entries earn that competition's share of emission. The earlier synthetic data competition is closed."
+      },
+      {
+        "name": "Validators",
+        "description": "Check published evidence and set weights. Full evaluators score entries on private forecasting tests; satellite validators replay the main validator's signed results."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Time-series forecasting",
+        "description": "Forecasts for areas such as energy load, retail demand, machine wear or finance."
+      },
+      {
+        "title": "Benchmarking on fresh data",
+        "description": "Weir evaluates forecasting models on series collected after their training cutoff."
+      },
+      {
+        "title": "Model routing",
+        "description": "Ephemeris sends each forecast request to the model that performs best on that kind of data."
+      }
+    ],
+    "sources": [
+      "https://www.cascade.industries/",
+      "https://github.com/TensorLink-AI/cascade",
+      "https://github.com/TensorLink-AI/cascade/blob/HEAD/docs/VALIDATOR.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

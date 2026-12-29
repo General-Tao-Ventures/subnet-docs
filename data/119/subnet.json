@@ -16,5 +16,28 @@
   "categories": [
     "Social",
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "CapabilityForge Next looks for training-data changes that measurably improve AI used for learning. It targets accuracy, reasoning, clarity, age-appropriateness and safety, starting with math and natural sciences where answers can be checked objectively.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Create bounded data patches, synthetic or suitably licensed, with provenance for each record. Rewards depend on measured capability gains, not dataset size or compute spent."
+      },
+      {
+        "name": "Validators",
+        "description": "Check data rights, privacy, lineage, duplication and evaluation leakage, then train and test passing patches against a frozen baseline under identical conditions."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Training data for educational AI",
+        "description": "Find traceable data improvements that make learning-oriented models more accurate, clear and safe."
+      }
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/capabilityforge-next/capabilityforge/main/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

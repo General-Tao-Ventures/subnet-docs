@@ -20,5 +20,28 @@
       "label": "website",
       "url": "https://sn77.xyz"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Subnet 77 is a liquidity mining system for the Bittensor ecosystem. Token holders vote on which Uniswap V3 pools should receive weight, and miners earn by providing liquidity to those pools. A central server collects the signed votes and calculates miner weights, which validators set on chain.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners link a Bittensor hotkey to an Ethereum address and provide liquidity to voted pools. Only in-range positions count, scored on liquidity depth and closeness to the current price, then scaled by the votes for each pool."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators fetch calculated weights from the server and set them on subnet 77. A verification script lets them recompute the weights independently using The Graph."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Attracting liquidity to a token pool",
+        "description": "Holders direct subnet incentives to chosen Uniswap V3 pools so that liquidity providers supply them."
+      }
+    ],
+    "sources": [
+      "https://github.com/creativebuilds/sn77"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

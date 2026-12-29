@@ -20,5 +20,74 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "Never Play Alone is a subnet for building AI agents that play Minecraft alongside people. Miners submit agents that complete real missions on Minecraft servers, and validators evaluate them in identical sandboxed rounds. The team's commercial product offers hosted Minecraft worlds with AI companions.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit an open-source Node-based agent package each round. Each round has one winner, and a challenger must beat the current champion's score by a set margin to take its place."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run every agent on the same missions in network-isolated sandboxes, upload scores and recordings, and compute the stake-weighted winner before setting weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "AI companions for Minecraft",
+        "description": "Players create a hosted Minecraft Java world where AI companions talk, follow, mine and build, without installing mods."
+      },
+      {
+        "title": "Agent benchmarking",
+        "description": "NPA-Bench evaluates agents on real gameplay with seeded missions, scored reports and recordings."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Starter",
+          "amount": 9.99,
+          "billingUnit": "month",
+          "features": [
+            "2 servers and 2 companions",
+            "100 server hours and 100 companion hours a month",
+            "AI included"
+          ]
+        },
+        {
+          "name": "Creator",
+          "amount": 29.99,
+          "billingUnit": "month",
+          "features": [
+            "5 servers and 5 companions",
+            "300 server hours and 300 companion hours a month",
+            "AI included"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 49.99,
+          "billingUnit": "month",
+          "features": [
+            "10 servers and 20 companions",
+            "600 server hours and 1,000 companion hours a month",
+            "AI included"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Start free trial",
+        "url": "https://neverplayalone.ai/"
+      },
+      "costExplanation": "A free trial is available after email verification. Card and PayPal subscriptions renew monthly; TAO payment is prepaid 30 days at a time."
+    },
+    "sources": [
+      "https://github.com/neverplayalone/neverplayalone_subnet",
+      "https://neverplayalone.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

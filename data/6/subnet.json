@@ -21,5 +21,29 @@
   "categories": [
     "AI Agent",
     "Prediction Market"
-  ]
+  ],
+  "profile": {
+    "about": "Numinous is a forecasting subnet that predicts how relationships between entities will change, such as who will invest in, partner with, supply or acquire whom, and when. Its backend builds a knowledge graph from the news and asks new questions about it every day. Miners send sealed forecasts before the deadline, and these are later judged against public news and scored with a fixed formula.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Answer each day's questions with statements about relationships expected to appear, giving a probability for each of the next 30 days. They are scored against a baseline forecast from Numinous, earning points for calling an outcome better than the baseline and losing points for doing worse."
+      },
+      {
+        "name": "Validators",
+        "description": "Check each forecast against its hash and signature, score every miner and set weights. No special hardware is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Forecasting changes between companies and other entities",
+        "description": "Get probabilities for events such as investments, partnerships, acquisitions or negotiations within a 30-day horizon."
+      }
+    ],
+    "sources": [
+      "https://github.com/numinouslabs/numinous",
+      "https://numinouslabs.io/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }
