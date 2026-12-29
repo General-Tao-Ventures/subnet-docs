@@ -22,15 +22,15 @@
     }
   ],
   "profile": {
-    "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference.",
+    "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference. The subnet is still being built: the site lists it as coming soon, and on-chain scoring is still at the design stage.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. The seated leader earns the subnet emission while it holds the top position; the rest is burned."
+        "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. Under the planned design, the seated leader earns the subnet emission while it holds the top position and the rest is burned."
       },
       {
         "name": "Validators",
-        "description": "Check each patch for integrity and allowed changes, build it in a reproducible container, and benchmark the current leader and up to five challengers on the same sampled prompts on one GPU pod."
+        "description": "Run Pareton's watcher and worker, which pick up new patch commitments, check them for integrity and allowed changes, build them in a reproducible container, and benchmark the leader against up to five challengers on the same sampled prompts on one GPU pod. Setting scores on chain is still in design."
       }
     ],
     "useCases": [

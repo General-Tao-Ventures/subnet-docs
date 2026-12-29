@@ -44,7 +44,7 @@
     "sources": [
       "https://carbonphysics.ai/",
       "https://github.com/carbonphysicsai/Carbon",
-      "https://raw.githubusercontent.com/carbonphysicsai/Carbon/HEAD/docs/MINING.md"
+      "https://github.com/carbonphysicsai/Carbon/blob/HEAD/docs/MINING.md"
     ],
     "updatedAt": "2026-12-29"
   }

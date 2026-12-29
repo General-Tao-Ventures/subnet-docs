@@ -24,11 +24,11 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Compress the pinned model by any method, commit a hash of the exact files on chain before the exam is drawn, then reveal. In each tier the leader takes 80% of the tier's weight and the best challenger that provably beat it takes 20%."
+        "description": "Compress the pinned model by any method, commit a hash of the exact files on chain before the exam is drawn, then reveal. The signed round records compute a candidate split in each tier, 80% to the leader and 20% to the best challenger that provably beat it. On-chain payment under this v2 scheme has not been switched on yet, so a crown does not guarantee rewards."
       },
       {
         "name": "Validators",
-        "description": "A scoring validator runs the model evaluations on GPUs and publishes signed, chained round records. Auditor validators verify those records, up to re-running the models, and set the matching weights on chain."
+        "description": "A scoring validator runs the model evaluations on GPUs and publishes signed, chained round records. Auditor validators can verify those records, up to re-running the models; the matching v2 weights have not yet been written on chain."
       }
     ],
     "useCases": [

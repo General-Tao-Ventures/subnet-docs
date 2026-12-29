@@ -20,11 +20,11 @@
   ],
   "categories": [],
   "profile": {
-    "about": "REAX is a subnet for decision models, which answer narrow typed questions such as how to route a request, whether to escalate a case or which action to take. Miners serve pinned reference models on their own GPUs and validators check their answers and speed. A separate customer API, Decision Models, is offered with billing in euros.",
+    "about": "REAX is a subnet for decision models, which answer narrow typed questions such as how to route a request, whether to escalate a case or which action to take. Miners serve pinned reference models on their own GPUs and validators check their answers and speed. A separate customer API, Decision Models, is offered with billing in euros. Since 18 December 2026 the Global inference pots are paused, as are the model training and engine competitions; eligible EU operators are still paid and the rest of miner emission is burned.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Run one of the pinned REAX reference models in a local runtime and answer validator questions. Matching miners share the weight of their pool, mostly for correct answers and partly for speed; wrong answers or swapped models score zero."
+        "description": "Run one of the pinned REAX reference models in a local runtime and answer validator questions. Matching miners share the weight of their pool, mostly for correct answers and partly for speed; wrong answers or swapped models score zero. The Global pots are paused, so only eligible EU operators are currently paid."
       },
       {
         "name": "Validators",

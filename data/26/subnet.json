@@ -39,7 +39,7 @@
     ],
     "sources": [
       "https://github.com/pocketerlily/pocket-tao",
-      "https://raw.githubusercontent.com/pocketerlily/pocket-tao/HEAD/docs/emission.md",
+      "https://github.com/pocketerlily/pocket-tao/blob/HEAD/docs/emission.md",
       "https://usepocket.fun/"
     ],
     "updatedAt": "2026-12-29"

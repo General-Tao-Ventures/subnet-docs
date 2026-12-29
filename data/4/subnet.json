@@ -63,7 +63,8 @@
       "https://targon.com/inventory",
       "https://docs.targon.com/",
       "https://github.com/manifold-inc/targon",
-      "https://github.com/manifold-inc/targon/blob/HEAD/docs/miner/miner.md"
+      "https://github.com/manifold-inc/targon/blob/HEAD/docs/miner/miner.md",
+      "https://github.com/manifold-inc/targon/blob/HEAD/docs/validator/validator.md"
     ],
     "updatedAt": "2026-12-29"
   }

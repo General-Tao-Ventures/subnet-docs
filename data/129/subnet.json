@@ -20,11 +20,11 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Microtensor produces small language models for specific tasks and checks their quality with hidden tests that change every epoch. Miners fine-tune a fixed base model and submit a complete system, and validators replay their transcripts and re-run sampled model calls. The first task areas, context compression and document parsing, are listed as testnet stages.",
+    "about": "Microtensor produces small language models for specific tasks and checks their quality with hidden tests that change every epoch. Miners fine-tune a fixed base model and submit a complete system, and validators replay their transcripts and re-run sampled model calls. The first task areas, context compression and document parsing, are at testnet stage (closed and draft), so no task area is live on mainnet yet.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Fine-tune the base model and submit a system of model, harness, router and escalation path. Top entries in the model pool and system pool share rewards. Separate inference miners serve customer requests and are paid from metered billing."
+        "description": "Fine-tune the base model and submit a system of model, harness, router and escalation path. Top entries in the model pool and system pool share rewards. A separate inference-miner role is designed to serve certified systems to customers and be paid from metered billing once systems are certified."
       },
       {
         "name": "Validators",
@@ -34,11 +34,11 @@
     "useCases": [
       {
         "title": "Task-specific small models",
-        "description": "Obtain a verified specialist model for a defined task, such as document page parsing, as a lower-cost option than a frontier model."
+        "description": "Planned: obtain a verified specialist model for a defined task, such as document page parsing (still a draft), as a lower-cost option than a frontier model."
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/microtensor-io/microtensor-subnet/main/README.md"
+      "https://github.com/microtensor-io/microtensor-subnet/blob/main/README.md"
     ],
     "updatedAt": "2026-12-29"
   }

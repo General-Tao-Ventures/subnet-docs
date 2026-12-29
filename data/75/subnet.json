@@ -96,7 +96,7 @@
       "costExplanation": "Storage, compute and network services are billed from one balance. Drive and Hub have free tiers and monthly plans; VMs are billed per second."
     },
     "sources": [
-      "https://raw.githubusercontent.com/thenervelab/thebrain/main/README.md",
+      "https://github.com/thenervelab/thebrain/blob/main/README.md",
       "https://github.com/thenervelab/thebrain/blob/main/incentives.md",
       "https://hippius.com/",
       "https://hippius.com/pricing"

@@ -16,29 +16,5 @@
     "Reinforcement Learning"
   ],
   "summary": "Tensorplex Dojo Subnet is an open platform designed to crowdsource high-quality human-generated datasets. Powered by Bittensor, the Dojo Subnet addresses these challenges by allowing anyone to earn TAO by labeling data or providing human-preference data. This approach democratizes the collection of human preference data, addressing existing equity issues and paving the way for more inclusive and ethical AI development.",
-  "websites": [],
-  "profile": {
-    "about": "Dojo is Tensorplex Labs' subnet for crowdsourcing human-generated data, such as for coding and 3D annotation tasks. Its V2 mechanism works as a competition in which some miners produce outputs and others judge which anonymous output is better. Miners can take part through a web app without running a server.",
-    "roles": [
-      {
-        "name": "Miners",
-        "description": "Act as generators that complete a task, or as discriminators that compare anonymous outputs and vote for the better one. They only need a registered hotkey loaded into a browser wallet."
-      },
-      {
-        "name": "Validators",
-        "description": "Create and score tasks: synthetic tasks against a baseline, duels between two generators, and trap rounds with a deliberately weak output to penalise careless or colluding voters. Scores over a rolling window become weights."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "Human feedback datasets",
-        "description": "Gather human-produced outputs and preference judgements for AI training."
-      }
-    ],
-    "sources": [
-      "https://docs.tensorplex.ai/tensorplex-docs/tensorplex-dojo-bittensor-subnet/subnet-mechanism",
-      "https://github.com/tensorplex-labs/dojo"
-    ],
-    "updatedAt": "2026-12-29"
-  }
+  "websites": []
 }

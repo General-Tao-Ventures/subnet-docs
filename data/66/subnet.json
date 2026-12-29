@@ -22,7 +22,7 @@
     "DeSci"
   ],
   "profile": {
-    "about": "conjectures.io is a proof-submission service on Bittensor subnet 66 aimed at open mathematical conjectures. A participant writes a Lean proof, or a counterexample, for a listed task, pays a fee per verification attempt and submits it. The validator confirms the payment and checks the proof with Lean, and a valid proof that passes any required review can receive the reward locked for that task.",
+    "about": "conjectures.io is a proof-submission service on Bittensor subnet 66 aimed at open mathematical conjectures. A participant writes a Lean proof, or a counterexample, for a listed task, pays a fee per verification attempt and submits it. Payment handling, Lean verification and automatic reward eligibility are in place; manual reward review and automated bounty payout are still being built, and subnet weights currently go to the project treasury.",
     "roles": [
       {
         "name": "Miners",
@@ -30,7 +30,7 @@
       },
       {
         "name": "Validators",
-        "description": "Confirm payments, verify proofs in an isolated Lean checker, record results and apply manual reward review where required."
+        "description": "Confirm payments, verify proofs in an isolated Lean checker, record results and decide reward eligibility. A manual review service and automated bounty payout are still in development, and weights are currently set to the project treasury."
       }
     ],
     "useCases": [
@@ -41,7 +41,7 @@
     ],
     "sources": [
       "https://github.com/conjectures-io/conjectures-validator",
-      "https://raw.githubusercontent.com/conjectures-io/conjectures-validator/HEAD/docs/MINER.md",
+      "https://github.com/conjectures-io/conjectures-validator/blob/HEAD/docs/MINER.md",
       "https://github.com/conjectures-io/conjectures-miner"
     ],
     "updatedAt": "2026-12-29"

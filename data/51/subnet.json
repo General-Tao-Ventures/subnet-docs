@@ -22,7 +22,7 @@
     }
   ],
   "profile": {
-    "about": "Lium is a GPU rental marketplace on Bittensor subnet 51. Providers list NVIDIA GPUs, and people, teams and AI agents rent them from the website, command line tool, Python SDK or API. The subnet validator checks each node regularly and only nodes that pass are listed.",
+    "about": "Lium is a GPU rental marketplace on Bittensor subnet 51. Providers offer NVIDIA GPUs, which individuals, teams and AI agents can rent through the website, a command line tool, a Python SDK or the API. The subnet validator tests nodes on a regular schedule, and a node is listed only after it passes.",
     "roles": [
       {
         "name": "Miners",

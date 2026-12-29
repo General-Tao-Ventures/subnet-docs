@@ -36,7 +36,7 @@
     "useCases": [
       {
         "title": "Cross-cloud data sync",
-        "description": "Move data between providers such as AWS S3, Cloudflare R2, Google Cloud and Hugging Face."
+        "description": "Move data between storage such as AWS S3, Cloudflare R2, other S3-compatible services, Hippius and HTTP sources."
       },
       {
         "title": "AI dataset movement",
@@ -79,7 +79,7 @@
       "https://b1m.ai",
       "https://docs.b1m.ai/docs/architecture.md",
       "https://docs.b1m.ai/docs/billing.md",
-      "https://raw.githubusercontent.com/Beam-Network/beam/main/README.md"
+      "https://github.com/Beam-Network/beam/blob/main/README.md"
     ],
     "updatedAt": "2026-12-29"
   }

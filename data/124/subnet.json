@@ -24,15 +24,15 @@
     }
   ],
   "profile": {
-    "about": "Swarm is an open competition to build autonomous flight software for drones. Models are trained and scored in procedurally generated simulation, then tested on real hardware. The current main mission, Swarm Sentinel, has a drone patrol a solar park and report intruders; the project website says the competition is paused during field tests.",
+    "about": "Swarm is an open competition to build autonomous flight software for drones. Models are trained and scored in procedurally generated simulation, then tested on real hardware. Its Swarm Sentinel mission, in which a drone patrols a solar park and reports intruders, is listed as completed. The competition is paused while Swarm Sentinel is field-tested: submissions and evaluations are closed, and validators send all miner rewards to the burn address.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Miners train a drone pilot model and submit it to a mission. It is scored on fresh simulated worlds it has not seen, and the results appear on a public leaderboard."
+        "description": "When the competition runs, miners train a drone pilot model and submit it to a mission. It is scored on fresh simulated worlds it has not seen, and the results appear on a public leaderboard."
       },
       {
         "name": "Validators",
-        "description": "Validators run miner models in isolated containers on the same generated worlds and score how well they complete each mission."
+        "description": "When the competition runs, validators run miner models in isolated containers on the same generated worlds and score how well they complete each mission. During the pause they direct miner rewards to the burn address."
       }
     ],
     "useCases": [

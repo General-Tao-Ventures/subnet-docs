@@ -27,13 +27,13 @@
       },
       {
         "name": "Validators",
-        "description": "Score each miner's expert against the pretrained base, publish the best of each round as the next round's starting point and set weights."
+        "description": "Compare each miner's expert with the pretrained base model, carry the top result of a round forward as the starting point for the next one, and set weights."
       }
     ],
     "useCases": [
       {
         "title": "Specialised expert model training",
-        "description": "Clients define training tasks, including data sources and settings, for an expert model. A customer training platform is still on the roadmap."
+        "description": "Teams can propose a specialised model for Connito's free training slots; proposals go to a community vote and an internal review before the team trains the selected ones. A customer training platform is still on the roadmap."
       }
     ],
     "sources": [

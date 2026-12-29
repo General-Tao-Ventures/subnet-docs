@@ -27,7 +27,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Miners run user circuits through trusted quantum providers and pay for that metered compute. They need at least 5,000 alpha staked on a registered hotkey, work is dispatched in proportion to stake, and they earn only by running real quantum jobs."
+        "description": "Miners run user circuits through trusted quantum providers and pay for that metered compute. They need at least 5,000 alpha staked on a registered hotkey, work is dispatched in proportion to stake, and they earn only by running real quantum jobs. Open mining is in a short validation period on mainnet, and official miner onboarding has not opened yet."
       },
       {
         "name": "Validators",

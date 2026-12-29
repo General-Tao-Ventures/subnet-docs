@@ -30,7 +30,7 @@
       },
       {
         "name": "Validators",
-        "description": "Validators issue forecasting challenges, score revealed predictions against ERA5 data, keep rank history and set subnet weights."
+        "description": "Validators issue forecasting challenges, compare each revealed forecast with ERA5 data, track how miners rank over time and set weights from that record."
       }
     ],
     "useCases": [

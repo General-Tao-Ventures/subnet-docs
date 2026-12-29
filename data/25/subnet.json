@@ -42,7 +42,7 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/urfoundation/sn/main/README.md",
+      "https://github.com/urfoundation/sn/blob/main/README.md",
       "https://ur.xyz/"
     ],
     "updatedAt": "2026-12-29"

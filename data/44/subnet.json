@@ -29,7 +29,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Miners contribute models that solve the Elements listed in the subnet's Manifest. Their outputs on challenge footage are scored against real or generated ground truth."
+        "description": "Miners submit models for the vision tasks (Elements) currently listed by the subnet. Their outputs on challenge footage are scored against real or generated ground truth."
       },
       {
         "name": "Validators",

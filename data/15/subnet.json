@@ -44,7 +44,7 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/ORO-AI/oro/main/README.md",
+      "https://github.com/ORO-AI/oro/blob/main/README.md",
       "https://oroagents.com"
     ],
     "updatedAt": "2026-12-29"

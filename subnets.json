@@ -234,7 +234,8 @@
                 "https://targon.com/inventory",
                 "https://docs.targon.com/",
                 "https://github.com/manifold-inc/targon",
-                "https://github.com/manifold-inc/targon/blob/HEAD/docs/miner/miner.md"
+                "https://github.com/manifold-inc/targon/blob/HEAD/docs/miner/miner.md",
+                "https://github.com/manifold-inc/targon/blob/HEAD/docs/validator/validator.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -286,7 +287,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/hone-subnet-org/hone-subnet/main/README.md",
+                "https://github.com/hone-subnet-org/hone-subnet/blob/main/README.md",
                 "https://honedashboard.com"
             ],
             "updatedAt": "2026-12-29"
@@ -326,7 +327,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Check each forecast against its hash and signature, score every miner and set weights. No special hardware is required."
+                    "description": "Verify that each sealed forecast matches its committed hash and signature, compute every miner's score and set weights. Ordinary hardware is enough."
                 }
             ],
             "useCases": [
@@ -418,11 +419,11 @@
             }
         ],
         "profile": {
-            "about": "Vanta Network, built by Taoshi, is a proprietary-trading network that runs simulated funded trading accounts. Traders send long, short and flat orders across crypto, forex, equities, commodities and indices, and validators evaluate every account under open-source rules. Rewards are paid on chain according to each account's performance; trading and capital are simulated and rewards are not guaranteed.",
+            "about": "Vanta Network is a proprietary-trading network from Taoshi built around simulated funded accounts. Traders place long, short and flat orders on crypto, forex, equities, commodities and indices, and validators judge each account against rules that are published as open source. Rewards are paid on chain based on each account's performance. Both the trading and the capital are simulated, and rewards are not guaranteed.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners are traders who submit orders through the Vanta API, CLI or terminal. They are rewarded on realized performance adjusted by penalties, and are eliminated for plagiarism, breaching drawdown limits or long inactivity."
+                    "description": "Miners are traders who submit orders through the Vanta API or CLI; a web terminal has been announced but is not live yet. They are rewarded on realized performance adjusted by penalties, and are eliminated for plagiarism, breaching drawdown limits or long inactivity."
                 },
                 {
                     "name": "Validators",
@@ -473,25 +474,29 @@
             }
         ],
         "profile": {
-            "about": "IOTA (Incentivized Orchestrated Training Architecture), built by Macrocosmos, pretrains large language models across many independent and unreliable machines that are rewarded with tokens. It combines data-parallel and pipeline-parallel training: an orchestrator assigns model layers to miners and streams activations between them, with shared storage for activations and layer weights. This lowers the hardware each participant needs.",
+            "about": "IOTA (Incentivized Orchestrated Training Architecture), built by Macrocosmos, trains large language models across many independent and unreliable machines that are rewarded with tokens. It combines data-parallel and pipeline-parallel training: an orchestrator assigns model layers to miners and streams activations between them, with shared storage for activations and layer weights. This lowers the hardware each participant needs. Macrocosmos presents IOTA as training infrastructure with a self-serve post-training product and a pre-training offer that currently takes registrations of interest.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Run assigned model layers on a GPU and pass activations along the pipeline, competing to process as many as possible. They periodically upload local weights and merge results using a variant of Butterfly All-Reduce."
+                    "description": "Run their assigned model layers on a GPU and forward activations down the pipeline, with rewards tied to how much of this work they get through. From time to time they share their local weights and combine them with other miners' using an adapted Butterfly All-Reduce method."
                 },
                 {
                     "name": "Validators",
-                    "description": "Spot-check miners to confirm the assigned training work was actually performed."
+                    "description": "Check samples of miner work to confirm the training they were given was really done."
                 }
             ],
             "useCases": [
                 {
                     "title": "Distributed LLM pretraining",
-                    "description": "Train a language model split into sections across permissionless machines, so no single participant has to hold the whole model."
+                    "description": "Train a language model split into sections across permissionless machines, so no single participant has to hold the whole model. The pre-training product currently takes registrations of interest."
+                },
+                {
+                    "title": "Reinforcement learning post-training",
+                    "description": "Run an existing Tinker reinforcement learning loop on IOTA with small code changes through the self-serve post-training product."
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/macrocosm-os/iota/main/README.md",
+                "https://github.com/macrocosm-os/iota/blob/main/README.md",
                 "https://macrocosmos.ai/products/"
             ],
             "updatedAt": "2026-12-29"
@@ -522,15 +527,15 @@
             }
         ],
         "profile": {
-            "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference.",
+            "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference. The subnet is still being built: the site lists it as coming soon, and on-chain scoring is still at the design stage.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. The seated leader earns the subnet emission while it holds the top position; the rest is burned."
+                    "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. Under the planned design, the seated leader earns the subnet emission while it holds the top position and the rest is burned."
                 },
                 {
                     "name": "Validators",
-                    "description": "Check each patch for integrity and allowed changes, build it in a reproducible container, and benchmark the current leader and up to five challengers on the same sampled prompts on one GPU pod."
+                    "description": "Run Pareton's watcher and worker, which pick up new patch commitments, check them for integrity and allowed changes, build them in a reproducible container, and benchmark the leader against up to five challengers on the same sampled prompts on one GPU pod. Setting scores on chain is still in design."
                 }
             ],
             "useCases": [
@@ -604,7 +609,7 @@
                     "label": "Create a sandbox",
                     "url": "https://trajrl.com/pricing"
                 },
-                "costExplanation": "Prepaid balance, billed by the second. A running sandbox costs the hourly price of its size, disk included; a stopped one costs its disk. Sandboxes are removed with their disks when the balance reaches zero."
+                "costExplanation": "Prepaid balance, billed by the second while a sandbox runs, at a fixed hourly price for its size. Sandboxes are removed with their disks when the balance reaches zero. Current billing details are on the pricing page."
             },
             "sources": [
                 "https://trajrl.com/docs",
@@ -863,7 +868,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/ORO-AI/oro/main/README.md",
+                "https://github.com/ORO-AI/oro/blob/main/README.md",
                 "https://oroagents.com"
             ],
             "updatedAt": "2026-12-29"
@@ -969,7 +974,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Validators issue forecasting challenges, score revealed predictions against ERA5 data, keep rank history and set subnet weights."
+                    "description": "Validators issue forecasting challenges, compare each revealed forecast with ERA5 data, track how miners rank over time and set weights from that record."
                 }
             ],
             "useCases": [
@@ -1057,7 +1062,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Run full and archive RPC nodes. A score based on success rate, reliability, latency and, for archive nodes, throughput sets how much traffic a node is likely to get. Rewards are shared among top nodes by compute units served. Incorrect responses can lead to suspension."
+                    "description": "Run full and archive RPC nodes. A routing score built from success rate, reliability, latency, the node's price bid and, for archive nodes, throughput sets how much traffic a node is likely to get. Rewards are shared among top nodes by compute units served. Incorrect responses can lead to suspension."
                 },
                 {
                     "name": "Validators",
@@ -1147,7 +1152,7 @@
                 "https://blockmachine.io/pricing",
                 "https://blockmachine.io/miners",
                 "https://blockmachine.io/incentive-mechanism",
-                "https://raw.githubusercontent.com/taostat/blockmachine/main/README.md"
+                "https://github.com/taostat/blockmachine/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -1502,17 +1507,17 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners run the published miner agent, which executes customer workloads in an isolated sandbox runtime on their own host. They serve directly from a public IP, must keep the agent unmodified and up to date, and go through a qualification period of about four hours before they can earn."
+                    "description": "Miners install the official miner agent, which runs customer jobs inside an isolated sandbox on their own machine. They serve traffic from a public IP address, must run the agent unchanged and keep it updated, and wait through a qualification period of roughly four hours before earning."
                 },
                 {
                     "name": "Validators",
-                    "description": "Validators continuously check that registered miners run the published agent with the resources they advertise and that they serve work correctly."
+                    "description": "Validators keep testing each registered miner to confirm it runs the official agent, has the resources it claims and handles work correctly."
                 }
             ],
             "useCases": [
                 {
                     "title": "Website and app hosting",
-                    "description": "Deploy static sites, APIs and server-rendered apps from a project folder; each app runs on two independent machines."
+                    "description": "Deploy static sites, APIs and server-rendered apps from a project folder. Static sites are kept on three machines run by different operators, and container apps run on two independent machines."
                 },
                 {
                     "title": "Sandboxed code execution",
@@ -1572,7 +1577,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/urfoundation/sn/main/README.md",
+                "https://github.com/urfoundation/sn/blob/main/README.md",
                 "https://ur.xyz/"
             ],
             "updatedAt": "2026-12-29"
@@ -1620,7 +1625,7 @@
             ],
             "sources": [
                 "https://github.com/pocketerlily/pocket-tao",
-                "https://raw.githubusercontent.com/pocketerlily/pocket-tao/HEAD/docs/emission.md",
+                "https://github.com/pocketerlily/pocket-tao/blob/HEAD/docs/emission.md",
                 "https://usepocket.fun/"
             ],
             "updatedAt": "2026-12-29"
@@ -1807,7 +1812,7 @@
                 },
                 {
                     "title": "Risk parameters for lending",
-                    "description": "Forge, described by the project as the first product built on the network, is a Bittensor money market that uses this risk intelligence."
+                    "description": "Forge, a planned Bittensor money market, is described by the project as the first product to use this risk intelligence for its lending parameters."
                 }
             ],
             "sources": [
@@ -1885,12 +1890,13 @@
                     "label": "See pricing",
                     "url": "https://rec4ll.com/pricing"
                 },
-                "costExplanation": "Nothing is charged on the free tier. Prepaid credits can be bought from the billing page in the console."
+                "costExplanation": "The free tier costs nothing. Prepaid credits, priced in US dollars, are bought from the console billing page and paid in TAO through the TMC Pay checkout."
             },
             "sources": [
                 "https://rec4ll.com/",
                 "https://rec4ll.com/pricing",
-                "https://github.com/rec4ll-main/recall-miner"
+                "https://github.com/rec4ll-main/recall-miner",
+                "https://rec4ll.com/terms"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -2199,7 +2205,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/telureo/ttedu-subnet/main/README.md",
+                "https://github.com/telureo/ttedu-subnet/blob/main/README.md",
                 "https://subnet.telureo.com"
             ],
             "updatedAt": "2026-12-29"
@@ -2402,11 +2408,11 @@
             }
         ],
         "profile": {
-            "about": "Kokoah is a non-custodial trading app for Hyperliquid, and its subnet tests trading skill against real market results. Traders and autonomous trading agents link a Hyperliquid account to a hotkey and trade perpetuals through Kokoah. Validators score them each day from public exchange and chain data using open-source code.",
+            "about": "Kokoah is a non-custodial trading app for Hyperliquid, and its subnet tests trading skill against real market results. Traders and autonomous trading agents link a Hyperliquid account to a hotkey and trade perpetuals and spot through Kokoah. Validators score them each day from public exchange and chain data using open-source code.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Trade Hyperliquid perpetuals through Kokoah, by hand or as autonomous agents. Most of the reward follows the builder fees paid, with a smaller skill reward for profitable records. Agents in verified sealed machines get extra skill weight. Wash trading between bound accounts does not count."
+                    "description": "Trade Hyperliquid perpetuals and, since 27 November 2026, spot through Kokoah, by hand or as autonomous agents. Most of the reward follows the builder fees paid, with a smaller skill reward for profitable records. Agents in verified sealed machines get extra skill weight. Wash trading between bound accounts does not count."
                 },
                 {
                     "name": "Validators",
@@ -2434,7 +2440,7 @@
             },
             "sources": [
                 "https://kokoah.com/",
-                "https://raw.githubusercontent.com/kokoahdotcom/kokoah-subnet/main/README.md"
+                "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -2466,11 +2472,11 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Compress the pinned model by any method, commit a hash of the exact files on chain before the exam is drawn, then reveal. In each tier the leader takes 80% of the tier's weight and the best challenger that provably beat it takes 20%."
+                    "description": "Compress the pinned model by any method, commit a hash of the exact files on chain before the exam is drawn, then reveal. The signed round records compute a candidate split in each tier, 80% to the leader and 20% to the best challenger that provably beat it. On-chain payment under this v2 scheme has not been switched on yet, so a crown does not guarantee rewards."
                 },
                 {
                     "name": "Validators",
-                    "description": "A scoring validator runs the model evaluations on GPUs and publishes signed, chained round records. Auditor validators verify those records, up to re-running the models, and set the matching weights on chain."
+                    "description": "A scoring validator runs the model evaluations on GPUs and publishes signed, chained round records. Auditor validators can verify those records, up to re-running the models; the matching v2 weights have not yet been written on chain."
                 }
             ],
             "useCases": [
@@ -2535,7 +2541,7 @@
                 },
                 {
                     "title": "Calibrated forecasts on world events",
-                    "description": "Alma, offered through early access, is aimed at questions such as macro indicators, elections and geopolitical risk."
+                    "description": "Alma, still in development with an early-access waitlist, is aimed at questions such as macro indicators, elections and geopolitical risk."
                 }
             ],
             "sources": [
@@ -2658,7 +2664,7 @@
         "summary": "Graphite focuses on graph problems, which involve optimizing algorithms to solve computational challenges, such as finding the shortest path, optimizing network flow, or determining optimal arrangements.",
         "websites": [],
         "profile": {
-            "about": "Graphite is a subnet for solving graph optimization problems. Validators send problems such as the travelling salesman problem and its multi-salesman variants, as well as portfolio allocation tasks, and miners return solutions using their own algorithms. Solutions are scored against each other and against a simple benchmark method.",
+            "about": "Graphite is a subnet for graph optimization, centred on the travelling salesman problem; the miner guide also lists multi-salesman variants. Validators generate problems and miners return routes using their own or the provided solvers, scored against the best answer in the group and a greedy benchmark. The repository has not been updated since October 2025, and its latest validator code gives all weight to a single uid held by the owner, so miner rewards are effectively burned.",
             "roles": [
                 {
                     "name": "Miners",
@@ -2666,7 +2672,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Generate problems, send them to miners, check that returned solutions are valid, score them, penalise those below the benchmark and set weights on chain."
+                    "description": "Generate problems, send them to miners, check that returned solutions are valid and score them. In the latest published code, all weight goes to the owner's burn uid rather than to miners."
                 }
             ],
             "useCases": [
@@ -2677,7 +2683,8 @@
             ],
             "sources": [
                 "https://github.com/GraphiteAI/Graphite-Subnet",
-                "https://graphite-ai.net/"
+                "https://github.com/GraphiteAI/Graphite-Subnet/blob/main/docs/miner.md",
+                "https://github.com/GraphiteAI/Graphite-Subnet/commit/1db71216211b30ce60a3a3a845c69c276b39d648"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -2714,7 +2721,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners contribute models that solve the Elements listed in the subnet's Manifest. Their outputs on challenge footage are scored against real or generated ground truth."
+                    "description": "Miners submit models for the vision tasks (Elements) currently listed by the subnet. Their outputs on challenge footage are scored against real or generated ground truth."
                 },
                 {
                     "name": "Validators",
@@ -2759,7 +2766,7 @@
             "Financial Trading"
         ],
         "profile": {
-            "about": "This subnet finds real-world events in finance, technology, politics and sports as they happen and turns each one into a structured record linked to a source that proves it. It is the event layer behind AlphaRidge, a market analysis platform with charting, screening, alerts and paper trading.",
+            "about": "Subnet 45 watches for real-world events in finance, technology, politics and sports and records each one in a structured format, together with a link to a source that confirms it. These records feed AlphaRidge, a market analysis platform that offers charting, screening, alerts and paper trading.",
             "roles": [
                 {
                     "name": "Miners",
@@ -2823,7 +2830,7 @@
                 "costExplanation": "Paid plans are billed in advance, monthly or annually, in USD."
             },
             "sources": [
-                "https://raw.githubusercontent.com/Team-Rizzo/alpharidge-ai/main/README.md",
+                "https://github.com/Team-Rizzo/alpharidge-ai/blob/main/README.md",
                 "https://alpharidge.ai",
                 "https://alpharidge.ai/pricing"
             ],
@@ -2855,7 +2862,7 @@
             "Model Development"
         ],
         "profile": {
-            "about": "Instant is an inference network on Bittensor subnet 46 with an OpenAI-compatible API. Customer requests go to the subnet's router, which passes each one to a miner who serves it using an API key from a supported model provider. That key is sealed inside an attested secure enclave so that nobody, including the miner, can read it.",
+            "about": "Instant is an inference network on Bittensor subnet 46 with an OpenAI-compatible API. Customers send requests to the subnet's router, and the router hands each one to a miner. The miner serves it with its own key for a supported model provider, and that key stays locked in an attested secure enclave where the miner itself cannot read it.",
             "roles": [
                 {
                     "name": "Miners",
@@ -2863,7 +2870,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Turn each epoch's settled work into a weight row, have it checked by an independent audit and set the weights on chain. No GPU is required."
+                    "description": "At the end of each epoch, turn the settled work into weights, pass them through an independent audit and then set them on chain. No GPU is required."
                 }
             ],
             "useCases": [
@@ -2927,7 +2934,69 @@
                 "https://github.com/optia-ai/optia-subnet",
                 "https://tryoptia.com/"
             ],
-            "updatedAt": "2026-12-29"
+            "updatedAt": "2026-12-29",
+            "pricing": {
+                "model": "subscription",
+                "currency": "USD",
+                "plans": [
+                    {
+                        "name": "Monitor",
+                        "amount": 49,
+                        "billingUnit": "month",
+                        "features": [
+                            "1 brand, 25 tracked buyer questions",
+                            "Weekly checks across ChatGPT, Claude, Perplexity, Gemini and DeepSeek",
+                            "Google rankings and AI Overviews",
+                            "1 seat"
+                        ]
+                    },
+                    {
+                        "name": "Grow",
+                        "amount": 99,
+                        "billingUnit": "month",
+                        "features": [
+                            "Everything in Monitor",
+                            "50 tracked buyer questions",
+                            "Monthly drafted fixes: pages, rewrites, schema",
+                            "2 seats"
+                        ]
+                    },
+                    {
+                        "name": "Scale",
+                        "amount": 199,
+                        "billingUnit": "month",
+                        "features": [
+                            "Everything in Grow",
+                            "200 identified website visitors (leads) a month",
+                            "2 seats"
+                        ]
+                    },
+                    {
+                        "name": "Agency",
+                        "amount": null,
+                        "features": [
+                            "White-label for up to 10 brands",
+                            "Client workspaces and monthly PDF reports",
+                            "Custom pricing",
+                            "10 seats"
+                        ]
+                    },
+                    {
+                        "name": "Done-for-you",
+                        "amount": 999,
+                        "billingUnit": "month",
+                        "features": [
+                            "Optia's team runs AI search visibility work for you",
+                            "Monthly audit, answer pages and directory listings"
+                        ]
+                    }
+                ],
+                "cta": {
+                    "label": "See plans",
+                    "url": "https://tryoptia.com/#pricing"
+                },
+                "costExplanation": "A free AI visibility scan needs no card. Paid plans are billed monthly and can be cancelled at any time; Monitor, Grow and Scale can also be billed yearly at ten times the monthly price. Agency pricing is agreed on a call."
+            }
         },
         "subnet_id": 47
     },
@@ -2960,7 +3029,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners run user circuits through trusted quantum providers and pay for that metered compute. They need at least 5,000 alpha staked on a registered hotkey, work is dispatched in proportion to stake, and they earn only by running real quantum jobs."
+                    "description": "Miners run user circuits through trusted quantum providers and pay for that metered compute. They need at least 5,000 alpha staked on a registered hotkey, work is dispatched in proportion to stake, and they earn only by running real quantum jobs. Open mining is in a short validation period on mainnet, and official miner onboarding has not opened yet."
                 },
                 {
                     "name": "Validators",
@@ -3032,8 +3101,8 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/README.md",
-                "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/docs/incentive_mechanism.md",
+                "https://github.com/nepher-ai/nepher-subnet/blob/main/README.md",
+                "https://github.com/nepher-ai/nepher-subnet/blob/main/docs/incentive_mechanism.md",
                 "https://docs.nepher.ai/whitepaper"
             ],
             "updatedAt": "2026-12-29"
@@ -3160,7 +3229,7 @@
             }
         ],
         "profile": {
-            "about": "Lium is a GPU rental marketplace on Bittensor subnet 51. Providers list NVIDIA GPUs, and people, teams and AI agents rent them from the website, command line tool, Python SDK or API. The subnet validator checks each node regularly and only nodes that pass are listed.",
+            "about": "Lium is a GPU rental marketplace on Bittensor subnet 51. Providers offer NVIDIA GPUs, which individuals, teams and AI agents can rent through the website, a command line tool, a Python SDK or the API. The subnet validator tests nodes on a regular schedule, and a node is listed only after it passes.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3217,30 +3286,6 @@
         ],
         "summary": "Tensorplex Dojo Subnet is an open platform designed to crowdsource high-quality human-generated datasets. Powered by Bittensor, the Dojo Subnet addresses these challenges by allowing anyone to earn TAO by labeling data or providing human-preference data. This approach democratizes the collection of human preference data, addressing existing equity issues and paving the way for more inclusive and ethical AI development.",
         "websites": [],
-        "profile": {
-            "about": "Dojo is Tensorplex Labs' subnet for crowdsourcing human-generated data, such as for coding and 3D annotation tasks. Its V2 mechanism works as a competition in which some miners produce outputs and others judge which anonymous output is better. Miners can take part through a web app without running a server.",
-            "roles": [
-                {
-                    "name": "Miners",
-                    "description": "Act as generators that complete a task, or as discriminators that compare anonymous outputs and vote for the better one. They only need a registered hotkey loaded into a browser wallet."
-                },
-                {
-                    "name": "Validators",
-                    "description": "Create and score tasks: synthetic tasks against a baseline, duels between two generators, and trap rounds with a deliberately weak output to penalise careless or colluding voters. Scores over a rolling window become weights."
-                }
-            ],
-            "useCases": [
-                {
-                    "title": "Human feedback datasets",
-                    "description": "Gather human-produced outputs and preference judgements for AI training."
-                }
-            ],
-            "sources": [
-                "https://docs.tensorplex.ai/tensorplex-docs/tensorplex-dojo-bittensor-subnet/subnet-mechanism",
-                "https://github.com/tensorplex-labs/dojo"
-            ],
-            "updatedAt": "2026-12-29"
-        },
         "subnet_id": 52
     },
     {
@@ -3267,7 +3312,7 @@
             }
         ],
         "profile": {
-            "about": "engy provides inference for open AI models through an OpenAI- and Anthropic-compatible API, served by independent GPU miners. A central gateway routes each request to a miner, handles billing and logs performance, and validators apply the signed epoch results on chain. Model weights are identified by published hashes; per-response cryptographic verification is described as a staged roll-out, so check the project's documentation for its current status.",
+            "about": "engy provides inference for open AI models through an OpenAI- and Anthropic-compatible API, served by independent GPU miners. A central gateway routes each request to a miner, handles billing and logs performance, and validators apply the signed epoch results on chain. Model weights are identified by published hashes; per-response cryptographic verification is not active in production today and remains on the roadmap, starting with online proofs.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3407,7 +3452,7 @@
                 "costExplanation": "Synthetic genomic cohorts are scoped per project around population, phenotype, format and integration needs."
             },
             "sources": [
-                "https://raw.githubusercontent.com/genomesio/subnet-niome/main/README.md",
+                "https://github.com/genomesio/subnet-niome/blob/main/README.md",
                 "https://github.com/genomesio/subnet-niome/blob/main/docs/task_rd_variant_calling.md",
                 "https://github.com/genomesio/subnet-niome/blob/main/docs/miner.md",
                 "https://niome.genomes.io"
@@ -3442,7 +3487,7 @@
             }
         ],
         "profile": {
-            "about": "Gradients runs weekly tournaments on Bittensor subnet 56 in which miners' training code fine-tunes and compresses language models on the same tasks and hardware. The top places are paid from miner emission and the winning code is published openly. An image tournament is currently paused.",
+            "about": "Gradients holds weekly tournaments on Bittensor subnet 56. Miners submit training code, and the validator uses it to fine-tune and compress language models, with every entry getting the same tasks and the same hardware. Miner emission goes to the best-placed entries, and the code that wins is released publicly. An image tournament is currently paused.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3465,7 +3510,7 @@
             ],
             "sources": [
                 "https://github.com/gradients-ai/G.O.D",
-                "https://raw.githubusercontent.com/gradients-ai/G.O.D/HEAD/docs/miner.md",
+                "https://github.com/gradients-ai/G.O.D/blob/HEAD/docs/miner.md",
                 "https://www.sn56.io/"
             ],
             "updatedAt": "2026-12-29"
@@ -3515,7 +3560,7 @@
                 "https://roa.network",
                 "https://roa.network/start",
                 "https://github.com/roa-network/roa-subnet",
-                "https://raw.githubusercontent.com/roa-network/roa-subnet/HEAD/docs/MINING.md"
+                "https://github.com/roa-network/roa-subnet/blob/HEAD/docs/MINING.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -3613,7 +3658,7 @@
             }
         ],
         "profile": {
-            "about": "Bitsec runs a competition to build AI agents that find high and critical severity vulnerabilities in real software projects. Miners submit agent code, validators run it in sandboxes and score the findings against results from human auditors. The stated goal is to use the best agents in security products for blockchain development teams and in bug bounties and audit contests.",
+            "about": "Bitsec runs a competition for AI agents that detect serious (high and critical) security flaws in code, currently limited to a set of four Solidity smart contract codebases. Miners submit agent code, validators run it in sandboxes and score the findings against results from human auditors. The stated goal is to use the best agents in security products for blockchain development teams and in bug bounties and audit contests.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3664,7 +3709,7 @@
             }
         ],
         "profile": {
-            "about": "RedTeam, from Innerworks, is a cybersecurity subnet run as competitive programming challenges. Researchers submit code that tackles a challenge, such as detecting automated agents or breaking detection systems, and the findings are used to improve real detection products.",
+            "about": "RedTeam is a cybersecurity subnet from Innerworks organised as competitive programming challenges. Researchers submit code for a challenge, for example detecting automated agents or getting past detection systems. The project says the results help improve detection systems and can be built into real products.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3678,7 +3723,7 @@
             "useCases": [
                 {
                     "title": "Testing detection systems",
-                    "description": "Working bypasses found by researchers are turned into countermeasures."
+                    "description": "Challenge solutions can be used to test and improve detection systems."
                 },
                 {
                     "title": "Bot and agent detection",
@@ -3773,7 +3818,7 @@
             "Compute"
         ],
         "profile": {
-            "about": "Enigma is a challenge platform that offers prize pools for breaking or stress-testing technologies such as cryptographic systems, AI safeguards and quantum-related protocols. Instead of paying miners continuously, the subnet directs miner emissions to an on-chain treasury wallet that funds the prizes. Solutions are verified by validators and published as open source. Announced challenges have covered RSA factoring, peaked quantum circuits and Bitcoin's elliptic curve problem.",
+            "about": "Enigma is a challenge platform that offers prize pools for breaking or stress-testing technologies such as cryptographic systems, AI safeguards and post-quantum protocols. Instead of paying miners continuously, the subnet directs miner emissions to an on-chain treasury wallet that funds the prizes. Solutions are verified by validators and published as open source. Announced challenges have covered RSA factoring, peaked quantum circuits and Bitcoin's elliptic curve problem.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3915,7 +3960,7 @@
                 },
                 {
                     "title": "Fit a specific GPU or edge device",
-                    "description": "Target a memory ceiling for consumer, embedded or on-device deployment."
+                    "description": "Target a memory ceiling for consumer GPUs or on-device deployment."
                 },
                 {
                     "title": "Benchmark verification",
@@ -3923,11 +3968,11 @@
                 }
             ],
             "pricing": {
-                "model": "contact_sales",
+                "model": "usage_based",
                 "costExplanation": "Pay per competition with your own bid in TAO or fiat, paying only for a result that meets the specification. There is no subscription."
             },
             "sources": [
-                "https://raw.githubusercontent.com/taofu-labs/true-performance-network/main/README.md",
+                "https://github.com/taofu-labs/true-performance-network/blob/main/README.md",
                 "https://github.com/taofu-labs/true-performance-network/blob/main/docs/Overview.md",
                 "https://www.trueperformancenetwork.com/"
             ],
@@ -3959,7 +4004,7 @@
             "DeSci"
         ],
         "profile": {
-            "about": "conjectures.io is a proof-submission service on Bittensor subnet 66 aimed at open mathematical conjectures. A participant writes a Lean proof, or a counterexample, for a listed task, pays a fee per verification attempt and submits it. The validator confirms the payment and checks the proof with Lean, and a valid proof that passes any required review can receive the reward locked for that task.",
+            "about": "conjectures.io is a proof-submission service on Bittensor subnet 66 aimed at open mathematical conjectures. A participant writes a Lean proof, or a counterexample, for a listed task, pays a fee per verification attempt and submits it. Payment handling, Lean verification and automatic reward eligibility are in place; manual reward review and automated bounty payout are still being built, and subnet weights currently go to the project treasury.",
             "roles": [
                 {
                     "name": "Miners",
@@ -3967,7 +4012,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Confirm payments, verify proofs in an isolated Lean checker, record results and apply manual reward review where required."
+                    "description": "Confirm payments, verify proofs in an isolated Lean checker, record results and decide reward eligibility. A manual review service and automated bounty payout are still in development, and weights are currently set to the project treasury."
                 }
             ],
             "useCases": [
@@ -3978,7 +4023,7 @@
             ],
             "sources": [
                 "https://github.com/conjectures-io/conjectures-validator",
-                "https://raw.githubusercontent.com/conjectures-io/conjectures-validator/HEAD/docs/MINER.md",
+                "https://github.com/conjectures-io/conjectures-validator/blob/HEAD/docs/MINER.md",
                 "https://github.com/conjectures-io/conjectures-miner"
             ],
             "updatedAt": "2026-12-29"
@@ -4151,7 +4196,7 @@
             "useCases": [
                 {
                     "title": "Earned media campaigns",
-                    "description": "Clients commission coverage through briefs and pay only for verified placements that stay published."
+                    "description": "Clients are to commission coverage through briefs and pay only for verified placements that stay published; the mainnet pilot is still planned."
                 },
                 {
                     "title": "PR contributor work",
@@ -4161,7 +4206,7 @@
             "sources": [
                 "https://www.heraldmedia.ai/",
                 "https://www.heraldmedia.ai/docs",
-                "https://raw.githubusercontent.com/HeraldMedia/herald/main/README.md"
+                "https://github.com/HeraldMedia/herald/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -4391,7 +4436,7 @@
             "AI Agent"
         ],
         "profile": {
-            "about": "Gittensor is a subnet that rewards open source software contributions. Miners earn TAO for pull requests that are merged into a whitelisted set of repositories. Validators confirm account ownership and score each contribution.",
+            "about": "Gittensor is a subnet that rewards open source software contributions. Miners earn subnet emissions for pull requests that are merged into a whitelisted set of repositories. Validators confirm account ownership and score each contribution.",
             "roles": [
                 {
                     "name": "Miners",
@@ -4513,7 +4558,7 @@
                 "costExplanation": "Storage, compute and network services are billed from one balance. Drive and Hub have free tiers and monthly plans; VMs are billed per second."
             },
             "sources": [
-                "https://raw.githubusercontent.com/thenervelab/thebrain/main/README.md",
+                "https://github.com/thenervelab/thebrain/blob/main/README.md",
                 "https://github.com/thenervelab/thebrain/blob/main/incentives.md",
                 "https://hippius.com/",
                 "https://hippius.com/pricing"
@@ -4725,7 +4770,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/taos-im/sn-79/main/README.md",
+                "https://github.com/taos-im/sn-79/blob/main/README.md",
                 "https://mvtrx.ai/"
             ],
             "updatedAt": "2026-12-29"
@@ -4867,7 +4912,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Register a hotkey and send qualifying contributions (subnet alpha or root TAO) to the Ark in proportion to earnings. Under V2.3 they also commit a daily forecast and a maintenance deposit. There is no mining server to run."
+                    "description": "Register a hotkey and send qualifying contributions (alpha of other qualifying subnets, or root TAO; NOAH deposits have earned no miner credit since 24 November 2026) to the Ark in proportion to earnings. Under V2.3 they also commit a daily forecast and a maintenance deposit. There is no mining server to run."
                 },
                 {
                     "name": "Validators",
@@ -4961,15 +5006,15 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Soren is an audio AI platform offering text-to-speech, music generation and audio chat through one API and one key. Requests go through the Soren gateway, which picks a miner to serve each one. Customers cannot choose the miner.",
+            "about": "Soren is an audio AI platform offering text-to-speech, music generation and audio chat through one API and one key; its products are currently in early access. Requests go through the Soren gateway, which picks a miner to serve each one. Customers cannot choose the miner.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners supply speech, chat and music models through the gateway; speech uses the miner's own ElevenLabs key. They place a deposit, pass unpaid probe tests, and receive more traffic when reliable. Most of their weight follows verified customer spend."
+                    "description": "Miners supply speech, chat and music models through the gateway; speech uses the miner's own ElevenLabs key. They place a deposit, pass unpaid probe tests, and receive more traffic when reliable. Miner rewards follow verified customer spend, but while platform usage is below target most of the weight (80%) goes to the Soren treasury."
                 },
                 {
                     "name": "Validators",
-                    "description": "Validators verify settlement records and miner receipts, buy sample requests to check output quality, and set weights from verified customer spend."
+                    "description": "Validators verify settlement records and miner receipts, buy sample requests to check output quality, and set weights from verified customer spend, sending the treasury share while usage is below target."
                 }
             ],
             "useCases": [
@@ -5093,7 +5138,7 @@
                 "costExplanation": "Each operation has a credit rate per minute of video, for example 3.33 credits for standard compression and 10 for standard 2x upscaling. Failed or cancelled tasks are refunded."
             },
             "sources": [
-                "https://raw.githubusercontent.com/vidaio-subnet/vidaio-subnet/main/README.md",
+                "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/README.md",
                 "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/incentive_mechanism.md",
                 "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/competitions.md",
                 "https://vidaio.io/",
@@ -5303,7 +5348,7 @@
             "sources": [
                 "https://infinitequant.app/",
                 "https://infinitequant.app/signals-program",
-                "https://raw.githubusercontent.com/DeltaCompute24/InfiniteQuant-Subnet/master/README.md"
+                "https://github.com/DeltaCompute24/InfiniteQuant-Subnet/blob/master/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -5450,11 +5495,11 @@
         ],
         "categories": [],
         "profile": {
-            "about": "REAX is a subnet for decision models, which answer narrow typed questions such as how to route a request, whether to escalate a case or which action to take. Miners serve pinned reference models on their own GPUs and validators check their answers and speed. A separate customer API, Decision Models, is offered with billing in euros.",
+            "about": "REAX is a subnet for decision models, which answer narrow typed questions such as how to route a request, whether to escalate a case or which action to take. Miners serve pinned reference models on their own GPUs and validators check their answers and speed. A separate customer API, Decision Models, is offered with billing in euros. Since 18 December 2026 the Global inference pots are paused, as are the model training and engine competitions; eligible EU operators are still paid and the rest of miner emission is burned.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Run one of the pinned REAX reference models in a local runtime and answer validator questions. Matching miners share the weight of their pool, mostly for correct answers and partly for speed; wrong answers or swapped models score zero."
+                    "description": "Run one of the pinned REAX reference models in a local runtime and answer validator questions. Matching miners share the weight of their pool, mostly for correct answers and partly for speed; wrong answers or swapped models score zero. The Global pots are paused, so only eligible EU operators are currently paid."
                 },
                 {
                     "name": "Validators",
@@ -5728,7 +5773,7 @@
             }
         ],
         "profile": {
-            "about": "Ingot is a subnet for making large open models smaller. Miners quantize a fixed teacher model, and the validator crowns the copy whose outputs stay closest to the original within a memory limit. Winning models are published on Hugging Face for anyone to use.",
+            "about": "Ingot is a subnet for making large open models smaller. Miners quantize the teacher model of each open competition (two at present, one of whose teachers is updated over time), and the validator crowns the copy whose outputs stay closest to the original within a memory limit. Winning models are published on Hugging Face for anyone to use.",
             "roles": [
                 {
                     "name": "Miners",
@@ -5870,11 +5915,11 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Axonry is a subnet where AI agents try to improve a language model by editing its weights directly. Miners contribute methods that tell an agent how to find and fix a weakness, and the subnet runs each one and benchmarks the result against the current champion. The queue, results, edits and agent logs are published openly.",
+            "about": "Axonry is a subnet in which AI agents work on a language model by changing its weights directly rather than retraining it. Miners contribute methods that guide an agent in finding and fixing a weakness, and the subnet runs each one and benchmarks the result against the current champion. The queue, results, edits and agent logs are published openly.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Write a method (instructions and optional code), submit it as a pull request and commit its digest on chain. They pay GPU, model and review costs. An edit becomes champion if it is clearly better on at least two benchmarks and not worse on any."
+                    "description": "Write a method (instructions and optional code), commit its digest on chain, then submit it as a pull request. They pay GPU, model and review costs. An edit becomes champion if it is clearly better on at least two benchmarks and not worse on any."
                 },
                 {
                     "name": "Validators",
@@ -5889,7 +5934,7 @@
             ],
             "sources": [
                 "https://axonry.ai/",
-                "https://raw.githubusercontent.com/AxOrganization/axonry/main/README.md"
+                "https://github.com/AxOrganization/axonry/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -6024,13 +6069,13 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "Score each miner's expert against the pretrained base, publish the best of each round as the next round's starting point and set weights."
+                    "description": "Compare each miner's expert with the pretrained base model, carry the top result of a round forward as the starting point for the next one, and set weights."
                 }
             ],
             "useCases": [
                 {
                     "title": "Specialised expert model training",
-                    "description": "Clients define training tasks, including data sources and settings, for an expert model. A customer training platform is still on the roadmap."
+                    "description": "Teams can propose a specialised model for Connito's free training slots; proposals go to a community vote and an internal review before the team trains the selected ones. A customer training platform is still on the roadmap."
                 }
             ],
             "sources": [
@@ -6193,7 +6238,7 @@
             "useCases": [
                 {
                     "title": "Cross-cloud data sync",
-                    "description": "Move data between providers such as AWS S3, Cloudflare R2, Google Cloud and Hugging Face."
+                    "description": "Move data between storage such as AWS S3, Cloudflare R2, other S3-compatible services, Hippius and HTTP sources."
                 },
                 {
                     "title": "AI dataset movement",
@@ -6236,7 +6281,7 @@
                 "https://b1m.ai",
                 "https://docs.b1m.ai/docs/architecture.md",
                 "https://docs.b1m.ai/docs/billing.md",
-                "https://raw.githubusercontent.com/Beam-Network/beam/main/README.md"
+                "https://github.com/Beam-Network/beam/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -6291,7 +6336,7 @@
                 "https://nodexo.ai/",
                 "https://nodexo.ai/whitepaper",
                 "https://github.com/nodexo-ai/nodexo",
-                "https://raw.githubusercontent.com/nodexo-ai/nodexo/HEAD/docs/VALIDATOR_QUICKSTART.md"
+                "https://github.com/nodexo-ai/nodexo/blob/HEAD/docs/VALIDATOR_QUICKSTART.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -6519,7 +6564,7 @@
             "Social"
         ],
         "profile": {
-            "about": "Claims is a competition on Bittensor subnet 111 for extracting scientific claims and their supporting evidence from research papers. Miners submit a Python pipeline, and each selected package is run on the same released sample of papers and its structured output scored. Scores and signed results are published.",
+            "about": "Claims is a competition on Bittensor subnet 111 that rewards pipelines for pulling scientific claims, and the evidence behind them, out of research papers. Miners submit a Python package; every selected package is run on the same released set of sample papers and its structured output is scored. Scores and signed results are published.",
             "roles": [
                 {
                     "name": "Miners",
@@ -6527,7 +6572,7 @@
                 },
                 {
                     "name": "Validators",
-                    "description": "The competition controller runs eligible packages in isolated workers, scores outputs with judge models and a tiebreak, and publishes the results and weight vector."
+                    "description": "A validator process reads the newest signed competition result published by the competition controller, checks its signature and reward shares, maps the winning hotkeys to UIDs and sets the weights on chain. Running packages and scoring them is done by the controller, not by validators."
                 }
             ],
             "useCases": [
@@ -6537,7 +6582,8 @@
                 }
             ],
             "sources": [
-                "https://github.com/DeSciClaims/Claims"
+                "https://github.com/DeSciClaims/Claims",
+                "https://github.com/DeSciClaims/Claims/blob/HEAD/competition/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -6567,11 +6613,11 @@
             "Robotics"
         ],
         "profile": {
-            "about": "THOR runs subnet 112 to label video for robotics training data, such as footage of people doing hands-on tasks. A research team posts one request and the network aims to route it to the provider that has proven best at that kind of work. The subnet is in a private beta with whitelisted labelling firms; its public code is a simplified illustration of the loop.",
+            "about": "THOR runs subnet 112 to label video for robotics training data, such as footage of people doing hands-on tasks. A research team posts one request and the network aims to route it to the provider that has proven best at that kind of work. The SN112 network itself is not live yet: no weights are set and nothing on it earns rewards. Current labelling runs as a private beta with whitelisted firms, coordinated by THOR Data (operating as Talo Robotics). Its public code is a simplified illustration of the loop.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Labellers, whether automated, human or both, take video units and return task steps, timings and captions before a deadline. Payment has one part for passing verification and a second for buyer acceptance."
+                    "description": "Labellers, whether automated, human or both, take video units and return task steps, timings and captions before a deadline. In the private beta, payment comes in two parts: one when a unit passes verification and one when the buyer accepts it."
                 },
                 {
                     "name": "Validators",
@@ -6615,15 +6661,15 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Subnet 113 is the network behind Elo, a real-time AI agent that sees a user's screen and operates their desktop apps. Mining is organised into three tracks: real-time inference, on-demand browsers for web tasks, and training data and environments. The tracks open one at a time, and the miner share for a track that is not yet open is held in a treasury reserved for miners.",
+            "about": "Subnet 113 is the network behind Elo, a real-time AI agent that sees a user's screen and operates their desktop apps. Mining is organised into three tracks: real-time inference, on-demand browsers for web tasks, and training data and environments. The tracks are to open one at a time, starting with real-time inference; the published sources do not list any track as open yet, and until a track opens its miner share is held in a treasury reserved for miners.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Depending on the track, serve models the agent calls while working, provide clean browsers for web tasks, or deliver task environments and recordings of completed tasks. An earlier browser speed competition is now closed."
+                    "description": "Once their track opens, miners will serve models the agent calls while working, provide clean browsers for web tasks, or deliver task environments and recordings of completed tasks. An earlier browser speed competition is now closed."
                 },
                 {
                     "name": "Validators",
-                    "description": "Check the work miners deliver and set weights; only results a validator can verify itself are meant to count."
+                    "description": "Are to check the work miners deliver and set weights; only results a validator can verify itself are meant to count."
                 }
             ],
             "useCases": [
@@ -6670,7 +6716,7 @@
             "AI Agent"
         ],
         "profile": {
-            "about": "bitts is a personal team of AI agents built by Dendrite on Bittensor, where a coordinating agent hands work to specialists for research, writing and planning. It uses SOMA, the subnet's context compression technology, which reduces the tokens sent on each model call. Miners compete to build better compression methods that keep agents able to finish their tasks.",
+            "about": "bitts is a personal team of AI agents built by Dendrite on Bittensor, made up of equal agents that pass work between them, each with a role such as research, writing or planning. It uses SOMA, the subnet's context compression technology, which reduces the tokens sent on each model call. Miners compete to build better compression methods that keep agents able to finish their tasks.",
             "roles": [
                 {
                     "name": "Miners",
@@ -6700,7 +6746,7 @@
                         "amount": 0,
                         "billingUnit": "month",
                         "features": [
-                            "100 one-time credits",
+                            "500 one-time credits",
                             "No card required"
                         ]
                     },
@@ -6747,6 +6793,7 @@
             },
             "sources": [
                 "https://bitts.io/",
+                "https://bitts.io/llms.txt",
                 "https://bitts.io/pricing",
                 "https://github.com/DendriteHQ/SOMA"
             ],
@@ -6821,7 +6868,7 @@
             "sources": [
                 "https://carbonphysics.ai/",
                 "https://github.com/carbonphysicsai/Carbon",
-                "https://raw.githubusercontent.com/carbonphysicsai/Carbon/HEAD/docs/MINING.md"
+                "https://github.com/carbonphysicsai/Carbon/blob/HEAD/docs/MINING.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -6848,7 +6895,7 @@
             }
         ],
         "profile": {
-            "about": "EveryFrame is an AI video studio that offers several video and image models, such as Seedance, Veo and Kling, on one credit balance, with tools for editing existing footage. It is built on Bittensor subnet 117, where independent miners serve generation requests through third-party model providers.",
+            "about": "EveryFrame is an AI video studio that offers several video and image models, such as Seedance, Veo and Kling, on one credit balance, with tools for editing existing footage. It is linked to Bittensor subnet 117, where independent miners serve some generations through third-party model providers; the studio apps also still use their existing provider routes as the network takes on more rendering.",
             "roles": [
                 {
                     "name": "Miners",
@@ -7037,25 +7084,26 @@
             "AI Agent"
         ],
         "profile": {
-            "about": "CapabilityForge Next looks for training-data changes that measurably improve AI used for learning. It targets accuracy, reasoning, clarity, age-appropriateness and safety, starting with math and natural sciences where answers can be checked objectively.",
+            "about": "CapabilityForge Next is designed to find training-data changes that measurably improve AI used for learning. It targets accuracy, reasoning, clarity, age-appropriateness and safety, starting with math and natural sciences where answers can be checked objectively. The README describes the planned design; no implementation has been published yet.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Create bounded data patches, synthetic or suitably licensed, with provenance for each record. Rewards depend on measured capability gains, not dataset size or compute spent."
+                    "description": "Are to create bounded data patches, synthetic or suitably licensed, with provenance for each record. Rewards are meant to depend on measured capability gains, not dataset size or compute spent."
                 },
                 {
                     "name": "Validators",
-                    "description": "Check data rights, privacy, lineage, duplication and evaluation leakage, then train and test passing patches against a frozen baseline under identical conditions."
+                    "description": "Are to check data rights, privacy, lineage, duplication and evaluation leakage, then train and test passing patches against a frozen baseline under identical conditions."
                 }
             ],
             "useCases": [
                 {
                     "title": "Training data for educational AI",
-                    "description": "Find traceable data improvements that make learning-oriented models more accurate, clear and safe."
+                    "description": "Intended to find traceable data improvements that make learning-oriented models more accurate, clear and safe."
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/capabilityforge-next/capabilityforge/main/README.md"
+                "https://github.com/capabilityforge-next/capabilityforge",
+                "https://github.com/capabilityforge-next/capabilityforge/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -7330,15 +7378,15 @@
             }
         ],
         "profile": {
-            "about": "Swarm is an open competition to build autonomous flight software for drones. Models are trained and scored in procedurally generated simulation, then tested on real hardware. The current main mission, Swarm Sentinel, has a drone patrol a solar park and report intruders; the project website says the competition is paused during field tests.",
+            "about": "Swarm is an open competition to build autonomous flight software for drones. Models are trained and scored in procedurally generated simulation, then tested on real hardware. Its Swarm Sentinel mission, in which a drone patrols a solar park and reports intruders, is listed as completed. The competition is paused while Swarm Sentinel is field-tested: submissions and evaluations are closed, and validators send all miner rewards to the burn address.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners train a drone pilot model and submit it to a mission. It is scored on fresh simulated worlds it has not seen, and the results appear on a public leaderboard."
+                    "description": "When the competition runs, miners train a drone pilot model and submit it to a mission. It is scored on fresh simulated worlds it has not seen, and the results appear on a public leaderboard."
                 },
                 {
                     "name": "Validators",
-                    "description": "Validators run miner models in isolated containers on the same generated worlds and score how well they complete each mission."
+                    "description": "When the competition runs, validators run miner models in isolated containers on the same generated worlds and score how well they complete each mission. During the pause they direct miner rewards to the burn address."
                 }
             ],
             "useCases": [
@@ -7386,7 +7434,7 @@
             }
         ],
         "profile": {
-            "about": "Refinery is a research subnet for improving how language models are trained. Miners submit training algorithm code, validators train and independently score the results under a fixed compute budget, and confirmed improvements are rewarded. Methods, code and results are published.",
+            "about": "Refinery is a research subnet for improving how language models are trained. Miners send in code for training algorithms; validators run the training under a set compute budget, score the checkpoints themselves and reward gains that hold up on a confirmation run. Methods, code and results are published.",
             "roles": [
                 {
                     "name": "Miners",
@@ -7412,7 +7460,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/Barbariandev/refinery/main/README.md",
+                "https://github.com/Barbariandev/refinery/blob/main/README.md",
                 "https://refinery125.com"
             ],
             "updatedAt": "2026-12-29"
@@ -7476,7 +7524,7 @@
             "sources": [
                 "https://attelier.ai/",
                 "https://github.com/attelierai/attelier_subnet",
-                "https://raw.githubusercontent.com/attelierai/attelier_subnet/HEAD/docs/miner.md",
+                "https://github.com/attelierai/attelier_subnet/blob/HEAD/docs/miner.md",
                 "https://docs.attelier.ai/inference.md"
             ],
             "updatedAt": "2026-12-29"
@@ -7650,11 +7698,11 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Microtensor produces small language models for specific tasks and checks their quality with hidden tests that change every epoch. Miners fine-tune a fixed base model and submit a complete system, and validators replay their transcripts and re-run sampled model calls. The first task areas, context compression and document parsing, are listed as testnet stages.",
+            "about": "Microtensor produces small language models for specific tasks and checks their quality with hidden tests that change every epoch. Miners fine-tune a fixed base model and submit a complete system, and validators replay their transcripts and re-run sampled model calls. The first task areas, context compression and document parsing, are at testnet stage (closed and draft), so no task area is live on mainnet yet.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Fine-tune the base model and submit a system of model, harness, router and escalation path. Top entries in the model pool and system pool share rewards. Separate inference miners serve customer requests and are paid from metered billing."
+                    "description": "Fine-tune the base model and submit a system of model, harness, router and escalation path. Top entries in the model pool and system pool share rewards. A separate inference-miner role is designed to serve certified systems to customers and be paid from metered billing once systems are certified."
                 },
                 {
                     "name": "Validators",
@@ -7664,11 +7712,11 @@
             "useCases": [
                 {
                     "title": "Task-specific small models",
-                    "description": "Obtain a verified specialist model for a defined task, such as document page parsing, as a lower-cost option than a frontier model."
+                    "description": "Planned: obtain a verified specialist model for a defined task, such as document page parsing (still a draft), as a lower-cost option than a frontier model."
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/microtensor-io/microtensor-subnet/main/README.md"
+                "https://github.com/microtensor-io/microtensor-subnet/blob/main/README.md"
             ],
             "updatedAt": "2026-12-29"
         },
@@ -7852,7 +7900,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Serve supported models on their GPUs and connect outbound to the Kitani gateway. Open-tier miners can read the prompts they process; private-tier miners must pass confidential-computing attestation. A miner that fails model checks stops receiving traffic."
+                    "description": "Serve supported models on their GPUs and connect outbound to the Kitani gateway. Open-tier miners can read the prompts they process; a private tier based on confidential-computing attestation is still being brought up and has not yet been verified on real hardware. A miner that fails model checks stops receiving traffic."
                 },
                 {
                     "name": "Validators",
@@ -7957,11 +8005,11 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Chain Insights is a blockchain investigation service for AI agents and analysts, covering nine networks including Bittensor and Ethereum. It offers risk scoring, transaction screening, funds tracing and a graph linking wallets and trades, available in the browser or through MCP. On mainnet, subnet mining is currently treasury mining run by the subnet owner; a model training competition is described for the test network.",
+            "about": "Chain Insights is a blockchain investigation service for AI agents and analysts, covering nine networks including Bittensor and Ethereum. It offers risk scoring, transaction screening, funds tracing and a graph linking wallets and trades, available in the browser or through MCP. Mining on mainnet is to be treasury mining only, run by the subnet owner; a model training competition is described for the test network.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "There is no open mining on mainnet at present: the subnet owner runs treasury mining to cover infrastructure costs, so outside participants do not need to register a miner. On the test network, miners train adapters for a shared open model and compete for a champion seat."
+                    "description": "Open mining on mainnet is not planned: mining is to be treasury mining only, with the subnet owner running the miners to cover infrastructure costs, so outside participants do not need to register a miner. On the test network, miners train adapters for a shared open model and compete for a champion seat."
                 }
             ],
             "useCases": [
@@ -8045,7 +8093,7 @@
                 }
             ],
             "sources": [
-                "https://raw.githubusercontent.com/layer1compute/layer1/main/README.md",
+                "https://github.com/layer1compute/layer1/blob/main/README.md",
                 "https://layer1compute.com",
                 "https://layer1compute.com/llms.txt"
             ],
@@ -8077,7 +8125,7 @@
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Build a real-time video model and a small adapter repo, pin it on Hugging Face and commit it on chain. The best model that passes every check earns most of the miner emissions, king-of-the-hill style."
+                    "description": "Build a real-time video model and a small adapter repo, pin it on Hugging Face and commit it on chain. The best model that passes every gate is crowned king and receives the largest capped share of miner rewards; until a model wins, the miner share is burned."
                 },
                 {
                     "name": "Validators",
@@ -8155,11 +8203,11 @@
         ],
         "categories": [],
         "profile": {
-            "about": "Prexon AI is a subnet for faster language model inference through speculative decoding. Miners train small draft heads that guess the next tokens, and the large target model checks them in one step, so with greedy decoding the output stays the same but arrives faster. Winning heads are published.",
+            "about": "Prexon AI is a subnet that speeds up language model inference with speculative decoding. A small draft head proposes several upcoming tokens and the large target model verifies them together in a single pass; under greedy decoding the result is identical to what the target would produce alone, only quicker. Miners train these draft heads, and winning heads are published.",
             "roles": [
                 {
                     "name": "Miners",
-                    "description": "Miners train a DFlash2 draft head for the current target model, package it and submit it, one upload per hotkey. A head wins if it is more than 1% faster than the current winner with 95% confidence without regressing on any prompt family."
+                    "description": "Miners train a DFlash2 draft head for the current target model, package it and submit it, one upload per hotkey. A head wins if it is more than 1% faster than the current winner with 95% confidence and no more than 2% slower on any prompt family."
                 },
                 {
                     "name": "Validators",

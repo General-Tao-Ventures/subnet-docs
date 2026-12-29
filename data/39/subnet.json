@@ -22,11 +22,11 @@
     }
   ],
   "profile": {
-    "about": "Kokoah is a non-custodial trading app for Hyperliquid, and its subnet tests trading skill against real market results. Traders and autonomous trading agents link a Hyperliquid account to a hotkey and trade perpetuals through Kokoah. Validators score them each day from public exchange and chain data using open-source code.",
+    "about": "Kokoah is a non-custodial trading app for Hyperliquid, and its subnet tests trading skill against real market results. Traders and autonomous trading agents link a Hyperliquid account to a hotkey and trade perpetuals and spot through Kokoah. Validators score them each day from public exchange and chain data using open-source code.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Trade Hyperliquid perpetuals through Kokoah, by hand or as autonomous agents. Most of the reward follows the builder fees paid, with a smaller skill reward for profitable records. Agents in verified sealed machines get extra skill weight. Wash trading between bound accounts does not count."
+        "description": "Trade Hyperliquid perpetuals and, since 27 November 2026, spot through Kokoah, by hand or as autonomous agents. Most of the reward follows the builder fees paid, with a smaller skill reward for profitable records. Agents in verified sealed machines get extra skill weight. Wash trading between bound accounts does not count."
       },
       {
         "name": "Validators",
@@ -54,7 +54,7 @@
     },
     "sources": [
       "https://kokoah.com/",
-      "https://raw.githubusercontent.com/kokoahdotcom/kokoah-subnet/main/README.md"
+      "https://github.com/kokoahdotcom/kokoah-subnet/blob/main/README.md"
     ],
     "updatedAt": "2026-12-29"
   }

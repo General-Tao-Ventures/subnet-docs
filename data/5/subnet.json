@@ -44,7 +44,7 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/hone-subnet-org/hone-subnet/main/README.md",
+      "https://github.com/hone-subnet-org/hone-subnet/blob/main/README.md",
       "https://honedashboard.com"
     ],
     "updatedAt": "2026-12-29"

@@ -88,7 +88,7 @@
       "costExplanation": "Each operation has a credit rate per minute of video, for example 3.33 credits for standard compression and 10 for standard 2x upscaling. Failed or cancelled tasks are refunded."
     },
     "sources": [
-      "https://raw.githubusercontent.com/vidaio-subnet/vidaio-subnet/main/README.md",
+      "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/README.md",
       "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/incentive_mechanism.md",
       "https://github.com/vidaio-subnet/vidaio-subnet/blob/main/docs/competitions.md",
       "https://vidaio.io/",

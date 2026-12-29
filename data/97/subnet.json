@@ -23,7 +23,7 @@
     }
   ],
   "profile": {
-    "about": "Ingot is a subnet for making large open models smaller. Miners quantize a fixed teacher model, and the validator crowns the copy whose outputs stay closest to the original within a memory limit. Winning models are published on Hugging Face for anyone to use.",
+    "about": "Ingot is a subnet for making large open models smaller. Miners quantize the teacher model of each open competition (two at present, one of whose teachers is updated over time), and the validator crowns the copy whose outputs stay closest to the original within a memory limit. Winning models are published on Hugging Face for anyone to use.",
     "roles": [
       {
         "name": "Miners",

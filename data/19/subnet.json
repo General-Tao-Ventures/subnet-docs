@@ -26,7 +26,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Run full and archive RPC nodes. A score based on success rate, reliability, latency and, for archive nodes, throughput sets how much traffic a node is likely to get. Rewards are shared among top nodes by compute units served. Incorrect responses can lead to suspension."
+        "description": "Run full and archive RPC nodes. A routing score built from success rate, reliability, latency, the node's price bid and, for archive nodes, throughput sets how much traffic a node is likely to get. Rewards are shared among top nodes by compute units served. Incorrect responses can lead to suspension."
       },
       {
         "name": "Validators",
@@ -116,7 +116,7 @@
       "https://blockmachine.io/pricing",
       "https://blockmachine.io/miners",
       "https://blockmachine.io/incentive-mechanism",
-      "https://raw.githubusercontent.com/taostat/blockmachine/main/README.md"
+      "https://github.com/taostat/blockmachine/blob/main/README.md"
     ],
     "updatedAt": "2026-12-29"
   }

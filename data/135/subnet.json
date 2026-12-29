@@ -46,7 +46,7 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/layer1compute/layer1/main/README.md",
+      "https://github.com/layer1compute/layer1/blob/main/README.md",
       "https://layer1compute.com",
       "https://layer1compute.com/llms.txt"
     ],

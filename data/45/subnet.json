@@ -23,7 +23,7 @@
     "Financial Trading"
   ],
   "profile": {
-    "about": "This subnet finds real-world events in finance, technology, politics and sports as they happen and turns each one into a structured record linked to a source that proves it. It is the event layer behind AlphaRidge, a market analysis platform with charting, screening, alerts and paper trading.",
+    "about": "Subnet 45 watches for real-world events in finance, technology, politics and sports and records each one in a structured format, together with a link to a source that confirms it. These records feed AlphaRidge, a market analysis platform that offers charting, screening, alerts and paper trading.",
     "roles": [
       {
         "name": "Miners",
@@ -87,7 +87,7 @@
       "costExplanation": "Paid plans are billed in advance, monthly or annually, in USD."
     },
     "sources": [
-      "https://raw.githubusercontent.com/Team-Rizzo/alpharidge-ai/main/README.md",
+      "https://github.com/Team-Rizzo/alpharidge-ai/blob/main/README.md",
       "https://alpharidge.ai",
       "https://alpharidge.ai/pricing"
     ],

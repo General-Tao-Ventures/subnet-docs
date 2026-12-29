@@ -24,7 +24,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Register a hotkey and send qualifying contributions (subnet alpha or root TAO) to the Ark in proportion to earnings. Under V2.3 they also commit a daily forecast and a maintenance deposit. There is no mining server to run."
+        "description": "Register a hotkey and send qualifying contributions (alpha of other qualifying subnets, or root TAO; NOAH deposits have earned no miner credit since 24 November 2026) to the Ark in proportion to earnings. Under V2.3 they also commit a daily forecast and a maintenance deposit. There is no mining server to run."
       },
       {
         "name": "Validators",

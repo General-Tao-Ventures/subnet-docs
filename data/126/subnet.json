@@ -55,7 +55,7 @@
     "sources": [
       "https://attelier.ai/",
       "https://github.com/attelierai/attelier_subnet",
-      "https://raw.githubusercontent.com/attelierai/attelier_subnet/HEAD/docs/miner.md",
+      "https://github.com/attelierai/attelier_subnet/blob/HEAD/docs/miner.md",
       "https://docs.attelier.ai/inference.md"
     ],
     "updatedAt": "2026-12-29"

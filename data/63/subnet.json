@@ -24,7 +24,7 @@
     "Compute"
   ],
   "profile": {
-    "about": "Enigma is a challenge platform that offers prize pools for breaking or stress-testing technologies such as cryptographic systems, AI safeguards and quantum-related protocols. Instead of paying miners continuously, the subnet directs miner emissions to an on-chain treasury wallet that funds the prizes. Solutions are verified by validators and published as open source. Announced challenges have covered RSA factoring, peaked quantum circuits and Bitcoin's elliptic curve problem.",
+    "about": "Enigma is a challenge platform that offers prize pools for breaking or stress-testing technologies such as cryptographic systems, AI safeguards and post-quantum protocols. Instead of paying miners continuously, the subnet directs miner emissions to an on-chain treasury wallet that funds the prizes. Solutions are verified by validators and published as open source. Announced challenges have covered RSA factoring, peaked quantum circuits and Bitcoin's elliptic curve problem.",
     "roles": [
       {
         "name": "Miners",

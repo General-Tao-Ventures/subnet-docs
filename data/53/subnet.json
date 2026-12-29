@@ -22,7 +22,7 @@
     }
   ],
   "profile": {
-    "about": "engy provides inference for open AI models through an OpenAI- and Anthropic-compatible API, served by independent GPU miners. A central gateway routes each request to a miner, handles billing and logs performance, and validators apply the signed epoch results on chain. Model weights are identified by published hashes; per-response cryptographic verification is described as a staged roll-out, so check the project's documentation for its current status.",
+    "about": "engy provides inference for open AI models through an OpenAI- and Anthropic-compatible API, served by independent GPU miners. A central gateway routes each request to a miner, handles billing and logs performance, and validators apply the signed epoch results on chain. Model weights are identified by published hashes; per-response cryptographic verification is not active in production today and remains on the roadmap, starting with online proofs.",
     "roles": [
       {
         "name": "Miners",

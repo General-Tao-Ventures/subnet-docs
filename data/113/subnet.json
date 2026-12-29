@@ -20,15 +20,15 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Subnet 113 is the network behind Elo, a real-time AI agent that sees a user's screen and operates their desktop apps. Mining is organised into three tracks: real-time inference, on-demand browsers for web tasks, and training data and environments. The tracks open one at a time, and the miner share for a track that is not yet open is held in a treasury reserved for miners.",
+    "about": "Subnet 113 is the network behind Elo, a real-time AI agent that sees a user's screen and operates their desktop apps. Mining is organised into three tracks: real-time inference, on-demand browsers for web tasks, and training data and environments. The tracks are to open one at a time, starting with real-time inference; the published sources do not list any track as open yet, and until a track opens its miner share is held in a treasury reserved for miners.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Depending on the track, serve models the agent calls while working, provide clean browsers for web tasks, or deliver task environments and recordings of completed tasks. An earlier browser speed competition is now closed."
+        "description": "Once their track opens, miners will serve models the agent calls while working, provide clean browsers for web tasks, or deliver task environments and recordings of completed tasks. An earlier browser speed competition is now closed."
       },
       {
         "name": "Validators",
-        "description": "Check the work miners deliver and set weights; only results a validator can verify itself are meant to count."
+        "description": "Are to check the work miners deliver and set weights; only results a validator can verify itself are meant to count."
       }
     ],
     "useCases": [

@@ -20,15 +20,15 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Soren is an audio AI platform offering text-to-speech, music generation and audio chat through one API and one key. Requests go through the Soren gateway, which picks a miner to serve each one. Customers cannot choose the miner.",
+    "about": "Soren is an audio AI platform offering text-to-speech, music generation and audio chat through one API and one key; its products are currently in early access. Requests go through the Soren gateway, which picks a miner to serve each one. Customers cannot choose the miner.",
     "roles": [
       {
         "name": "Miners",
-        "description": "Miners supply speech, chat and music models through the gateway; speech uses the miner's own ElevenLabs key. They place a deposit, pass unpaid probe tests, and receive more traffic when reliable. Most of their weight follows verified customer spend."
+        "description": "Miners supply speech, chat and music models through the gateway; speech uses the miner's own ElevenLabs key. They place a deposit, pass unpaid probe tests, and receive more traffic when reliable. Miner rewards follow verified customer spend, but while platform usage is below target most of the weight (80%) goes to the Soren treasury."
       },
       {
         "name": "Validators",
-        "description": "Validators verify settlement records and miner receipts, buy sample requests to check output quality, and set weights from verified customer spend."
+        "description": "Validators verify settlement records and miner receipts, buy sample requests to check output quality, and set weights from verified customer spend, sending the treasury share while usage is below target."
       }
     ],
     "useCases": [

@@ -45,8 +45,8 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/README.md",
-      "https://raw.githubusercontent.com/nepher-ai/nepher-subnet/main/docs/incentive_mechanism.md",
+      "https://github.com/nepher-ai/nepher-subnet/blob/main/README.md",
+      "https://github.com/nepher-ai/nepher-subnet/blob/main/docs/incentive_mechanism.md",
       "https://docs.nepher.ai/whitepaper"
     ],
     "updatedAt": "2026-12-29"

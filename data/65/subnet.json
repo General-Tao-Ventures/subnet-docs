@@ -40,7 +40,7 @@
       },
       {
         "title": "Fit a specific GPU or edge device",
-        "description": "Target a memory ceiling for consumer, embedded or on-device deployment."
+        "description": "Target a memory ceiling for consumer GPUs or on-device deployment."
       },
       {
         "title": "Benchmark verification",
@@ -48,11 +48,11 @@
       }
     ],
     "pricing": {
-      "model": "contact_sales",
+      "model": "usage_based",
       "costExplanation": "Pay per competition with your own bid in TAO or fiat, paying only for a result that meets the specification. There is no subscription."
     },
     "sources": [
-      "https://raw.githubusercontent.com/taofu-labs/true-performance-network/main/README.md",
+      "https://github.com/taofu-labs/true-performance-network/blob/main/README.md",
       "https://github.com/taofu-labs/true-performance-network/blob/main/docs/Overview.md",
       "https://www.trueperformancenetwork.com/"
     ],

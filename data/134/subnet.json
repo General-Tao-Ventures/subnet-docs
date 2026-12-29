@@ -18,11 +18,11 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Chain Insights is a blockchain investigation service for AI agents and analysts, covering nine networks including Bittensor and Ethereum. It offers risk scoring, transaction screening, funds tracing and a graph linking wallets and trades, available in the browser or through MCP. On mainnet, subnet mining is currently treasury mining run by the subnet owner; a model training competition is described for the test network.",
+    "about": "Chain Insights is a blockchain investigation service for AI agents and analysts, covering nine networks including Bittensor and Ethereum. It offers risk scoring, transaction screening, funds tracing and a graph linking wallets and trades, available in the browser or through MCP. Mining on mainnet is to be treasury mining only, run by the subnet owner; a model training competition is described for the test network.",
     "roles": [
       {
         "name": "Miners",
-        "description": "There is no open mining on mainnet at present: the subnet owner runs treasury mining to cover infrastructure costs, so outside participants do not need to register a miner. On the test network, miners train adapters for a shared open model and compete for a champion seat."
+        "description": "Open mining on mainnet is not planned: mining is to be treasury mining only, with the subnet owner running the miners to cover infrastructure costs, so outside participants do not need to register a miner. On the test network, miners train adapters for a shared open model and compete for a champion seat."
       }
     ],
     "useCases": [

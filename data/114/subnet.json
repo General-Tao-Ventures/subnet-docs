@@ -23,7 +23,7 @@
     "AI Agent"
   ],
   "profile": {
-    "about": "bitts is a personal team of AI agents built by Dendrite on Bittensor, where a coordinating agent hands work to specialists for research, writing and planning. It uses SOMA, the subnet's context compression technology, which reduces the tokens sent on each model call. Miners compete to build better compression methods that keep agents able to finish their tasks.",
+    "about": "bitts is a personal team of AI agents built by Dendrite on Bittensor, made up of equal agents that pass work between them, each with a role such as research, writing or planning. It uses SOMA, the subnet's context compression technology, which reduces the tokens sent on each model call. Miners compete to build better compression methods that keep agents able to finish their tasks.",
     "roles": [
       {
         "name": "Miners",
@@ -53,7 +53,7 @@
           "amount": 0,
           "billingUnit": "month",
           "features": [
-            "100 one-time credits",
+            "500 one-time credits",
             "No card required"
           ]
         },
@@ -100,6 +100,7 @@
     },
     "sources": [
       "https://bitts.io/",
+      "https://bitts.io/llms.txt",
       "https://bitts.io/pricing",
       "https://github.com/DendriteHQ/SOMA"
     ],

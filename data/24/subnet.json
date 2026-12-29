@@ -28,17 +28,17 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Miners run the published miner agent, which executes customer workloads in an isolated sandbox runtime on their own host. They serve directly from a public IP, must keep the agent unmodified and up to date, and go through a qualification period of about four hours before they can earn."
+        "description": "Miners install the official miner agent, which runs customer jobs inside an isolated sandbox on their own machine. They serve traffic from a public IP address, must run the agent unchanged and keep it updated, and wait through a qualification period of roughly four hours before earning."
       },
       {
         "name": "Validators",
-        "description": "Validators continuously check that registered miners run the published agent with the resources they advertise and that they serve work correctly."
+        "description": "Validators keep testing each registered miner to confirm it runs the official agent, has the resources it claims and handles work correctly."
       }
     ],
     "useCases": [
       {
         "title": "Website and app hosting",
-        "description": "Deploy static sites, APIs and server-rendered apps from a project folder; each app runs on two independent machines."
+        "description": "Deploy static sites, APIs and server-rendered apps from a project folder. Static sites are kept on three machines run by different operators, and container apps run on two independent machines."
       },
       {
         "title": "Sandboxed code execution",

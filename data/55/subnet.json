@@ -49,7 +49,7 @@
       "costExplanation": "Synthetic genomic cohorts are scoped per project around population, phenotype, format and integration needs."
     },
     "sources": [
-      "https://raw.githubusercontent.com/genomesio/subnet-niome/main/README.md",
+      "https://github.com/genomesio/subnet-niome/blob/main/README.md",
       "https://github.com/genomesio/subnet-niome/blob/main/docs/task_rd_variant_calling.md",
       "https://github.com/genomesio/subnet-niome/blob/main/docs/miner.md",
       "https://niome.genomes.io"

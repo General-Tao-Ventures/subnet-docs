@@ -31,7 +31,7 @@
       },
       {
         "name": "Validators",
-        "description": "Check each forecast against its hash and signature, score every miner and set weights. No special hardware is required."
+        "description": "Verify that each sealed forecast matches its committed hash and signature, compute every miner's score and set weights. Ordinary hardware is enough."
       }
     ],
     "useCases": [

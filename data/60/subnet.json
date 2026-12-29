@@ -23,7 +23,7 @@
     }
   ],
   "profile": {
-    "about": "Bitsec runs a competition to build AI agents that find high and critical severity vulnerabilities in real software projects. Miners submit agent code, validators run it in sandboxes and score the findings against results from human auditors. The stated goal is to use the best agents in security products for blockchain development teams and in bug bounties and audit contests.",
+    "about": "Bitsec runs a competition for AI agents that detect serious (high and critical) security flaws in code, currently limited to a set of four Solidity smart contract codebases. Miners submit agent code, validators run it in sandboxes and score the findings against results from human auditors. The stated goal is to use the best agents in security products for blockchain development teams and in bug bounties and audit contests.",
     "roles": [
       {
         "name": "Miners",

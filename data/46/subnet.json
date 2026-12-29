@@ -22,7 +22,7 @@
     "Model Development"
   ],
   "profile": {
-    "about": "Instant is an inference network on Bittensor subnet 46 with an OpenAI-compatible API. Customer requests go to the subnet's router, which passes each one to a miner who serves it using an API key from a supported model provider. That key is sealed inside an attested secure enclave so that nobody, including the miner, can read it.",
+    "about": "Instant is an inference network on Bittensor subnet 46 with an OpenAI-compatible API. Customers send requests to the subnet's router, and the router hands each one to a miner. The miner serves it with its own key for a supported model provider, and that key stays locked in an attested secure enclave where the miner itself cannot read it.",
     "roles": [
       {
         "name": "Miners",
@@ -30,7 +30,7 @@
       },
       {
         "name": "Validators",
-        "description": "Turn each epoch's settled work into a weight row, have it checked by an independent audit and set the weights on chain. No GPU is required."
+        "description": "At the end of each epoch, turn the settled work into weights, pass them through an independent audit and then set them on chain. No GPU is required."
       }
     ],
     "useCases": [

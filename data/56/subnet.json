@@ -24,7 +24,7 @@
     }
   ],
   "profile": {
-    "about": "Gradients runs weekly tournaments on Bittensor subnet 56 in which miners' training code fine-tunes and compresses language models on the same tasks and hardware. The top places are paid from miner emission and the winning code is published openly. An image tournament is currently paused.",
+    "about": "Gradients holds weekly tournaments on Bittensor subnet 56. Miners submit training code, and the validator uses it to fine-tune and compress language models, with every entry getting the same tasks and the same hardware. Miner emission goes to the best-placed entries, and the code that wins is released publicly. An image tournament is currently paused.",
     "roles": [
       {
         "name": "Miners",
@@ -47,7 +47,7 @@
     ],
     "sources": [
       "https://github.com/gradients-ai/G.O.D",
-      "https://raw.githubusercontent.com/gradients-ai/G.O.D/HEAD/docs/miner.md",
+      "https://github.com/gradients-ai/G.O.D/blob/HEAD/docs/miner.md",
       "https://www.sn56.io/"
     ],
     "updatedAt": "2026-12-29"

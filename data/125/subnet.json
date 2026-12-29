@@ -19,7 +19,7 @@
     }
   ],
   "profile": {
-    "about": "Refinery is a research subnet for improving how language models are trained. Miners submit training algorithm code, validators train and independently score the results under a fixed compute budget, and confirmed improvements are rewarded. Methods, code and results are published.",
+    "about": "Refinery is a research subnet for improving how language models are trained. Miners send in code for training algorithms; validators run the training under a set compute budget, score the checkpoints themselves and reward gains that hold up on a confirmation run. Methods, code and results are published.",
     "roles": [
       {
         "name": "Miners",
@@ -45,7 +45,7 @@
       }
     ],
     "sources": [
-      "https://raw.githubusercontent.com/Barbariandev/refinery/main/README.md",
+      "https://github.com/Barbariandev/refinery/blob/main/README.md",
       "https://refinery125.com"
     ],
     "updatedAt": "2026-12-29"

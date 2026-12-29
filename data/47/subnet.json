@@ -43,6 +43,68 @@
       "https://github.com/optia-ai/optia-subnet",
       "https://tryoptia.com/"
     ],
-    "updatedAt": "2026-12-29"
+    "updatedAt": "2026-12-29",
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Monitor",
+          "amount": 49,
+          "billingUnit": "month",
+          "features": [
+            "1 brand, 25 tracked buyer questions",
+            "Weekly checks across ChatGPT, Claude, Perplexity, Gemini and DeepSeek",
+            "Google rankings and AI Overviews",
+            "1 seat"
+          ]
+        },
+        {
+          "name": "Grow",
+          "amount": 99,
+          "billingUnit": "month",
+          "features": [
+            "Everything in Monitor",
+            "50 tracked buyer questions",
+            "Monthly drafted fixes: pages, rewrites, schema",
+            "2 seats"
+          ]
+        },
+        {
+          "name": "Scale",
+          "amount": 199,
+          "billingUnit": "month",
+          "features": [
+            "Everything in Grow",
+            "200 identified website visitors (leads) a month",
+            "2 seats"
+          ]
+        },
+        {
+          "name": "Agency",
+          "amount": null,
+          "features": [
+            "White-label for up to 10 brands",
+            "Client workspaces and monthly PDF reports",
+            "Custom pricing",
+            "10 seats"
+          ]
+        },
+        {
+          "name": "Done-for-you",
+          "amount": 999,
+          "billingUnit": "month",
+          "features": [
+            "Optia's team runs AI search visibility work for you",
+            "Monthly audit, answer pages and directory listings"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See plans",
+        "url": "https://tryoptia.com/#pricing"
+      },
+      "costExplanation": "A free AI visibility scan needs no card. Paid plans are billed monthly and can be cancelled at any time; Monitor, Grow and Scale can also be billed yearly at ten times the monthly price. Agency pricing is agreed on a call."
+    }
   }
 }

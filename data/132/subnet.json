@@ -28,7 +28,7 @@
     "roles": [
       {
         "name": "Miners",
-        "description": "Serve supported models on their GPUs and connect outbound to the Kitani gateway. Open-tier miners can read the prompts they process; private-tier miners must pass confidential-computing attestation. A miner that fails model checks stops receiving traffic."
+        "description": "Serve supported models on their GPUs and connect outbound to the Kitani gateway. Open-tier miners can read the prompts they process; a private tier based on confidential-computing attestation is still being brought up and has not yet been verified on real hardware. A miner that fails model checks stops receiving traffic."
       },
       {
         "name": "Validators",

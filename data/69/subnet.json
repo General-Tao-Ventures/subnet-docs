@@ -34,7 +34,7 @@
     "useCases": [
       {
         "title": "Earned media campaigns",
-        "description": "Clients commission coverage through briefs and pay only for verified placements that stay published."
+        "description": "Clients are to commission coverage through briefs and pay only for verified placements that stay published; the mainnet pilot is still planned."
       },
       {
         "title": "PR contributor work",
@@ -44,7 +44,7 @@
     "sources": [
       "https://www.heraldmedia.ai/",
       "https://www.heraldmedia.ai/docs",
-      "https://raw.githubusercontent.com/HeraldMedia/herald/main/README.md"
+      "https://github.com/HeraldMedia/herald/blob/main/README.md"
     ],
     "updatedAt": "2026-12-29"
   }

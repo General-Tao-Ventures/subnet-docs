@@ -23,7 +23,7 @@
     }
   ],
   "profile": {
-    "about": "RedTeam, from Innerworks, is a cybersecurity subnet run as competitive programming challenges. Researchers submit code that tackles a challenge, such as detecting automated agents or breaking detection systems, and the findings are used to improve real detection products.",
+    "about": "RedTeam is a cybersecurity subnet from Innerworks organised as competitive programming challenges. Researchers submit code for a challenge, for example detecting automated agents or getting past detection systems. The project says the results help improve detection systems and can be built into real products.",
     "roles": [
       {
         "name": "Miners",
@@ -37,7 +37,7 @@
     "useCases": [
       {
         "title": "Testing detection systems",
-        "description": "Working bypasses found by researchers are turned into countermeasures."
+        "description": "Challenge solutions can be used to test and improve detection systems."
       },
       {
         "title": "Bot and agent detection",

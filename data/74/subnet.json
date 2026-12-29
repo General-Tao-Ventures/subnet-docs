@@ -22,7 +22,7 @@
     "AI Agent"
   ],
   "profile": {
-    "about": "Gittensor is a subnet that rewards open source software contributions. Miners earn TAO for pull requests that are merged into a whitelisted set of repositories. Validators confirm account ownership and score each contribution.",
+    "about": "Gittensor is a subnet that rewards open source software contributions. Miners earn subnet emissions for pull requests that are merged into a whitelisted set of repositories. Validators confirm account ownership and score each contribution.",
     "roles": [
       {
         "name": "Miners",

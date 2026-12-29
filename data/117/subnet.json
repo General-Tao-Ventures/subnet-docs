@@ -19,7 +19,7 @@
     }
   ],
   "profile": {
-    "about": "EveryFrame is an AI video studio that offers several video and image models, such as Seedance, Veo and Kling, on one credit balance, with tools for editing existing footage. It is built on Bittensor subnet 117, where independent miners serve generation requests through third-party model providers.",
+    "about": "EveryFrame is an AI video studio that offers several video and image models, such as Seedance, Veo and Kling, on one credit balance, with tools for editing existing footage. It is linked to Bittensor subnet 117, where independent miners serve some generations through third-party model providers; the studio apps also still use their existing provider routes as the network takes on more rendering.",
     "roles": [
       {
         "name": "Miners",

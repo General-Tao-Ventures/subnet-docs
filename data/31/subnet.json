@@ -64,12 +64,13 @@
         "label": "See pricing",
         "url": "https://rec4ll.com/pricing"
       },
-      "costExplanation": "Nothing is charged on the free tier. Prepaid credits can be bought from the billing page in the console."
+      "costExplanation": "The free tier costs nothing. Prepaid credits, priced in US dollars, are bought from the console billing page and paid in TAO through the TMC Pay checkout."
     },
     "sources": [
       "https://rec4ll.com/",
       "https://rec4ll.com/pricing",
-      "https://github.com/rec4ll-main/recall-miner"
+      "https://github.com/rec4ll-main/recall-miner",
+      "https://rec4ll.com/terms"
     ],
     "updatedAt": "2026-12-29"
   }
