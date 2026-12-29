@@ -18,7 +18,7 @@
   ],
   "categories": [],
   "profile": {
-    "about": "Livedreams (SN136) runs an open competition for the best real-time AI companion video model. Miners build models that turn a voice into a live, full-body video call in vertical phone format, with lips that follow the voice. Validators test every submitted model with secret scripted calls and pay the best one. The winning model is meant to be hosted by LiveDreams for its users; the first competition window closes at the end of December 2026.",
+    "about": "Uncensored AI video & photos · Private",
     "roles": [
       {
         "name": "Miners",
@@ -35,8 +35,44 @@
         "description": "Live, voice-driven video calls with an AI companion, which LiveDreams plans to serve on top of the winning model."
       }
     ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Starter",
+          "amount": 9.99,
+          "billingUnit": "1,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 49.99,
+          "billingUnit": "6,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        },
+        {
+          "name": "Whale",
+          "amount": 99.99,
+          "billingUnit": "13,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Get credits",
+        "url": "https://www.livedreams.ai/"
+      },
+      "costExplanation": "Pay once for a credit pack by card, Apple Pay or Google Pay through Telegram, or with crypto. Credits never expire, and new accounts get 50 free credits."
+    },
     "sources": [
-      "https://github.com/livedreams-sn/livedreams"
+      "https://github.com/livedreams-sn/livedreams",
+      "https://www.livedreams.ai/"
     ],
     "updatedAt": "2026-12-29"
   }
