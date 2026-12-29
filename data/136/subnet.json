@@ -16,5 +16,28 @@
       "url": "https://livedreams.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Livedreams (SN136) runs an open competition for the best real-time AI companion video model. Miners build models that turn a voice into a live, full-body video call in vertical phone format, with lips that follow the voice. Validators test every submitted model with secret scripted calls and pay the best one, and LiveDreams hosts the winning model for its users.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build a real-time video model and a small adapter repo, pin it on Hugging Face and commit it on chain. The best model that passes every check earns most of the miner emissions, king-of-the-hill style."
+      },
+      {
+        "name": "Validators",
+        "description": "Every 72-hour window, fetch new commitments, run each model in a sandbox on a rented GPU node, play secret scripted calls in real time and measure picture quality, lip sync, latency, full-body framing and whether requests were performed, then set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Real-time AI companion video calls",
+        "description": "Live, voice-driven video calls with an AI companion, served by LiveDreams on top of the winning model."
+      }
+    ],
+    "sources": [
+      "https://github.com/livedreams-sn/livedreams"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }
