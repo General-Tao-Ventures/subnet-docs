@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "TensorArx",
+  "github": [],
+  "hw_requirements": "",
+  "image_url": "",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Decentralized AI model preservation and distribution subnet built on Bittensor. Its mission is to ensure the long-term availability, integrity and accessibility of open-weight AI models through a resilient, peer-to-peer storage network.",
+  "websites": [],
+  "categories": []
+}
