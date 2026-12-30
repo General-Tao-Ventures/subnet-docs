@@ -18,5 +18,39 @@
       "label": "website",
       "url": "https://komms.app"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Komms is a private messaging app for teams and communities, with passkey sign-in, end-to-end encrypted private channels and messages, and identities recorded on Kaspa. Subnet 27 rewards the independent operators who run the infrastructure behind it. The project is in early development: the app and miners run on Kaspa Testnet 10, and Komms reports that subnet 27 miner emissions are currently burned.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners run a Kaspa node and Komms indexing services and answer index queries. They are admitted on probation and promoted after passing checks. Index correctness is the scored capability today; storage and serving are not scored yet."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators, currently run by the Komms team, check admitted miners against their own Kaspa node with known-answer queries, verify signed responses and set weights on subnet 27."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Private team workspaces",
+        "description": "Komms Business gives a team chat, files and announcements in one workspace."
+      },
+      {
+        "title": "Community servers",
+        "description": "Komms Community provides public or invite-only servers with channels per topic for clubs, creators and projects."
+      }
+    ],
+    "pricing": {
+      "model": "not_offered",
+      "currency": "USD",
+      "costExplanation": "Komms lists planned yearly prices per workspace or server, but states that subscriptions are not yet on sale."
+    },
+    "sources": [
+      "https://komms.app",
+      "https://komms.app/subnet",
+      "https://github.com/Komms-protocol/komms-docs"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

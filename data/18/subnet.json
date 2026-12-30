@@ -20,5 +20,72 @@
       "label": "website",
       "url": "https://www.zeussubnet.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Zeus, built by Orpheus AI, is a decentralized weather forecasting network aimed mainly at energy markets. Miners compete to produce global forecasts of temperature, wind at 100 m and surface solar radiation, which validators score against the ERA5 reanalysis dataset. Forecasts are offered to customers through the Zeus API.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners run their own forecasting models on the full global grid. They commit a hash of each forecast on chain before revealing it, and earn weight according to how often they rank first once forecasts are scored."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators issue forecasting challenges, compare each revealed forecast with ERA5 data, track how miners rank over time and set weights from that record."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Forecasts for energy trading",
+        "description": "Power and gas trading desks use hourly forecasts up to 15 days ahead for weather variables that affect demand and renewable generation."
+      },
+      {
+        "title": "Weather data through an API",
+        "description": "Researchers, data scientists and production systems access real-time forecast endpoints, with historical data on paid plans."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Research",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "5 API calls per minute",
+            "Verified email required",
+            "Community support, no SLA"
+          ]
+        },
+        {
+          "name": "Standard",
+          "amount": 99,
+          "billingUnit": "month",
+          "features": [
+            "Unlimited API calls with custom rate limits",
+            "99% infrastructure uptime SLA",
+            "Email support and historical data access"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "features": [
+            "Custom price",
+            "99.9% infrastructure uptime SLA",
+            "Dedicated engineering support and commercial licensing"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://www.zeussubnet.com/pricing"
+      }
+    },
+    "sources": [
+      "https://github.com/Orpheus-AI/Zeus",
+      "https://www.zeussubnet.com/",
+      "https://www.zeussubnet.com/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

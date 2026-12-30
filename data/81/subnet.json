@@ -17,5 +17,38 @@
       "label": "website",
       "url": "https://www.reliqua.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Reliquary trains specialist AI models with reinforcement learning on GPUs spread around the world, built on Bittensor subnet 81. Users choose a task and receive a LoRA adapter on an open base model, and can also order batch generation and evaluations. The validator, graders and trainer are currently run by the Reliquary team.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run the current model checkpoint on an NVIDIA GPU, generate samples and set a price per million work units. Only work that passes verification is paid."
+      },
+      {
+        "name": "Validators",
+        "description": "Check samples against the published checkpoint, allowing for differences between GPUs; faked or substituted work earns nothing and does not reach training."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Train a specialist model",
+        "description": "Run hosted reinforcement learning on catalogue environments or your own tasks and graders."
+      },
+      {
+        "title": "Batch data generation",
+        "description": "Generate training data from a pinned open model through an OpenAI-compatible batch interface."
+      },
+      {
+        "title": "Model evaluation",
+        "description": "Score an adapter against its base model on the same questions, answer by answer."
+      }
+    ],
+    "sources": [
+      "https://www.reliqua.ai/",
+      "https://www.reliqua.ai/docs",
+      "https://github.com/reliquadotai/reliquary"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

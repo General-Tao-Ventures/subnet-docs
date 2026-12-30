@@ -18,5 +18,40 @@
       "url": "https://ormas.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Ormas is an outcomes API for coding work on Bittensor subnet 76, operated by Heron Cove LLC. A client describes a code change and the checks that prove it works, miners offer a price for the whole task, and the client pays only when the delivery is accepted. Availability currently depends on eligibility, with public and private repository tasks offered to US accounts.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Offer a firm price, or an estimate with a hard limit, for a whole task, then deliver a result that passes its checks. External miners must be admitted and qualified by Ormas, and are paid only for accepted work, not for tokens or hardware time."
+      },
+      {
+        "name": "Validators",
+        "description": "Re-run the client's checks on the delivered change, check its scope and sign acceptance or rejection. Verification is currently operated by Ormas; independent validator admission is not yet released."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Fixing a failing pull request or small bug",
+        "description": "Get a quote for a coding task in a GitHub repository and receive a branch and receipt if the delivery passes."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "Get a quote",
+        "url": "https://ormas.ai/"
+      },
+      "costExplanation": "Pay per accepted task: either a firm price or a settled price within a stated limit, and nothing if the delivery fails. Buying account credit carries a 5.5% fee."
+    },
+    "sources": [
+      "https://ormas.ai/",
+      "https://ormas.ai/docs/getting-started",
+      "https://github.com/heroncovelabs/ormas-subnet",
+      "https://api.ormas.ai/v1/public/pricing.json"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

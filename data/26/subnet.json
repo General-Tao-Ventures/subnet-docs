@@ -18,5 +18,30 @@
       "label": "website",
       "url": "https://usepocket.fun"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Pocket is a desktop app with personal AI agents that each work on their own isolated cloud computer. Subnet 26 funds the two things those agents need to run: their computers and their model inference. A next phase, not yet open, will have miners compete in two-week rounds to write the best harness, the program that decides how an agent works.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "In the current phase all miner emission is allocated to infrastructure (60%) and model API costs (40%). In the announced competition, miners will submit harness source code, which is built, run on the same tasks and budgets as other entries, and ranked by pass rate. That competition is not open yet."
+      },
+      {
+        "name": "Validators",
+        "description": "Set weights using the public validator. In the announced competition, submissions are checked for eligibility and run in a sandbox, with the operator evaluating each round and publishing the result."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Delegating tasks to personal AI agents",
+        "description": "Run agents from a desktop app that work on their own cloud computers, remember preferences and ask before sending anything."
+      }
+    ],
+    "sources": [
+      "https://github.com/pocketerlily/pocket-tao",
+      "https://github.com/pocketerlily/pocket-tao/blob/HEAD/docs/emission.md",
+      "https://usepocket.fun/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

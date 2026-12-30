@@ -21,5 +21,28 @@
   "categories": [
     "Compute",
     "Infrastructure"
-  ]
+  ],
+  "profile": {
+    "about": "ByteLeap is a distributed compute platform on Bittensor. Miners pool hardware from worker machines and offer it for compute rentals, and validators coordinate the network and check performance. Scoring is based on revenue from active rentals, adjusted by how consistently a miner is online.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners aggregate up to 100 workers, which run hardware monitoring and compute tasks. They earn score from workers with active rentals, adjusted by their online presence; idle workers earn nothing from the rental component."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators coordinate the network, issue computational challenges and validate scores."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Rent distributed compute",
+        "description": "Compute leases, including virtual machine tasks, run on workers supplied by miners."
+      }
+    ],
+    "sources": [
+      "https://github.com/byteleapai/byteleap-Miner"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

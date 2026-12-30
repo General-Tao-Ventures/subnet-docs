@@ -20,5 +20,44 @@
   ],
   "categories": [
     "Computer Vision"
-  ]
+  ],
+  "profile": {
+    "about": "Attelier is a generative video platform on Bittensor subnet 126. Users generate video, images, voice and music with third-party and open models through its Create app or an API, with the price shown before each run. The subnet routes requests to miners by comparing their signed offers.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Currently run a worker inside a secure enclave that proxies approved provider APIs with their own accounts, publishing price offers. The gateway picks offers by quality and price. A separate GPU video-model lane is paused."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify the subnet's signed weight allocation and set weights; light validators need no GPU or provider keys."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Creating video and images",
+        "description": "Generate media in the Create app, compare takes and keep the best one."
+      },
+      {
+        "title": "Adding video generation to an app",
+        "description": "Request a quote for a model, submit the job through the API and download the result."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "API quickstart",
+        "url": "https://docs.attelier.ai/inference/"
+      },
+      "costExplanation": "API requests are paid from a prepaid USD balance. Each request is quoted for the chosen model and settings before it runs."
+    },
+    "sources": [
+      "https://attelier.ai/",
+      "https://github.com/attelierai/attelier_subnet",
+      "https://github.com/attelierai/attelier_subnet/blob/HEAD/docs/miner.md",
+      "https://docs.attelier.ai/inference.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -20,5 +20,75 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "Ditto Subnet supports Ditto, an AI agent app with shared memory that works across tools such as Claude, ChatGPT and Cursor. Miners compete to build better agent memory systems, which are scored on the DittoBench benchmark. Ditto states that winning work from miners is used in the app.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit a containerized memory harness that follows a public HTTP contract. Submissions are built and screened, then scored on tool calling and memory recall, with emission going to the leading eligible miner."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run each screened submission in an isolated sandbox, score it on DittoBench and set weights on chain. Building and screening are handled by platform-operated screeners."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Shared memory across AI tools",
+        "description": "Users connect several AI apps and coding agents so they start with the same saved context."
+      },
+      {
+        "title": "Personal agent and workflows",
+        "description": "The Ditto app provides chats, scheduled workflows and cloud computers for recurring work."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "1 USD of starting usage",
+            "1 GB included storage",
+            "Unlimited saved and active workflows"
+          ]
+        },
+        {
+          "name": "Plus",
+          "amount": 19,
+          "billingUnit": "month",
+          "features": [
+            "Monthly usage included",
+            "50 GB included storage",
+            "Parallel code reviews"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 97,
+          "billingUnit": "month",
+          "features": [
+            "6 times the monthly usage of Plus",
+            "1,000 GB storage and 4 licensed seats",
+            "Manual model choice and custom domains"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://heyditto.ai/pricing"
+      }
+    },
+    "sources": [
+      "https://github.com/ditto-assistant/ditto-subnet",
+      "https://heyditto.ai/",
+      "https://heyditto.ai/bittensor",
+      "https://heyditto.ai/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -18,5 +18,33 @@
       "label": "website",
       "url": "https://attune.robotensor.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Attune, built by Robotensor, is a subnet for robot foundation models with two parts. In Vector, miners submit robot policy weights that validators compare in simulation: the policy sees one demonstration of a task and must repeat it in a different scene. In Horizon, contributors collect robot training data with their smartphones. Vector receives 30% of miner emission and Horizon 70%.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Vector miners submit model weights, which duel the current champion on many simulated tasks; the four most recent champions are paid. Horizon miners control simulated robots or record everyday work with a phone, and are scored weekly on accepted work."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators queue on-chain submissions, run the simulation duels, apply Horizon scores and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Robot policy competition",
+        "description": "Model developers test whether a policy can learn a new task from a single demonstration, and champion weights are published."
+      },
+      {
+        "title": "Robot data collection",
+        "description": "Contributors worldwide provide simulated robot demonstrations and real-world recordings for robot learning."
+      }
+    ],
+    "sources": [
+      "https://github.com/robotensor/attune-subnet",
+      "https://attune.robotensor.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

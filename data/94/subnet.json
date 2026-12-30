@@ -20,5 +20,68 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Cathedral provides confidential cloud sandboxes for AI agents and developers: isolated Linux desktops and terminals with AMD SEV-SNP encrypted memory and receipts that can be verified offline. They are used through a CLI, MCP or an E2B-compatible SDK. The subnet rewards verified sealed compute and successful attempts to break out of the sandbox.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners take part in two ways. Owner-approved operators supply AMD SEV-SNP or Intel TDX machines that pass verification. Any registered miner can also try to escape a sealed sandbox and earn for a verified break. Unallocated weight is burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators check hardware attestation evidence and a test task for each machine, verify escape claims, reject duplicates and write the weights on chain with their own hotkey."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Sandboxes for agents and code",
+        "description": "Run and test code in isolated terminals or desktops with preview URLs."
+      },
+      {
+        "title": "RL rollouts and evaluations",
+        "description": "Run many isolated, network-denied rollouts in parallel."
+      },
+      {
+        "title": "Browser QA and CI runners",
+        "description": "Test sites in parallel browsers, or run private builds and untrusted pull requests on short-lived runners."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Base sandbox",
+          "amount": 0.01,
+          "billingUnit": "hour",
+          "features": [
+            "2 vCPU and 4 GiB, billed by the second",
+            "50 GB disk included"
+          ]
+        },
+        {
+          "name": "QA desktop",
+          "amount": 0.02,
+          "billingUnit": "hour",
+          "features": [
+            "4 vCPU and 8 GiB"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Visit Cathedral",
+        "url": "https://cathedral.computer/"
+      },
+      "costExplanation": "Billed by the second. Top-ups start at $5. Paused sandboxes bill at the full rate; deleting a sandbox stops billing."
+    },
+    "sources": [
+      "https://cathedral.computer/",
+      "https://github.com/cathedralai/cathedral-validator",
+      "https://github.com/cathedralai/cathedral-miner",
+      "https://github.com/cathedralai/cathedral-escape",
+      "https://github.com/cathedralai/cathedral-validator/blob/HEAD/docs/GATED_COMPUTE.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

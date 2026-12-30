@@ -20,5 +20,76 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Zils builds small, specialized models for recurring decisions that applications often send to large language models, such as whether to allow a tool call, whether a claim is supported or what to save to memory. Teams building AI agents call them through hosted APIs and SDKs. On subnet 127, miners train and improve the models and validators verify and score them.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners upload fine-tuned models to soup pools, where validators average the best ones, or claim customer training jobs on NVIDIA hardware and earn from paid use of the adapters they deliver."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators check model hashes, allowed tensors, calibration, held-out quality and registered identities, score submissions and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Gating agent actions",
+        "description": "Decide whether a tool call should run, or whether to act or ask, with calibrated probabilities."
+      },
+      {
+        "title": "Claim and memory checks",
+        "description": "Verify claims against evidence and decide what should be written to memory."
+      },
+      {
+        "title": "Private adapters from your logs",
+        "description": "Train a custom adapter for classification, routing or yes/no calls found in your codebase."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Pay-As-You-Go",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "Starts with a $5 prepaid top-up",
+            "First private training run included"
+          ]
+        },
+        {
+          "name": "Production",
+          "amount": 299,
+          "billingUnit": "month",
+          "features": [
+            "Includes $150 monthly credit",
+            "Learning Gateway access"
+          ]
+        },
+        {
+          "name": "Dedicated / VPC",
+          "amount": 2500,
+          "billingUnit": "month",
+          "features": [
+            "Starting price",
+            "Dedicated GPUs and private VPC deployment"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://zils.ai/pricing"
+      },
+      "costExplanation": "Decision inference costs $0.04 per 1M input tokens with free output. Private training is $0.20 per 1M training tokens, $2 minimum."
+    },
+    "sources": [
+      "https://zils.ai",
+      "https://zils.ai/pricing",
+      "https://github.com/ooo-hq/zils"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

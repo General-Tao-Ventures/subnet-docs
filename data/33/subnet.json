@@ -15,5 +15,77 @@
   "categories": [
     "Data Pipeline"
   ],
-  "websites": []
+  "websites": [],
+  "profile": {
+    "about": "ReadyAI turns unstructured material such as conversations, podcasts, web pages and documents into structured data that AI applications can query. Miners tag and extract information from pieces of source content, and validators compare the results with their own reference output. ReadyAI offers the resulting data to developers, machine learning teams and companies through datasets, an MCP server and custom enrichment pipelines.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Process the content windows or requests sent by validators and return tags, named entities or generated skill documents. They are scored on how closely the output matches the validator's ground truth, or, for skill tasks, on coverage of required sections."
+      },
+      {
+        "name": "Validators",
+        "description": "Prepare source data, establish the ground truth, split work into tasks for miners, score the responses and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Web data for AI agents",
+        "description": "Look up structured summaries of websites through an MCP server or download them."
+      },
+      {
+        "title": "Training datasets",
+        "description": "Use processed podcast transcript datasets for model training."
+      },
+      {
+        "title": "Custom data enrichment",
+        "description": "Organisations can have their own data tagged and structured through private pipelines."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Explorer",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "100 MCP queries per day",
+            "Open HuggingFace datasets",
+            "Community support"
+          ]
+        },
+        {
+          "name": "Builder",
+          "amount": 0.001,
+          "billingUnit": "query",
+          "features": [
+            "Unlimited MCP queries",
+            "All domains and datasets",
+            "No contracts or minimums"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "features": [
+            "Custom pricing",
+            "Private MCP instances and custom pipelines",
+            "SLAs and dedicated support"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View pricing",
+        "url": "https://readyai.ai/pricing"
+      },
+      "costExplanation": "Free tier for light use, then per query. Enterprise pricing is arranged with sales. Payment by SN33 token or USDC is listed as coming soon."
+    },
+    "sources": [
+      "https://github.com/afterpartyai/bittensor-conversation-genome-project",
+      "https://readyai.ai/",
+      "https://readyai.ai/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

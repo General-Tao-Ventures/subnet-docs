@@ -18,5 +18,33 @@
       "url": "https://unidroid.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Unidroid runs open challenges for robot AI models, such as vision-language-action and world models, on Bittensor subnet 131. Submissions are scored in GPU simulation against benchmarks. Unidroid also makes real and synthetic robot training datasets and takes requests for custom data.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Train or fine-tune a robot model and submit it to a challenge; the best entries on the leaderboard earn rewards. A separate dataset share of emission pays for collected and verified data."
+      },
+      {
+        "name": "Validators",
+        "description": "Verify each submission, run it against a simulator benchmark in an isolated sandbox, post a signed result and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Robot training datasets",
+        "description": "Buy datasets after viewing free sample episodes, or request data made for a specific robot and task."
+      },
+      {
+        "title": "Post-training robot models",
+        "description": "Fine-tune models for particular robots and environments and compare them on shared benchmarks."
+      }
+    ],
+    "sources": [
+      "https://unidroid.ai/",
+      "https://github.com/Unidroid-AI/unidroid-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -20,5 +20,34 @@
       "label": "website",
       "url": "https://www.pareton.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Pareton runs inference optimization campaigns that look for faster and cheaper ways to serve a model on a defined workload. A campaign freezes the model, hardware, serving settings and scoring rules, and contributors propose code patches against a pinned vLLM or SGLang baseline. A patch replaces the current leader only if it performs better on the same prompts, and it then becomes the new baseline. It is aimed at teams that pay for their own GPU inference. The subnet is still being built: the site lists it as coming soon, and on-chain scoring is still at the design stage.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Write git patches against the campaign's pinned baseline engine, upload them and commit the patch hash and location on chain. Under the planned design, the seated leader earns the subnet emission while it holds the top position and the rest is burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Run Pareton's watcher and worker, which pick up new patch commitments, check them for integrity and allowed changes, build them in a reproducible container, and benchmark the leader against up to five challengers on the same sampled prompts on one GPU pod. Setting scores on chain is still in design."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Lower GPU cost for a production workload",
+        "description": "A team describes its model, GPUs and latency limit, and candidate changes are kept only if they reduce GPU time without breaking that limit."
+      },
+      {
+        "title": "Reviewable serving improvements",
+        "description": "Gains arrive as code and configuration diffs that the team can inspect before using them."
+      }
+    ],
+    "sources": [
+      "https://www.pareton.ai/",
+      "https://www.pareton.ai/docs",
+      "https://github.com/Pareton-ai/pareton"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

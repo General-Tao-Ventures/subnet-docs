@@ -18,5 +18,29 @@
       "url": "https://prexonai.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Prexon AI is a subnet that speeds up language model inference with speculative decoding. A small draft head proposes several upcoming tokens and the large target model verifies them together in a single pass; under greedy decoding the result is identical to what the target would produce alone, only quicker. Miners train these draft heads, and winning heads are published.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners train a DFlash2 draft head for the current target model, package it and submit it, one upload per hotkey. A head wins if it is more than 1% faster than the current winner with 95% confidence and no more than 2% slower on any prompt family."
+      },
+      {
+        "name": "Validators",
+        "description": "The subnet owner's validator measures heads on rented GPUs using 2,000 prompts. Other validators download those evaluations, re-score them with the same code and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Faster LLM serving",
+        "description": "Use published draft heads with the matching target model to produce more tokens per second on the same GPUs."
+      }
+    ],
+    "sources": [
+      "https://prexonai.com",
+      "https://github.com/prexon-ai/prexon-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

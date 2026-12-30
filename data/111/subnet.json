@@ -16,5 +16,29 @@
   "categories": [
     "Data Pipeline",
     "Social"
-  ]
+  ],
+  "profile": {
+    "about": "Claims is a competition on Bittensor subnet 111 that rewards pipelines for pulling scientific claims, and the evidence behind them, out of research papers. Miners submit a Python package; every selected package is run on the same released set of sample papers and its structured output is scored. Scores and signed results are published.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build a Python package that reads a paper and outputs claims with evidence, upload it privately and commit it on chain before the weekly deadline. It runs with a limited model budget."
+      },
+      {
+        "name": "Validators",
+        "description": "A validator process reads the newest signed competition result published by the competition controller, checks its signature and reward shares, maps the winning hotkeys to UIDs and sets the weights on chain. Running packages and scoring them is done by the controller, not by validators."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Claim and evidence extraction",
+        "description": "Turn research papers into structured claims linked to the evidence that supports them."
+      }
+    ],
+    "sources": [
+      "https://github.com/DeSciClaims/Claims",
+      "https://github.com/DeSciClaims/Claims/blob/HEAD/competition/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

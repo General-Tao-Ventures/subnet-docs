@@ -22,5 +22,30 @@
       "label": "website",
       "url": "https://mantis123.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "MANTIS is a subnet that collects market predictions from many miners and measures how much useful information each one adds. Miners submit signals that stay encrypted for a set period, and validators later compare them with real price data across several challenges, including direction, volatility, cross-asset ranking and trade setups. The project also runs a marketplace where access to signals is auctioned.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build their own forecasting models and submit predictions for the defined challenges. They are rewarded for predictive information that adds to the combined result; copies of other signals share one reward."
+      },
+      {
+        "name": "Validators",
+        "description": "Sample miner submissions, decrypt them after the time lock expires, score each miner's contribution against realised market data and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Aggregated market signals",
+        "description": "Combine independent forecasts on crypto and other markets into signals that can be accessed through the project's marketplace."
+      }
+    ],
+    "sources": [
+      "https://github.com/Barbariandev/MANTIS",
+      "https://mantis123.com/marketplace/",
+      "https://mantis123.com/flow/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

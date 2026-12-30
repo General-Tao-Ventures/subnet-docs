@@ -21,5 +21,34 @@
       "label": "website",
       "url": "https://stats.bitcast.network/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Bitcast matches YouTube and X creators with technology companies that want sponsored content. Brands set campaign briefs, creators publish videos or posts that meet them, and validators check the content and measure its engagement to calculate rewards. The subnet runs two mechanisms, one for X and one for YouTube, with most emissions going to the X side.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Connect creators to the subnet. On YouTube, miners provide access to channel analytics for the channels they operate; on X, miner platforms coordinate creators and submit verifiable claims about their posts. Rewards follow the measured value of content that meets a brief."
+      },
+      {
+        "name": "Validators",
+        "description": "Fetch active briefs, verify that submitted videos and posts satisfy their requirements, score engagement, calculate rewards and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Creator sponsorship campaigns",
+        "description": "Technology brands brief creators and receive the verified attention each video or post earned."
+      },
+      {
+        "title": "Income for creators",
+        "description": "Creators see a brand's brief up front and are paid based on measured watch time or engagement."
+      }
+    ],
+    "sources": [
+      "https://bitcast.network/",
+      "https://github.com/bitcast-network/bitcast",
+      "https://github.com/bitcast-network/bitcast-x"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

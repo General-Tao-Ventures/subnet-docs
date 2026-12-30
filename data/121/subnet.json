@@ -21,5 +21,63 @@
       "label": "website",
       "url": "https://www.sundaebar.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "SN121 is the development network of sundae_bar, a platform where businesses use AI agents and skills. sundae_bar turns business needs into public challenges, miners submit AI skills, and the skills are benchmarked automatically. The best ones can be integrated into the sundae_bar platform. SN121 is operated by Sundae Bar AI PLC.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Submit a skill bundle, a SKILL.md file with optional reference files, to an open challenge. It is tested on multiple scenarios by several graders, and rewards go to the miner holding first place."
+      },
+      {
+        "name": "Validators",
+        "description": "Run submissions through the published evaluation suite and set weights from the leaderboard. sundae_bar runs the scoring validator, and some validators child-key to it."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Ready-made business agents",
+        "description": "Run agents for work such as competitive research, regulatory watch, vendor due diligence and meeting preparation."
+      },
+      {
+        "title": "Custom agents",
+        "description": "The Scout assistant builds an agent for a described task from marketplace skills."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "GBP",
+      "plans": [
+        {
+          "name": "Standard",
+          "amount": 25,
+          "billingUnit": "month",
+          "features": [
+            "2,500 credits a month",
+            "Every catalogue agent and custom agents"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 50,
+          "billingUnit": "month",
+          "features": [
+            "6,000 credits a month",
+            "Everything in Standard"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See pricing",
+        "url": "https://www.sundaebar.ai/pricing"
+      },
+      "costExplanation": "New accounts get 2,000 free credits with no card. Agent runs consume credits and top-ups are available. Prices exclude VAT."
+    },
+    "sources": [
+      "https://www.sundaebar.ai/",
+      "https://www.sundaebar.ai/pricing",
+      "https://github.com/sundae-bar/bittensor-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

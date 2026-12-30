@@ -21,5 +21,75 @@
       "label": "website",
       "url": "https://synthdata.co"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Synth is a subnet for probabilistic price forecasting. Miners submit many simulated price paths for crypto, commodity and equity assets over one hour and 24 hours, and validators score them against real price movements. The Synth API sells access to forecasts built from the leading miners, for use by traders, developers and institutions.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Return ensembles of simulated price paths for the requested assets and time horizons. They are ranked with the Continuous Ranked Probability Score (CRPS), where lower is better, over a rolling window."
+      },
+      {
+        "name": "Validators",
+        "description": "Send forecast requests, score each miner's paths against actual prices, maintain leaderboards and allocate weights across the one hour crypto, 24 hour crypto, and 24 hour commodity and equity competitions."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Price distribution forecasts",
+        "description": "Get the range and likelihood of future prices rather than a single point estimate."
+      },
+      {
+        "title": "Options and risk management",
+        "description": "Use the forecasts for volatility estimates, options pricing and position risk."
+      },
+      {
+        "title": "Prediction market comparison",
+        "description": "Compare Synth probabilities with prices on markets such as Polymarket."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Standard",
+          "amount": 49,
+          "billingUnit": "month",
+          "features": [
+            "100 one-time API credits",
+            "No extra credit purchases"
+          ]
+        },
+        {
+          "name": "Professional",
+          "amount": 199,
+          "billingUnit": "month",
+          "features": [
+            "20,000 credits per month",
+            "Extra credits can be bought"
+          ]
+        },
+        {
+          "name": "Professional unlimited",
+          "amount": 499,
+          "billingUnit": "month",
+          "features": [
+            "Unlimited credits"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Choose a plan",
+        "url": "https://dashboard.synthdata.co/choose-plan/"
+      },
+      "costExplanation": "Monthly API subscription with credits; each REST call or WebSocket message costs one credit. Enterprise plans are custom."
+    },
+    "sources": [
+      "https://docs.synthdata.co/introduction.md",
+      "https://docs.synthdata.co/getting-started/credits-and-pricing.md",
+      "https://github.com/mode-network/synth-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

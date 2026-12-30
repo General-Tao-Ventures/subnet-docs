@@ -23,5 +23,28 @@
       "label": "website",
       "url": "https://www.wearescore.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Score runs TurboVision, a computer vision network that turns live video and images into structured data. Miners contribute models for defined vision tasks, called Elements, and validators score them on live data. Early deployments focus on professional sports.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit models for the vision tasks (Elements) currently listed by the subnet. Their outputs on challenge footage are scored against real or generated ground truth."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators score the submitted models on live data, select a winner for each Element over an evaluation window, and submit the resulting weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Sports video analysis",
+        "description": "Turn match footage into structured data about what happens on screen."
+      }
+    ],
+    "sources": [
+      "https://github.com/score-technologies/turbovision"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

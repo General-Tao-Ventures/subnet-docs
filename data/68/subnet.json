@@ -20,5 +20,36 @@
   ],
   "categories": [
     "DeSci"
-  ]
+  ],
+  "profile": {
+    "about": "NOVA, run by Metanova Labs, is a drug discovery subnet built around continuous computational screening competitions. Miners search very large chemical spaces for small molecules and design nanobodies against chosen protein targets, and machine learning models score the candidates. Metanova Labs uses the platform for its own therapeutics research.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit timelock-encrypted small molecules or nanobody sequences for the current protein targets. Submissions must pass chemical and biological validity checks and are scored on predicted binding and related metrics; winners are rewarded."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators decrypt submissions, check validity, score candidates with models such as Boltz-2 and BoltzGen, determine winners and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Small molecule screening",
+        "description": "Search billion-scale molecule libraries for compounds predicted to bind a target protein."
+      },
+      {
+        "title": "Nanobody design",
+        "description": "Design nanobody-like sequences judged on predicted folding confidence, interaction strength and toxicity or instability risk."
+      }
+    ],
+    "sources": [
+      "https://github.com/metanova-labs/nova",
+      "https://github.com/metanova-labs/nova/blob/main/docs/MINER.md",
+      "https://github.com/metanova-labs/nova/blob/main/docs/VALIDATOR.md",
+      "https://www.metanova-labs.ai/nova",
+      "https://www.metanova-labs.ai/about"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

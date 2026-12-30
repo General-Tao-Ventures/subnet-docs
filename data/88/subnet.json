@@ -20,5 +20,33 @@
   ],
   "categories": [
     "Financial Trading"
-  ]
+  ],
+  "profile": {
+    "about": "Investing is a subnet for decentralized asset management, run through Investing88. Human and AI participants submit or trade portfolio strategies covering Tao and subnet alpha staking, US stocks and other markets, and are ranked on their performance. Its 88 Quant Fund, launched in December 2025, is a Tao and alpha fund powered by the subnet.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit allocation strategies or link live or demo MetaTrader accounts. Scoring considers factors such as return, volatility and drawdown, strategies that closely copy others score lower, and miners must hold a required amount of alpha."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators calculate miner scores daily for each asset class and set the on-chain weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Portfolio strategy competition",
+        "description": "Traders and quant developers publish strategies and compare risk and performance on a public dashboard."
+      },
+      {
+        "title": "Simulate strategies",
+        "description": "A simulation tool lets miners backtest staking and portfolio strategies before submitting them."
+      }
+    ],
+    "sources": [
+      "https://github.com/mobiusfund/investing",
+      "https://investing88.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

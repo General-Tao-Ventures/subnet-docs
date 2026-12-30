@@ -20,5 +20,42 @@
       "label": "website",
       "url": "https://lium.io"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Lium is a GPU rental marketplace on Bittensor subnet 51. Providers offer NVIDIA GPUs, which individuals, teams and AI agents can rent through the website, a command line tool, a Python SDK or the API. The subnet validator tests nodes on a regular schedule, and a node is listed only after it passes.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners, called providers, run GPU nodes and set a price per GPU-hour. They receive a share of rental payments plus subnet emission, including idle pay for eligible GPUs that are not rented."
+      },
+      {
+        "name": "Validators",
+        "description": "Check each node's hardware, GPU, network, ports and isolated container runtime every 15 minutes, and score providers."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Rent GPUs on demand",
+        "description": "Start a GPU pod and connect over SSH for AI training, inference or other compute work."
+      },
+      {
+        "title": "GPUs for AI agents",
+        "description": "Agents can rent a GPU from the command line or SDK within a set budget."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "Browse GPUs",
+        "url": "https://lium.io"
+      },
+      "costExplanation": "Marketplace pricing: providers set a price per GPU-hour and rentals are billed per second. A reserved option is also offered."
+    },
+    "sources": [
+      "https://lium.io/",
+      "https://github.com/Datura-ai/lium-io"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

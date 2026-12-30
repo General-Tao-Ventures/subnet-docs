@@ -21,5 +21,64 @@
       "label": "website",
       "url": "https://desearch.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Desearch builds a web index and search API for AI applications and agents. On subnet 22, miners collect and prepare pages from the public web and create embeddings for them, and validators check that work. The Desearch team integrates accepted work and operates the index, ranking and API.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Fetch assigned pages, extract and upload their text, and run an embedding model on their GPUs over accepted text."
+      },
+      {
+        "name": "Validators",
+        "description": "Re-fetch a sample of crawled pages and recompute a sample of embeddings to check miners' work, then set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Web search for AI agents",
+        "description": "Get ranked results with matching passages and an optional cited summary, through a REST API, SDKs or MCP."
+      },
+      {
+        "title": "Page content extraction",
+        "description": "Turn a known URL into clean text."
+      },
+      {
+        "title": "Social and people data",
+        "description": "Query public data from platforms such as X, TikTok and Instagram, or find people and companies from a plain description."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Search",
+          "amount": 0.3,
+          "billingUnit": "1,000 results"
+        },
+        {
+          "name": "Web Search",
+          "amount": 1.0,
+          "billingUnit": "1,000 searches"
+        },
+        {
+          "name": "Extract",
+          "amount": 0.5,
+          "billingUnit": "1,000 pages"
+        },
+        {
+          "name": "X Search",
+          "amount": 0.15,
+          "billingUnit": "1,000 posts"
+        }
+      ],
+      "costExplanation": "Pay per use. Summaries are included at no extra charge. Rates as stated on desearch.ai, dated 7 May 2026."
+    },
+    "sources": [
+      "https://desearch.ai/",
+      "https://github.com/Desearch-ai/subnet-22"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

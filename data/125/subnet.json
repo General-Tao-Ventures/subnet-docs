@@ -17,5 +17,37 @@
       "label": "website",
       "url": "https://refinery125.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Refinery is a research subnet for improving how language models are trained. Miners send in code for training algorithms; validators run the training under a set compute budget, score the checkpoints themselves and reward gains that hold up on a confirmation run. Methods, code and results are published.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Write an optimizer, or a data refiner that decides what the model learns from, then submit the source and fund evaluation credits. Only confirmed improvements over the current best earn; each of the two challenges has half of miner emission, and unearned shares are burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Run the training jobs on fixed hardware and budget, score checkpoints by validation loss or a benchmark suite, confirm each gain with a second run and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Better optimizers",
+        "description": "Find update rules that reach lower validation loss than the current baseline with the same resources."
+      },
+      {
+        "title": "Training data refinement",
+        "description": "Improve what is read, in what order and which tokens are trained on."
+      },
+      {
+        "title": "Open research results",
+        "description": "Researchers can inspect, reproduce and build on the published code and evidence."
+      }
+    ],
+    "sources": [
+      "https://github.com/Barbariandev/refinery/blob/main/README.md",
+      "https://refinery125.com"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

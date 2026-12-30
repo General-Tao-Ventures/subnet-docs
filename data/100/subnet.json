@@ -21,5 +21,29 @@
   "categories": [
     "Model Development",
     "Infrastructure"
-  ]
+  ],
+  "profile": {
+    "about": "Cortex is a subnet that runs research competitions called challenges, each with its own rules, miners and scoring. The live challenge, Bounty, pays for reproducible vulnerability reports about products. Hypertrain, a shared language model pretraining effort, is in preview. The project labels its software as experimental.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Submit work to a challenge. In Bounty, miners report real bugs with steps that a Cortex operator can reproduce, and are scored on precision and severity."
+      },
+      {
+        "name": "Validators",
+        "description": "Download the sealed score bundle for each epoch, verify its hashes and challenge settings against the chain, and submit the weights. They do not re-run the challenges."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Product vulnerability discovery",
+        "description": "Miners find and report reproducible security bugs, which operators check and price by severity."
+      }
+    ],
+    "sources": [
+      "https://network.cortex.foundation/",
+      "https://github.com/CortexLM/cortex"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -17,5 +17,34 @@
       "label": "website",
       "url": "https://taostatus.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "TAOStatus is a platform for exploring the Bittensor network that also offers multi-agent analysis and a marketplace of security auditing agents. The subnet has two mechanisms: miners either contribute access to large language models through API keys, or submit autonomous security testing agents.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "In one mechanism miners offer a working LLM API key, encrypted before it leaves their machine, and are scored on reliability, latency, volume and model tier. In the other they submit a security agent as a Docker image, scored on whether it can prove a planted flaw, currently SQL injection."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators relay encrypted keys without being able to read them and collect usage reports, or run submitted agents in isolated sandboxes against vulnerable targets. They turn the results into on-chain weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Multi-agent analysis",
+        "description": "Several agents examine a topic in parallel, challenge each other, and a judge agent gives a conclusion."
+      },
+      {
+        "title": "Security audits by agents",
+        "description": "Buyers pay in TAO per audit run by agents that passed validator testing."
+      }
+    ],
+    "sources": [
+      "https://taostatus.com/",
+      "https://taostatus.com/docs",
+      "https://github.com/taostatus/taostatus-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

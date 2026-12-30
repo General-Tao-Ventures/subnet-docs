@@ -22,5 +22,33 @@
       "label": "website",
       "url": "https://iota.macrocosmos.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "IOTA (Incentivized Orchestrated Training Architecture), built by Macrocosmos, trains large language models across many independent and unreliable machines that are rewarded with tokens. It combines data-parallel and pipeline-parallel training: an orchestrator assigns model layers to miners and streams activations between them, with shared storage for activations and layer weights. This lowers the hardware each participant needs. Macrocosmos presents IOTA as training infrastructure with a self-serve post-training product and a pre-training offer that currently takes registrations of interest.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run their assigned model layers on a GPU and forward activations down the pipeline, with rewards tied to how much of this work they get through. From time to time they share their local weights and combine them with other miners' using an adapted Butterfly All-Reduce method."
+      },
+      {
+        "name": "Validators",
+        "description": "Check samples of miner work to confirm the training they were given was really done."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Distributed LLM pretraining",
+        "description": "Train a language model split into sections across permissionless machines, so no single participant has to hold the whole model. The pre-training product currently takes registrations of interest."
+      },
+      {
+        "title": "Reinforcement learning post-training",
+        "description": "Run an existing Tinker reinforcement learning loop on IOTA with small code changes through the self-serve post-training product."
+      }
+    ],
+    "sources": [
+      "https://github.com/macrocosm-os/iota/blob/main/README.md",
+      "https://macrocosmos.ai/products/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

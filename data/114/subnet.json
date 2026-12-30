@@ -21,5 +21,89 @@
   "categories": [
     "Infrastructure",
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "bitts is a personal team of AI agents built by Dendrite on Bittensor, made up of equal agents that pass work between them, each with a role such as research, writing or planning. It uses SOMA, the subnet's context compression technology, which reduces the tokens sent on each model call. Miners compete to build better compression methods that keep agents able to finish their tasks.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit compression algorithms, models or hybrid approaches. Submissions are screened and then evaluated against an uncompressed baseline on agent tasks."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run agent tasks with each miner's compression enabled, compare task quality and weighted token use with the baseline, and report scores used for rankings and weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Personal AI agent team",
+        "description": "Delegate research, writing, planning and scheduled jobs to agents that work with tools such as Google Workspace, Slack, Notion and Telegram."
+      },
+      {
+        "title": "Lower token use for agents",
+        "description": "Compress conversation history, tool output and files to cut inference cost on long tasks."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "500 one-time credits",
+            "No card required"
+          ]
+        },
+        {
+          "name": "Lite",
+          "amount": 8,
+          "billingUnit": "month",
+          "features": [
+            "Base weekly usage"
+          ]
+        },
+        {
+          "name": "Starter",
+          "amount": 20,
+          "billingUnit": "month",
+          "features": [
+            "3x Lite usage"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 100,
+          "billingUnit": "month",
+          "features": [
+            "18x Lite usage",
+            "Always-on persistent sandbox"
+          ]
+        },
+        {
+          "name": "Ultra",
+          "amount": 200,
+          "billingUnit": "month",
+          "features": [
+            "40x Lite usage",
+            "Always-on persistent sandbox"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "View plans",
+        "url": "https://bitts.io/pricing"
+      },
+      "costExplanation": "Prices include VAT. 6 and 12 month terms are discounted, TAO payments cost 5% less, and top-ups range from $5 to $1,000."
+    },
+    "sources": [
+      "https://bitts.io/",
+      "https://bitts.io/llms.txt",
+      "https://bitts.io/pricing",
+      "https://github.com/DendriteHQ/SOMA"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

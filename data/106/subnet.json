@@ -20,5 +20,35 @@
       "label": "website",
       "url": "https://nodexo.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Nodexo is a network of verified GPU compute on Bittensor subnet 106. Independent operators connect GPUs, validators keep challenging the hardware with proofs, and renters access verified machines over SSH using a wallet, account credits or x402 payments. Capacity that is not rented can run managed training workloads.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run the Nodexo miner software on a host with a supported NVIDIA GPU, pass hardware proof challenges and offer the machine for rental through open API and SSH ports."
+      },
+      {
+        "name": "Validators",
+        "description": "Challenge listed machines, verify the proofs, track reliability, compute scores and set weights. No GPU is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Renting verified GPUs",
+        "description": "Choose a machine from the live inventory, pick an image and billing method, and connect by SSH."
+      },
+      {
+        "title": "Compute for software agents",
+        "description": "Agents can rent capacity through x402 payments without creating an account."
+      }
+    ],
+    "sources": [
+      "https://nodexo.ai/",
+      "https://nodexo.ai/whitepaper",
+      "https://github.com/nodexo-ai/nodexo",
+      "https://github.com/nodexo-ai/nodexo/blob/HEAD/docs/VALIDATOR_QUICKSTART.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

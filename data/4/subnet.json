@@ -22,5 +22,50 @@
       "label": "website",
       "url": "https://targon.com"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Targon is a GPU cloud from Manifold Labs for AI training, inference and running code. It offers GPU and CPU virtual machines, bare metal servers and sandboxes, managed through a CLI, Python SDK and API. Its confidential VMs use hardware protections such as Intel TDX, with encrypted memory and remote attestation, so users can verify the environment their workload runs in.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners supply GPU machines running TargonOS, an operating system that attests to the Targon network at each boot. They are paid per live card according to auction target prices and the amount of compute online; emissions not allocated to auctions are burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators run the Targon validator software alongside a database and a weights service, and set miner weights on chain for the subnet."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "GPU virtual machines and bare metal",
+        "description": "Rent GPU or CPU machines with SSH access for training and inference."
+      },
+      {
+        "title": "Confidential AI workloads",
+        "description": "Run sensitive work in confidential VMs with encrypted memory and attested boot."
+      },
+      {
+        "title": "Sandboxes for code and agents",
+        "description": "Start isolated, short-lived environments for running code and AI agents."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "View inventory",
+        "url": "https://targon.com/inventory"
+      },
+      "costExplanation": "On-demand GPUs and CPUs are priced per hour. Capacity reserved for a fixed term is arranged through the sales team."
+    },
+    "sources": [
+      "https://targon.com/",
+      "https://targon.com/inventory",
+      "https://docs.targon.com/",
+      "https://github.com/manifold-inc/targon",
+      "https://github.com/manifold-inc/targon/blob/HEAD/docs/miner/miner.md",
+      "https://github.com/manifold-inc/targon/blob/HEAD/docs/validator/validator.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

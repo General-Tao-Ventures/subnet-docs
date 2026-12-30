@@ -20,5 +20,33 @@
   ],
   "categories": [
     "Model Development"
-  ]
+  ],
+  "profile": {
+    "about": "Aurelius is a subnet focused on AI alignment and interpretability. Miners build tools that help explain how language models work, currently sparse autoencoders (SAEs), and submit them for evaluation. These instruments support Proba, an Aurelius product that predicts what a fine-tuning dataset will teach a model before training, for ML engineers, startups, researchers and their agents.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners train sparse autoencoder bundles, upload and stage them for evaluation, and serve them from their own machine. Each evaluation costs work tokens bought with subnet alpha. A winner holds the title until a challenger beats it under the comparison rules."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators pull staged candidates from miners for evaluation against the active competition benchmarks, such as Qwen2.5 Layer-19 SAEBench."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Check training data before fine-tuning",
+        "description": "With Proba, upload a dataset and see which model behaviors it is likely to shift, with high-risk findings flagged, then edit the data before training."
+      },
+      {
+        "title": "Agent-driven data review",
+        "description": "Agents can run the predict, edit and verify loop through an API and MCP skill."
+      }
+    ],
+    "sources": [
+      "https://aureliusaligned.ai",
+      "https://github.com/Aurelius-Protocol/Aurelius-Protocol"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

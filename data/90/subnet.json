@@ -18,5 +18,43 @@
       "url": "https://kubetee.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "KubeTEE is a confidential computing AI service. AI models run in Trusted Execution Environments, protected areas of hardware that the machine's owner cannot read into, and are reached through one gateway with OpenAI and Anthropic compatible APIs. On the subnet, miners supply GPU clusters for confidential Kubernetes workloads. Some listed models are served by outside providers and are marked as not running in a TEE.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Bring GPU server clusters in a data center, typically three servers with the same GPU type, to run confidential workloads. A cluster earns only when it is ready and not blocked."
+      },
+      {
+        "name": "Validators",
+        "description": "Read the chain and the state of each miner cluster every epoch, decide which miners are ready and set weights. They do not yet check hardware evidence from each server or the quality of the work."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Private model inference",
+        "description": "Call chat, embedding, image, video and decision models with prompts processed inside protected hardware."
+      },
+      {
+        "title": "Services for AI agents",
+        "description": "Agents can use tools such as web search and install published skills for the KubeTEE services."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "View prices",
+        "url": "https://kubetee.ai/"
+      },
+      "costExplanation": "Prepaid balance with no account or card. Text models are priced per million tokens, images per image and video per second; each model's rate is listed on the site."
+    },
+    "sources": [
+      "https://kubetee.ai/",
+      "https://kubetee.ai/docs/",
+      "https://github.com/KubeTEE-AI/kubetee-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -15,5 +15,30 @@
   ],
   "team": "",
   "summary": "Graphite focuses on graph problems, which involve optimizing algorithms to solve computational challenges, such as finding the shortest path, optimizing network flow, or determining optimal arrangements.",
-  "websites": []
+  "websites": [],
+  "profile": {
+    "about": "Graphite is a subnet for graph optimization, centred on the travelling salesman problem; the miner guide also lists multi-salesman variants. Validators generate problems and miners return routes using their own or the provided solvers, scored against the best answer in the group and a greedy benchmark. The repository has not been updated since October 2025, and its latest validator code gives all weight to a single uid held by the owner, so miner rewards are effectively burned.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Solve the graph problems they receive within a time limit, using the provided baseline solvers or their own. Scoring compares each solution with the best answer in the group and a greedy benchmark, but the latest published validator code sends all weight to the owner's burn uid, so miners currently earn no rewards."
+      },
+      {
+        "name": "Validators",
+        "description": "Generate problems, send them to miners, check that returned solutions are valid and score them. In the latest published code, all weight goes to the owner's burn uid rather than to miners."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Route optimisation",
+        "description": "Find short routes through many locations for one or several travellers, the class of problem behind logistics and delivery planning."
+      }
+    ],
+    "sources": [
+      "https://github.com/GraphiteAI/Graphite-Subnet",
+      "https://github.com/GraphiteAI/Graphite-Subnet/blob/main/docs/miner.md",
+      "https://github.com/GraphiteAI/Graphite-Subnet/commit/1db71216211b30ce60a3a3a845c69c276b39d648"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -16,5 +16,95 @@
       "url": "https://tryoptia.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Optia (SN47) is a Bittensor subnet that produces AI search visibility data. Miners collect what AI assistants and search engines show for real buyer questions, and validators score that data. Optia turns it into reports that show businesses how often ChatGPT, Claude, Perplexity and Google recommend them, and what to fix.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run jobs such as collecting AI assistant answers with their citations, search engine results, keyword, backlink, Maps and brand-signal data, and rewriting AI-written marketing drafts. Miners may use any data source."
+      },
+      {
+        "name": "Validators",
+        "description": "Score miner output by consensus between miners, their own spot checks and by fetching the evidence behind each answer, then set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "AI visibility reports",
+        "description": "Track how often AI assistants recommend a business, and why, through the AI Visibility Index."
+      },
+      {
+        "title": "Search and SEO data",
+        "description": "Live search results, AI Overviews, keyword, backlink and local listing data for a market or country."
+      }
+    ],
+    "sources": [
+      "https://github.com/optia-ai/optia-subnet",
+      "https://tryoptia.com/"
+    ],
+    "updatedAt": "2026-12-29",
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Monitor",
+          "amount": 49,
+          "billingUnit": "month",
+          "features": [
+            "1 brand, 25 tracked buyer questions",
+            "Weekly checks across ChatGPT, Claude, Perplexity, Gemini and DeepSeek",
+            "Google rankings and AI Overviews",
+            "1 seat"
+          ]
+        },
+        {
+          "name": "Grow",
+          "amount": 99,
+          "billingUnit": "month",
+          "features": [
+            "Everything in Monitor",
+            "50 tracked buyer questions",
+            "Monthly drafted fixes: pages, rewrites, schema",
+            "2 seats"
+          ]
+        },
+        {
+          "name": "Scale",
+          "amount": 199,
+          "billingUnit": "month",
+          "features": [
+            "Everything in Grow",
+            "200 identified website visitors (leads) a month",
+            "2 seats"
+          ]
+        },
+        {
+          "name": "Agency",
+          "amount": null,
+          "features": [
+            "White-label for up to 10 brands",
+            "Client workspaces and monthly PDF reports",
+            "Custom pricing",
+            "10 seats"
+          ]
+        },
+        {
+          "name": "Done-for-you",
+          "amount": 999,
+          "billingUnit": "month",
+          "features": [
+            "Optia's team runs AI search visibility work for you",
+            "Monthly audit, answer pages and directory listings"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See plans",
+        "url": "https://tryoptia.com/#pricing"
+      },
+      "costExplanation": "A free AI visibility scan needs no card. Monitor, Grow and Scale are billed monthly and can be cancelled at any time, or billed yearly at ten times the monthly price. Agency pricing is agreed on a call. Done-for-you is billed monthly and starts with a short call."
+    }
+  }
 }

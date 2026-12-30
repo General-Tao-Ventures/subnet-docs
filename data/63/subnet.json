@@ -22,5 +22,33 @@
     "Cybersecurity",
     "Quantum Computing",
     "Compute"
-  ]
+  ],
+  "profile": {
+    "about": "Enigma is a challenge platform that offers prize pools for breaking or stress-testing technologies such as cryptographic systems, AI safeguards and post-quantum protocols. Instead of paying miners continuously, the subnet directs miner emissions to an on-chain treasury wallet that funds the prizes. Solutions are verified by validators and published as open source. Announced challenges have covered RSA factoring, peaked quantum circuits and Bitcoin's elliptic curve problem.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Participants submit working source code for an open challenge, with a small TAO fee per submission. The first valid solution wins that prize pool; there is no ongoing weight-based reward."
+      },
+      {
+        "name": "Validators",
+        "description": "Run and verify submitted solutions on standard hardware and vote on proposals to pay winners from the treasury."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Security research bounties",
+        "description": "Researchers, engineers and students compete to solve defined cryptography and computing problems for a prize."
+      },
+      {
+        "title": "Testing cryptographic assumptions",
+        "description": "Open attempts show how far current classical methods get against targets such as RSA keys and peaked circuits."
+      }
+    ],
+    "sources": [
+      "https://github.com/qbittensor-labs/enigma",
+      "https://www.qbittensorlabs.com/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

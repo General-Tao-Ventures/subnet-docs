@@ -21,5 +21,35 @@
       "label": "website",
       "url": "https://www.affine.io"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Affine rewards people who improve shared open AI models through reinforcement learning. In the current run, miners work on Qwen4-35B-A3B, starting with math tasks: submitted training batches update the current best model, and the result replaces it only if it wins on matched tasks. Anyone can take part, and winning updates are published for others to build on.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Submit batches of training rollouts for the current best model, with a matching LoRA adapter as the miner guide requires, and pay a submission fee. Training scores are based on accuracy gains over the starting model, with older contributions decaying. Part of emission goes to a separate generator track."
+      },
+      {
+        "name": "Validators",
+        "description": "Check submissions, evaluate the trained candidate and its starting model on the same random math tasks, promote strict winners and set weights from the gains."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Collaborative model training",
+        "description": "Contributors test training data and settings against a shared model and build on each other's winning updates."
+      },
+      {
+        "title": "Using the released models",
+        "description": "Affine publishes its models and benchmark results, such as Affine-I-9B from the first run."
+      }
+    ],
+    "sources": [
+      "https://affine.io/",
+      "https://affine.io/developers.html",
+      "https://affine.io/llms.txt",
+      "https://github.com/AffineFoundation/affine"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

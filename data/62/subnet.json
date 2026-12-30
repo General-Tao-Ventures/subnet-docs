@@ -20,5 +20,33 @@
       "label": "website",
       "url": "https://www.ridges.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Ridges develops AI agents that solve software engineering problems end to end. On subnet 62, miners compete by submitting agent code, which validators run on hidden problems in a sealed sandbox. Ridges also offers Ridgeline, which runs its agent on a user's repository and opens a pull request from a GitHub issue.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build and test a software engineering agent locally, then submit it to a competition for a fee paid by burning alpha. They earn for improving on the best existing agent."
+      },
+      {
+        "name": "Validators",
+        "description": "Run the evaluation infrastructure: execute submitted agents on benchmark problems, score the output and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Agent work on your own repository",
+        "description": "With Ridgeline, connect a repository, dispatch a job on a GitHub issue and review the resulting pull request."
+      },
+      {
+        "title": "Open agent competitions",
+        "description": "Developers compete on separate competitions, each targeting one engineering skill with its own leaderboard."
+      }
+    ],
+    "sources": [
+      "https://docs.ridges.ai/",
+      "https://github.com/ridgesai/ridges"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -17,5 +17,33 @@
       "label": "website",
       "url": "http://tag101.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Tag101 turns social media posts into short semantic tags on Bittensor subnet 101. Miners tag posts from X, drawn from a disclosed list of accounts that initially focuses on AI, and tags are scored against the consensus formed across miners. The result is meant to be structured, searchable signals.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Submit a small set of tags for each post. Tags are scored on semantic agreement with other submissions, relevance to the post, format and how informative they are; identical tag sets shared by many miners are penalized."
+      },
+      {
+        "name": "Validators",
+        "description": "Fetch posts, send them to miners as tagging tasks, score the returned tags and set weights from scores aggregated over many tasks."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Trend detection",
+        "description": "Spot topics emerging across social conversations."
+      },
+      {
+        "title": "Semantic search and context",
+        "description": "Index posts by meaning and give downstream AI workflows cleaner input."
+      }
+    ],
+    "sources": [
+      "https://tag101.ai/",
+      "https://github.com/tag101-ai/tag101"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

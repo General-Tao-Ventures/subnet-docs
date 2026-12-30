@@ -18,5 +18,34 @@
       "url": "https://racksdock.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "RacksDock is a GPU rental marketplace on Bittensor subnet 86 built on independently operated servers with eight NVIDIA B300 GPUs each. A renter gets a whole server, one tenant at a time, over SSH. A verifier attests that each server is genuine, measures its specification from inside a real rental and keeps checking that it stays available and unchanged.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Connect eight-GPU B300 servers with the RacksDock host agent and register them on chain. A server must pass admission and qualification tests, and emission is based on capacity that is verified, available and rented."
+      },
+      {
+        "name": "Validators",
+        "description": "Score every server from signed verification records using one deterministic scorer and set weights on chain. No GPU is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Renting a dedicated B300 server",
+        "description": "Launch a whole eight-GPU server from the web console or REST API for training or inference work."
+      },
+      {
+        "title": "Providing B300 servers",
+        "description": "Operators of approved hardware can list servers for rent and earn subnet emission."
+      }
+    ],
+    "sources": [
+      "https://racksdock.com/",
+      "https://github.com/Racksdock/racksdock-subnet",
+      "https://github.com/Racksdock/racksdock-node"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -21,5 +21,71 @@
       "label": "website",
       "url": "https://datauniverse.macrocosmos.ai/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Data Universe, run by Macrocosmos, collects social media data from X, Reddit and YouTube. Miners scrape and store the data, and validators check it and reward miners for how much useful, recent data they hold and how reliable they are. Businesses, researchers and other subnets can request collection jobs or obtain datasets through the Data Universe product and API.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Scrape posts and other public content from the supported sources, store it, and upload it to S3-compatible storage. They are scored on the amount and value of their data, including freshness and demand for its topic, weighted by their credibility."
+      },
+      {
+        "name": "Validators",
+        "description": "Periodically fetch each miner's index of stored data, verify samples for correctness, track miner credibility and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Social listening and market research",
+        "description": "Collect posts by keyword, hashtag or label to follow public discussion about brands and topics."
+      },
+      {
+        "title": "Datasets for AI training",
+        "description": "Obtain historical or ongoing social datasets in CSV or Parquet format for model training and analysis."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Basic",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "Pay as you go with $1 free usage credit",
+            "$0.05 per 1K records in app, $0.15 via API"
+          ]
+        },
+        {
+          "name": "Astronaut",
+          "amount": 99,
+          "billingUnit": "month",
+          "features": [
+            "300K records monthly credit",
+            "$0.04 per 1K records in app, $0.12 via API"
+          ]
+        },
+        {
+          "name": "Cosmonaut",
+          "amount": 499,
+          "billingUnit": "month",
+          "features": [
+            "4M records monthly credit",
+            "$0.02 per 1K records in app, $0.08 via API"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Sign up",
+        "url": "https://datauniverse.macrocosmos.ai/"
+      },
+      "costExplanation": "Usage is priced per 1,000 records, with lower rates on monthly plans. Enterprise plans are available on request."
+    },
+    "sources": [
+      "https://github.com/macrocosm-os/data-universe",
+      "https://datauniverse.macrocosmos.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

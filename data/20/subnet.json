@@ -20,5 +20,29 @@
   ],
   "categories": [
     "Computer Vision"
-  ]
+  ],
+  "profile": {
+    "about": "Witness is a video understanding subnet that looks for the model that best describes what happens in a clip: what is seen, what is said, what text appears on screen and what is heard. Miners publish fixed model weights and validators test them on the same privately sampled random clips. Scoring is mainly on the quality of timestamped claims, with a small weight for speed. The best model holds the crown until a challenger clearly beats it.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Publish an allowlisted, weights-only model, commit it on chain and serve it to validators over pinned TLS. One hotkey is bound to one model. A registered leading model receives all miner weight."
+      },
+      {
+        "name": "Validators",
+        "description": "Evaluator validators download the models, run them on random clips from a video catalogue, score the answers against reference labels and publish the scores on chain. Follower validators on CPU reproduce the decision from those published scores."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Comparing video understanding models",
+        "description": "Challengers and the current leader answer the same clips under versioned public rules, with results shown on a dashboard."
+      }
+    ],
+    "sources": [
+      "https://witnessvision.io/",
+      "https://github.com/witnessvision/witness_subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -22,5 +22,49 @@
       "label": "website",
       "url": "https://chutes.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Chutes is a serverless platform for running AI models and compute. Developers call open language, image, audio and video models through an OpenAI-compatible API, or deploy their own models, containers and virtual machines. The GPU network runs on confidential computing hardware (TEE) that users can verify.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners provide GPU servers that run inside Intel TDX confidential VMs. They operate a control-plane cluster and worker nodes that host the applications, called chutes, deployed on the platform."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators, working together with the platform API, verify miner hardware and score the compute miners provide in order to set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Model inference through one API",
+        "description": "Call open models from apps, editors, agents and chat tools."
+      },
+      {
+        "title": "Private model hosting",
+        "description": "Deploy a custom model or container as a private API."
+      },
+      {
+        "title": "Confidential compute and agent sandboxes",
+        "description": "Run sensitive workloads or agent evaluations in attested confidential VMs."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "View pricing",
+        "url": "https://chutes.ai/pricing"
+      },
+      "costExplanation": "Add prepaid credits and pay the selected model's rate as you make requests."
+    },
+    "sources": [
+      "https://chutes.ai/",
+      "https://chutes.ai/pricing",
+      "https://github.com/chutesai/chutes",
+      "https://github.com/chutesai/chutes-miner",
+      "https://github.com/chutesai/chutes-api"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

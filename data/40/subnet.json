@@ -18,5 +18,34 @@
       "url": "https://ralphlabs.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Ralph is a model compression competition. Miners take one pinned open model, Qwen3-8B, and store it in fewer bits without changing its architecture, in several size tiers. Each tier's leading file is scored on how well it retains the original model's behavior, and it is published as a downloadable GGUF with a signed record of the decision. It is useful to people who run models on their own devices.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Compress the pinned model by any method, commit a hash of the exact files on chain before the exam is drawn, then reveal. The signed round records compute a candidate split in each tier, 80% to the leader and 20% to the best challenger that provably beat it. On-chain payment under this v2 scheme has not been switched on yet, so a crown does not guarantee rewards."
+      },
+      {
+        "name": "Validators",
+        "description": "A scoring validator runs the model evaluations on GPUs and publishes signed, chained round records. Auditor validators can verify those records, up to re-running the models; the matching v2 weights have not yet been written on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Run a compressed model locally",
+        "description": "Download a winning GGUF file from Hugging Face and run it on your own hardware."
+      },
+      {
+        "title": "Verify compression claims",
+        "description": "Published round records include the exam items, measurements, decision and signature so others can replay them."
+      }
+    ],
+    "sources": [
+      "https://www.ralphlabs.ai/",
+      "https://www.ralphlabs.ai/miners",
+      "https://github.com/RalphLabsAI/ralph"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

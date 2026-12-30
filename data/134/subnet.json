@@ -16,5 +16,44 @@
       "url": "https://chain-insights.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Chain Insights is a blockchain investigation service for AI agents and analysts, covering nine networks including Bittensor and Ethereum. It offers risk scoring, transaction screening, funds tracing and a graph linking wallets and trades, available in the browser or through MCP. Mining on mainnet is to be treasury mining only, run by the subnet owner; a model training competition is described for the test network.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Open mining on mainnet is not planned: mining is to be treasury mining only, with the subnet owner running the miners to cover infrastructure costs, so outside participants do not need to register a miner. On the test network, miners train adapters for a shared open model and compete for a champion seat."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Compliance and transaction screening",
+        "description": "Score addresses and screen payments for exchanges, payment providers and OTC desks."
+      },
+      {
+        "title": "Tracing stolen funds",
+        "description": "Follow funds toward exchange deposits during investigations."
+      },
+      {
+        "title": "Token and subnet research",
+        "description": "Check token launches and ownership, or monitor Bittensor subnet activity."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "View pricing",
+        "url": "https://chain-insights.ai/pricing"
+      },
+      "costExplanation": "A free daily allowance needs no wallet. Beyond it, 100 units cost 1 US cent, payable in USDC on Base or TAO or subnet token on Bittensor. A single query costs at most 5,000 units."
+    },
+    "sources": [
+      "https://chain-insights.ai/",
+      "https://chain-insights.ai/pricing",
+      "https://chain-insights.ai/subnet/",
+      "https://chain-insights.ai/subnet/how-it-works"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

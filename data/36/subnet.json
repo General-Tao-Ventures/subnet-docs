@@ -18,5 +18,44 @@
       "url": "https://weircompute.com"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Weir is a GPU rental marketplace on Bittensor subnet 36. Miners bring GPU machines, validators check that the cards are real and fast, and renters rent them by the hour or day through weircompute.com, with root SSH access.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run the Weir node agent on supported NVIDIA GPU machines, pass hardware checks and set an hourly price. Emission is split between GPUs that are rented and verified GPUs waiting for a renter, and miners also receive the rent paid, less Weir's fee, in USDT or USDC."
+      },
+      {
+        "name": "Validators",
+        "description": "Check that listed GPUs are genuine and perform as expected, and set weights from those checks."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Renting a GPU machine",
+        "description": "Book a full GPU virtual machine with root SSH for a set number of hours and get unused whole hours back when releasing early."
+      },
+      {
+        "title": "Listing spare GPU capacity",
+        "description": "GPU owners can list supported cards and earn from rentals and subnet emission."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "See pricing",
+        "url": "https://weircompute.com/pricing"
+      },
+      "costExplanation": "Prepaid by the hour or day from a balance. Live prices per GPU model are shown in the console. Unused whole hours are refunded on early release, less a cancellation fee of up to 5% where one applies. Kept disks are charged by the hour."
+    },
+    "sources": [
+      "https://weircompute.com/",
+      "https://weircompute.com/pricing",
+      "https://weircompute.com/docs",
+      "https://github.com/weircompute/weir-subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

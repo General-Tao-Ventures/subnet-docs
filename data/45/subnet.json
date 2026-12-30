@@ -21,5 +21,76 @@
   "categories": [
     "AI Agent",
     "Financial Trading"
-  ]
+  ],
+  "profile": {
+    "about": "Subnet 45 watches for real-world events in finance, technology, politics and sports and records each one in a structured format, together with a link to a source that confirms it. These records feed AlphaRidge, a market analysis platform that offers charting, screening, alerts and paper trading.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Watch sources of their choice and submit signed event claims with a proving URL. The first report from a trusted source wins. Points depend on event type, source trust and age; early finds later confirmed earn a multiple, and wrong claims are clawed back."
+      },
+      {
+        "name": "Validators",
+        "description": "Fetch the pages miners cite, judge the claims, confirm early finds against trusted sources, verify the points ledger and set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Source-backed event feed",
+        "description": "Structured records of rate decisions, earnings, mergers, security incidents, legislation, match results and similar events."
+      },
+      {
+        "title": "Market research and screening",
+        "description": "AlphaRidge users chart, screen and track news events across stocks, forex, crypto, futures and macro data."
+      },
+      {
+        "title": "Alerts and paper trading",
+        "description": "Users build rule-based alerts and automations and test ideas with simulated orders."
+      }
+    ],
+    "pricing": {
+      "model": "subscription",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "amount": 0,
+          "billingUnit": "month",
+          "features": [
+            "Charting and drawing tools"
+          ]
+        },
+        {
+          "name": "Plus",
+          "amount": 49,
+          "billingUnit": "month",
+          "features": [
+            "Screening by ratings and patterns",
+            "AI tools",
+            "Also available at $490 a year"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 149,
+          "billingUnit": "month",
+          "features": [
+            "For power users and desks",
+            "Also available at $1490 a year"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "See plans",
+        "url": "https://alpharidge.ai/pricing"
+      },
+      "costExplanation": "Paid plans are billed in advance, monthly or annually, in USD."
+    },
+    "sources": [
+      "https://github.com/Team-Rizzo/alpharidge-ai/blob/main/README.md",
+      "https://alpharidge.ai",
+      "https://alpharidge.ai/pricing"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

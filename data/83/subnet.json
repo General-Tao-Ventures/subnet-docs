@@ -21,5 +21,30 @@
   "categories": [
     "Model Development",
     "Compute"
-  ]
+  ],
+  "profile": {
+    "about": "CliqueAI is a subnet for the maximum clique problem, a hard graph theory task of finding the largest group of nodes that are all connected to each other. Validators distribute graph problems of varying difficulty, and miners return the largest cliques their algorithms can find within a time limit.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Solve the graph problems they are sampled for and return a clique. They are scored mainly on solution size compared with other miners, with extra credit for solutions that differ from others; invalid answers score nothing."
+      },
+      {
+        "name": "Validators",
+        "description": "Select problems from a database, sample miners, check and score their solutions, keep a moving average of each miner's performance and set weights on chain."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Solving maximum clique problems",
+        "description": "A source of solutions for a combinatorial optimisation problem used in network and graph analysis."
+      }
+    ],
+    "sources": [
+      "https://github.com/toptensor/CliqueAI",
+      "https://github.com/toptensor/CliqueAI/blob/main/docs/mechanism.md",
+      "https://cliqueai.toptensor.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

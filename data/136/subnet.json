@@ -16,5 +16,64 @@
       "url": "https://livedreams.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Uncensored AI video & photos · Private",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build a real-time video model and a small adapter repo, pin it on Hugging Face and commit it on chain. The best model that passes every gate is crowned king and receives the largest capped share of miner rewards; until a model wins, the miner share is burned."
+      },
+      {
+        "name": "Validators",
+        "description": "Every 72-hour window, fetch new commitments, run each model in a sandbox on a rented GPU node, play secret scripted calls in real time and measure picture quality, lip sync, latency, full-body framing and whether requests were performed, then set weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Real-time AI companion video calls",
+        "description": "Live, voice-driven video calls with an AI companion, which LiveDreams plans to serve on top of the winning model."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Starter",
+          "amount": 9.99,
+          "billingUnit": "1,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        },
+        {
+          "name": "Pro",
+          "amount": 49.99,
+          "billingUnit": "6,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        },
+        {
+          "name": "Whale",
+          "amount": 99.99,
+          "billingUnit": "13,000 credits",
+          "features": [
+            "One-time pack, no subscription"
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Get credits",
+        "url": "https://www.livedreams.ai/"
+      },
+      "costExplanation": "Pay once for a credit pack by card, Apple Pay or Google Pay through Telegram, or with crypto. Credits never expire, and new accounts get 50 free credits."
+    },
+    "sources": [
+      "https://github.com/livedreams-sn/livedreams",
+      "https://www.livedreams.ai/"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -22,5 +22,41 @@
       "label": "website",
       "url": "https://verathos.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Verathos is a Bittensor subnet (96) for decision models: open-weight models that read a situation, such as a support ticket or code change, and answer typed questions with a probability for every option. Miners serve catalog models on their GPUs, and an HTTPS API compatible with the System One API serves users from that capacity. Validators recompute a sample of answers to confirm the right model weights are in use.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Serve one catalog model per NVIDIA GPU behind a public encrypted endpoint. Their score is the request capacity they prove in throughput audits, with answers checked for correctness against a reference."
+      },
+      {
+        "name": "Validators",
+        "description": "Full validators recompute sampled requests and compare probability vectors to detect wrong weights; light validators set the weights published by the auditor without needing a GPU."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Classification and triage through an API",
+        "description": "Ask yes/no, multiple-choice or scale questions about text, JSON or images and receive probabilities with a signed receipt."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "API documentation",
+        "url": "https://verathos.ai/docs/index.md"
+      },
+      "costExplanation": "Billed from account credit per million input tokens, at a rate set per model; output tokens are free. Current rates are listed at https://api.verathos.ai/v1/models."
+    },
+    "sources": [
+      "https://verathos.ai/llms.txt",
+      "https://verathos.ai/docs/index.md",
+      "https://verathos.ai/docs/mining.md",
+      "https://github.com/verathos-ai/verathos-decide",
+      "https://api.verathos.ai/v1/models"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -21,5 +21,34 @@
       "label": "website",
       "url": "https://www.theredteam.io/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "RedTeam is a cybersecurity subnet from Innerworks organised as competitive programming challenges. Researchers submit code for a challenge, for example detecting automated agents or getting past detection systems. The project says the results help improve detection systems and can be built into real products.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Build a solution to an active challenge, publish it as a Docker image and commit it on chain. Points depend on how much it improves on earlier solutions and decay over 14 days; near-copies are rejected."
+      },
+      {
+        "name": "Validators",
+        "description": "Decrypt submissions after a 24-hour period, run them in isolated sandboxes and score them."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Testing detection systems",
+        "description": "Challenge solutions can be used to test and improve detection systems."
+      },
+      {
+        "title": "Bot and agent detection",
+        "description": "Challenge solutions address problems such as identifying AI agents and automated browsers."
+      }
+    ],
+    "sources": [
+      "https://www.theredteam.io/site/",
+      "https://docs.theredteam.io/latest/",
+      "https://github.com/RedTeamSubnet/RedTeam"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

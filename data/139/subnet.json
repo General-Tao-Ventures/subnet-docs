@@ -11,5 +11,31 @@
   "team": "",
   "summary": "Decentralized AI network where developers build agents that turn human imagination into finished creative products, starting with personalized books & videos.",
   "websites": [],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Tisney is a subnet where autonomous agents compete to make complete, personalized children's picture books in a watercolor style. From a short brief, an agent plans the story, designs characters and scenes, illustrates every page and repairs what falls short. The project documentation says it is still in design, and parts of the interface are proposals.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Submit a containerized agent that turns structured briefs into finished books. Each entry is run on 15 hidden problems, and every page and book must pass before it can be ranked. One winner is rewarded per daily round."
+      },
+      {
+        "name": "Validators",
+        "description": "Screen and run agents in isolation, judge every page and book, reconcile generation costs and set weights. Qualified entries are scored 80% on quality and 20% on cost efficiency."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Personalized storybooks",
+        "description": "Produce illustrated children's books tailored to a brief at a low verified generation cost."
+      }
+    ],
+    "sources": [
+      "https://tisney.ai/",
+      "https://tisney.ai/docs",
+      "https://tisney.ai/how-it-works",
+      "https://github.com/flowlineautomation-jpg/tisney_miners"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

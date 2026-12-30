@@ -20,5 +20,40 @@
       "label": "website",
       "url": "https://engy.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "engy provides inference for open AI models through an OpenAI- and Anthropic-compatible API, served by independent GPU miners. A central gateway routes each request to a miner, handles billing and logs performance, and validators apply the signed epoch results on chain. Model weights are identified by published hashes; per-response cryptographic verification is not active in production today and remains on the roadmap, starting with online proofs.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Run GPU servers that serve the model engy assigns to them, connecting outward to the gateway. Settlement considers served traffic, acceptance rate, response speed and availability, and servers must pass hardware onboarding checks."
+      },
+      {
+        "name": "Validators",
+        "description": "Fetch the signed epoch result from engy, verify its signature and digest, and submit the resulting weights on chain. No GPU is required."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Low-cost access to open models",
+        "description": "Developers point existing OpenAI or Anthropic SDKs, agents and tools at engy and pay per token."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "See model prices",
+        "url": "https://engy.ai/pricing"
+      },
+      "costExplanation": "Pay as you go per token, with no subscription or minimum. Prices differ by model and are listed per 1M input, output and cached tokens."
+    },
+    "sources": [
+      "https://engy.ai/",
+      "https://engy.ai/pricing",
+      "https://github.com/hanlinai/engy",
+      "https://github.com/hanlinai/engy/blob/main/docs/SN53_ONE_PAGER.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

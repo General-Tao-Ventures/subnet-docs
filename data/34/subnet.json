@@ -20,5 +20,35 @@
       "label": "website",
       "url": "https://yugos.ai"
     }
-  ]
+  ],
+  "profile": {
+    "about": "Yugos is a subnet that competes to build a model router: for each request it picks the AI model, provider and reasoning effort. Routers are judged on answer quality, cost and time. The Yugos website offers a routing API that works with OpenAI-compatible clients.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners submit a trained router, made of weights and inference code. A challenger replaces the current champion only if it passes every category gate (chat and QA, math and code, agentic) and its net value, which combines quality, cost and working time, is high enough."
+      },
+      {
+        "name": "Validators",
+        "description": "Validators read the published evaluation results and set on-chain weights: 85% to the current champion, 10% to the previous one and 5% to the one before."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Automatic model routing",
+        "description": "Send requests to one API and let the router choose a suitable model, balancing quality, speed and cost."
+      },
+      {
+        "title": "Drop-in use with OpenAI clients",
+        "description": "Keep an existing OpenAI client and set the model to yugos for automatic routing."
+      }
+    ],
+    "sources": [
+      "https://yugos.ai/",
+      "https://github.com/BitMind-AI/yugos",
+      "https://github.com/BitMind-AI/yugos/blob/HEAD/docs/scoring.md",
+      "https://github.com/BitMind-AI/yugos/blob/HEAD/docs/miner.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

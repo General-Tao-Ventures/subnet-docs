@@ -17,5 +17,40 @@
       "label": "website",
       "url": "https://saygm.com/"
     }
-  ]
+  ],
+  "profile": {
+    "about": "SayGM is an AI model gateway: buyers point an existing OpenAI, Anthropic or Gemini SDK at it and call Claude, GPT, Gemini and open-weight models. Miners supply the upstream API capacity and compete on price, with the model maker's list price as the cap. The gateway runs inside an Intel TDX trusted execution environment so operators cannot read request content.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Miners deploy a worker in a confidential virtual machine on Phala Cloud, bring their own provider API keys and set a discount off list price for each model they serve. Lower rates win more requests, and miners earn from the traffic they serve."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Lower-cost access to AI models",
+        "description": "Developers keep their SDKs and coding tools and change the base URL and API key to use many models through one account."
+      },
+      {
+        "title": "Confidential inference",
+        "description": "Open-weight models can be served inside trusted execution environments so prompts are processed only within attested hardware."
+      }
+    ],
+    "pricing": {
+      "model": "usage_based",
+      "currency": "USD",
+      "cta": {
+        "label": "See live pricing",
+        "url": "https://saygm.com/pricing"
+      },
+      "costExplanation": "Pay per token from a prepaid balance. Each provider sets its own rate, which is capped at the model maker's published list price and varies by model and provider."
+    },
+    "sources": [
+      "https://github.com/taostat/gm-miner",
+      "https://saygm.com/",
+      "https://saygm.com/pricing",
+      "https://saygm.com/miners"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

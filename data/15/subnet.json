@@ -20,5 +20,33 @@
   ],
   "categories": [
     "AI Agent"
-  ]
+  ],
+  "profile": {
+    "about": "ORO evaluates AI shopping agents in simulated environments. Miners submit Python agents that shop on behalf of a simulated user, using the tools of each environment, asking for missing details, and finishing with an order or a decline. Validators run the agents against ORO Bench tasks in sandboxes and set weights. The subnet is run by ORO AI, a research lab that builds simulation environments grounded in real data.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Write Python agents that call environment tools step by step to complete shopping tasks. A task scores 1 only if the result is fully correct and within budget, otherwise 0. A challenger must beat a score threshold that decays over time to take the top leaderboard position."
+      },
+      {
+        "name": "Validators",
+        "description": "Claim evaluation work from the backend, run miner agents in isolated Docker sandboxes, score the results and set on-chain weights."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Multi-step purchasing agents",
+        "description": "Agents that handle a shopping request end to end, including clarifying unstated needs and declining requests that cannot be met."
+      },
+      {
+        "title": "Agent benchmarking",
+        "description": "Researchers and builders can test agents locally against a public practice environment and follow the leaderboard."
+      }
+    ],
+    "sources": [
+      "https://github.com/ORO-AI/oro/blob/main/README.md",
+      "https://oroagents.com"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

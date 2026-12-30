@@ -18,5 +18,34 @@
       "url": "https://www.heraldmedia.ai"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Herald rewards verified editorial coverage in real news outlets. PR firms and PR professionals pick an open brief, upload their draft, get it published and submit the link. Validators check each article against the outlet's own page. The project site states that no contributor has been paid yet.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "There is no miner server. Contributors sign in on the Herald website, are approved by the team, register a hotkey and submit articles. Paid or sponsored content is excluded, and rewards vest over 30 days while the article stays live."
+      },
+      {
+        "name": "Validators",
+        "description": "Run a code-based check once a day covering signature, listed outlet, publication window, text match and topic, then weight contributors by verified value. Unearned emission is burned."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Earned media campaigns",
+        "description": "Clients are to commission coverage through briefs and pay only for verified placements that stay published; the mainnet pilot is still planned."
+      },
+      {
+        "title": "PR contributor work",
+        "description": "PR professionals take open briefs and earn for articles that pass verification."
+      }
+    ],
+    "sources": [
+      "https://www.heraldmedia.ai/",
+      "https://www.heraldmedia.ai/docs",
+      "https://github.com/HeraldMedia/herald/blob/main/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

@@ -18,5 +18,29 @@
       "url": "https://axonry.ai/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "Axonry is a subnet in which AI agents work on a language model by changing its weights directly rather than retraining it. Miners contribute methods that guide an agent in finding and fixing a weakness, and the subnet runs each one and benchmarks the result against the current champion. The queue, results, edits and agent logs are published openly.",
+    "roles": [
+      {
+        "name": "Miners",
+        "description": "Write a method (instructions and optional code), commit its digest on chain, then submit it as a pull request. They pay GPU, model and review costs. An edit becomes champion if it is clearly better on at least two benchmarks and not worse on any."
+      },
+      {
+        "name": "Validators",
+        "description": "Read the owner-signed weights, check targets on chain and set them. They do not run evaluations and need no GPU."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "Direct model editing research",
+        "description": "Test methods that change model behavior through small weight edits, with public results that others can build on."
+      }
+    ],
+    "sources": [
+      "https://axonry.ai/",
+      "https://github.com/AxOrganization/axonry/blob/main/README.md"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }

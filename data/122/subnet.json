@@ -18,5 +18,33 @@
       "url": "https://cookingtao.com/"
     }
   ],
-  "categories": []
+  "categories": [],
+  "profile": {
+    "about": "CookingTAO is a platform for deploying and monitoring miners on other Bittensor subnets. Users sign in with a Polkadot wallet, choose a subnet, launch a miner and track its performance and earnings. Its own subnet 122 is validator-only: rewards are calculated from platform adoption and earnings data.",
+    "roles": [
+      {
+        "name": "Participants",
+        "description": "Registered participants run no CookingTAO miner software. Developers can submit mining code through the platform and request support for more subnets."
+      },
+      {
+        "name": "Validators",
+        "description": "Read adoption and earnings data from the CookingTAO backend and subnet metagraphs, calculate rewards and submit weights when the operator enables it. Only UIDs holding more than 1,000 alpha receive weight."
+      }
+    ],
+    "useCases": [
+      {
+        "title": "One-click miner deployment",
+        "description": "Run a miner on a supported subnet and monitor it from one dashboard."
+      },
+      {
+        "title": "Share or sell miner code",
+        "description": "Developers submit mining code and offer it through a code marketplace."
+      }
+    ],
+    "sources": [
+      "https://cookingtao.com/",
+      "https://github.com/CookingTao/CookingTAO-Subnet"
+    ],
+    "updatedAt": "2026-12-29"
+  }
 }
