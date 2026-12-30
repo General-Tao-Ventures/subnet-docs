@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema.json",
+  "bittensor_id": "",
+  "letter": "",
+  "name": "RADiant",
+  "github": [
+    "https://github.com/RADiant-subnet/RADiant-subnet"
+  ],
+  "hw_requirements": "",
+  "image_url": "https://avatars.githubusercontent.com/u/362279820?s=400&v=4",
+  "description": "",
+  "bittensor_discord_id": "",
+  "team": "",
+  "summary": "Decentralised medical imaging & radiology AI on Bittensor — optimising training and inference via hill-climbing competitions, isolated evaluation, and open reveals",
+  "websites": [],
+  "categories": []
+}

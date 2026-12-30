@@ -2,14 +2,16 @@
   "$schema": "../../schema.json",
   "bittensor_id": "",
   "letter": "",
-  "name": "",
-  "github": [],
+  "name": "Honmono",
+  "github": [
+    "https://github.com/Honmono-ai/Honmono_io"
+  ],
   "hw_requirements": "",
-  "image_url": "",
+  "image_url": "https://raw.githubusercontent.com/Honmono-ai/Honmono_io/main/assets/logo.png",
   "description": "",
   "bittensor_discord_id": "",
   "team": "",
-  "summary": "",
+  "summary": "Honmono (本物): \"the real thing\". A distributed training subnet for fraud detection, starting with forged documents; images, videos and voice coming soon.",
   "websites": [],
   "categories": []
 }
