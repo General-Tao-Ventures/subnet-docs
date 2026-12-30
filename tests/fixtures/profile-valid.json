@@ -2,6 +2,7 @@
   "name": "Example",
   "profile": {
     "label": "AI inference",
+    "about": "Example runs a decentralized inference network. Miners serve model requests and validators score their quality and speed.",
     "roles": [
       { "name": "Miner", "description": "Serves inference requests." },
       { "name": "Validator", "description": "Scores response quality and availability." }
